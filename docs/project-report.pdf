@@ -1,2201 +1,0 @@
-%PDF-1.4
-%âãÏÓ
-3 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Helvetica >> 
-endobj
-4 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> 
-endobj
-5 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Courier >> 
-endobj
-6 0 obj
-<</Length 2014 >> stream
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0 w 0 833 595 9 re B
-0.34 0.42 0.48 rg
-BT /F2 8 Tf 1 0 0 1 44 811 Tm (ACADEMIC ERP  /  PROJECT REPORT) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 44 799 m 551 799 l S
-1 1 1 rg
-1 1 1 RG
-0 w 0 0 595 842 re B
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0 w 0 587 595 255 re B
-0.72 0.85 0.91 rg
-BT /F2 10 Tf 1 0 0 1 54 769 Tm (ENTERPRISE SOFTWARE DEVELOPMENT) Tj ET
-1 1 1 rg
-BT /F2 31 Tf 1 0 0 1 54 701 Tm (ACADEMIC ERP) Tj ET
-1 1 1 rg
-BT /F2 21 Tf 1 0 0 1 54 668 Tm (Course Specialisation CRUD) Tj ET
-0.8 0.91 0.95 rg
-BT /F1 13 Tf 1 0 0 1 54 634 Tm (Project Report  |  Use Case 2.1) Tj ET
-0.1 0.49 0.48 rg
-0.1 0.49 0.48 RG
-0 w 54 528 81.6 22 re B
-1 1 1 rg
-BT /F2 9 Tf 1 0 0 1 64 536 Tm (SPRING BOOT) Tj ET
-0.1 0.38 0.56 rg
-0.1 0.38 0.56 RG
-0 w 158 528 48.0 22 re B
-1 1 1 rg
-BT /F2 9 Tf 1 0 0 1 168 536 Tm (REACT) Tj ET
-0.84 0.57 0.18 rg
-0.84 0.57 0.18 RG
-0 w 236 528 48.0 22 re B
-1 1 1 rg
-BT /F2 9 Tf 1 0 0 1 246 536 Tm (MYSQL) Tj ET
-0.34 0.42 0.48 rg
-BT /F2 10 Tf 1 0 0 1 54 474 Tm (Project objective) Tj ET
-0.12 0.17 0.21 rg
-BT /F1 12 Tf 1 0 0 1 54 447 Tm (Allow an Admin department employee to create, read, update, and delete course) Tj ET
-0.12 0.17 0.21 rg
-BT /F1 12 Tf 1 0 0 1 54 429 Tm (specialisations, and show all courses registered under a selected) Tj ET
-0.12 0.17 0.21 rg
-BT /F1 12 Tf 1 0 0 1 54 411 Tm (specialisation.) Tj ET
-0.78 0.84 0.88 RG
-1 w 54 327 m 540 327 l S
-0.07 0.2 0.31 rg
-BT /F2 11 Tf 1 0 0 1 54 290 Tm (Technology overview) Tj ET
-0.34 0.42 0.48 rg
-BT /F1 10 Tf 1 0 0 1 54 264 Tm (Frontend: React + Vite     Backend: Java 17 + Spring Boot REST     Persistence: Spring Data) Tj ET
-0.34 0.42 0.48 rg
-BT /F1 10 Tf 1 0 0 1 54 248 Tm (JPA     Database: MySQL 8) Tj ET
-0.34 0.42 0.48 rg
-BT /F1 9 Tf 1 0 0 1 54 109 Tm (Academic ERP  |  Individual project report) Tj ET
-0.78 0.84 0.88 RG
-0.6 w 44 32 m 551 32 l S
-0.34 0.42 0.48 rg
-BT /F1 7.5 Tf 1 0 0 1 44 17.5 Tm (ACADEMIC ERP  |  COURSE SPECIALISATIONS  |  USE CASE 2.1) Tj ET
-0.34 0.42 0.48 rg
-BT /F2 8 Tf 1 0 0 1 519 17 Tm (1) Tj ET
-endstream
-
-endobj
-11 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Helvetica >> 
-endobj
-12 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> 
-endobj
-13 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Courier >> 
-endobj
-16 0 obj
-<</Length 5731 >> stream
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0 w 0 833 595 9 re B
-0.34 0.42 0.48 rg
-BT /F2 8 Tf 1 0 0 1 44 811 Tm (ACADEMIC ERP  /  REQUIREMENTS) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 44 799 m 551 799 l S
-0.07 0.2 0.31 rg
-BT /F2 23 Tf 1 0 0 1 44 759 Tm (1. Requirements and scope) Tj ET
-0.34 0.42 0.48 rg
-BT /F1 10 Tf 1 0 0 1 44 741 Tm (Academic ERP project deliverable 2.1: Course Specialisation CRUD.) Tj ET
-0.1 0.38 0.56 rg
-BT /F2 13 Tf 1 0 0 1 44 701 Tm (1.1 Functional requirements) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 44 694 m 551 694 l S
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0.5 w 44 655 62 28 re B
-1 1 1 rg
-BT /F2 8.2 Tf 1 0 0 1 51 666.8 Tm (ID) Tj ET
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0.5 w 106 655 445 28 re B
-1 1 1 rg
-BT /F2 8.2 Tf 1 0 0 1 113 666.8 Tm (Requirement) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 44 618.86 62 36.14 re B
-0.12 0.17 0.21 rg
-BT /F2 8.2 Tf 1 0 0 1 51 639.8 Tm (FR-01) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 106 618.86 445 36.14 re B
-0.12 0.17 0.21 rg
-BT /F1 8.2 Tf 1 0 0 1 113 639.8 Tm (Administrator can create a specialisation with unique code, name, description, year, and required) Tj ET
-0.12 0.17 0.21 rg
-BT /F1 8.2 Tf 1 0 0 1 113 628.73 Tm (credits.) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 44 588.86 62 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.2 Tf 1 0 0 1 51 603.66 Tm (FR-02) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 106 588.86 445 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.2 Tf 1 0 0 1 113 603.66 Tm (Administrator can list and read specialisations.) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 44 558.86 62 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.2 Tf 1 0 0 1 51 573.66 Tm (FR-03) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 106 558.86 445 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.2 Tf 1 0 0 1 113 573.66 Tm (Administrator can update all supported specialisation details.) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 44 528.86 62 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.2 Tf 1 0 0 1 51 543.66 Tm (FR-04) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 106 528.86 445 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.2 Tf 1 0 0 1 113 543.66 Tm (Administrator can delete a specialisation only when no course refers to it.) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 44 498.86 62 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.2 Tf 1 0 0 1 51 513.66 Tm (FR-05) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 106 498.86 445 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.2 Tf 1 0 0 1 113 513.66 Tm (Selecting a specialisation displays its registered courses.) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 44 468.86 62 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.2 Tf 1 0 0 1 51 483.66 Tm (FR-06) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 106 468.86 445 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.2 Tf 1 0 0 1 113 483.66 Tm (A normal user may browse specialisations and their courses but cannot change them.) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 44 438.86 62 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.2 Tf 1 0 0 1 51 453.66 Tm (FR-07) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 106 438.86 445 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.2 Tf 1 0 0 1 113 453.66 Tm (Google OAuth identity maps to Admin or Normal User using separately configured verified email addresses.) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 44 408.86 62 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.2 Tf 1 0 0 1 51 423.66 Tm (FR-08) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 106 408.86 445 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.2 Tf 1 0 0 1 113 423.66 Tm (Invalid requests and expected conflicts return readable JSON errors, not generic 500 responses.) Tj ET
-0.1 0.38 0.56 rg
-BT /F2 13 Tf 1 0 0 1 44 377.86 Tm (1.2 Scope) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 44 370.86 m 551 370.86 l S
-0.12 0.17 0.21 rg
-BT /F1 9.5 Tf 1 0 0 1 44 350.36 Tm (Included: specialisation administration and read-only course catalogue for this feature. Courses are) Tj ET
-0.12 0.17 0.21 rg
-BT /F1 9.5 Tf 1 0 0 1 44 336.36 Tm (existing catalogue records. Course creation/editing, faculty assignment, student admission, and the rest) Tj ET
-0.12 0.17 0.21 rg
-BT /F1 9.5 Tf 1 0 0 1 44 322.36 Tm (of the Academic ERP use cases are out of scope.) Tj ET
-0.1 0.38 0.56 rg
-BT /F2 13 Tf 1 0 0 1 44 266.86 Tm (1.3 Actor model) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 44 259.86 m 551 259.86 l S
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0.5 w 44 220.86 205 28 re B
-1 1 1 rg
-BT /F2 8.5 Tf 1 0 0 1 51 232.36 Tm (Actor) Tj ET
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0.5 w 249 220.86 302 28 re B
-1 1 1 rg
-BT /F2 8.5 Tf 1 0 0 1 256 232.36 Tm (Access) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 44 183.91000000000003 205 36.95 re B
-0.12 0.17 0.21 rg
-BT /F2 8.5 Tf 1 0 0 1 51 205.36 Tm (Admin department employee \(ADMIN\)) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 249 183.91000000000003 302 36.95 re B
-0.12 0.17 0.21 rg
-BT /F1 8.5 Tf 1 0 0 1 256 205.36 Tm (Create, read, update, and delete specialisations; view registered) Tj ET
-0.12 0.17 0.21 rg
-BT /F1 8.5 Tf 1 0 0 1 256 193.885 Tm (courses.) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 44 153.90999999999997 205 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.5 Tf 1 0 0 1 51 168.40999999999997 Tm (Normal user \(USER\)) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 249 153.90999999999997 302 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.5 Tf 1 0 0 1 256 168.40999999999997 Tm (Browse specialisations and their registered courses.) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 44 123.90999999999997 205 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.5 Tf 1 0 0 1 51 138.40999999999997 Tm (Visitor) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 249 123.90999999999997 302 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.5 Tf 1 0 0 1 256 138.40999999999997 Tm (Sign in or use the public health service.) Tj ET
-0.78 0.84 0.88 RG
-0.6 w 44 32 m 551 32 l S
-0.34 0.42 0.48 rg
-BT /F1 7.5 Tf 1 0 0 1 44 17.5 Tm (ACADEMIC ERP  |  COURSE SPECIALISATIONS  |  USE CASE 2.1) Tj ET
-0.34 0.42 0.48 rg
-BT /F2 8 Tf 1 0 0 1 519 17 Tm (2) Tj ET
-endstream
-
-endobj
-21 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Helvetica >> 
-endobj
-22 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> 
-endobj
-23 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Courier >> 
-endobj
-28 0 obj
-<</Length 4195 >> stream
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0 w 0 833 595 9 re B
-0.34 0.42 0.48 rg
-BT /F2 8 Tf 1 0 0 1 44 811 Tm (ACADEMIC ERP  /  USE CASE) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 44 799 m 551 799 l S
-0.07 0.2 0.31 rg
-BT /F2 23 Tf 1 0 0 1 44 759 Tm (2. Use-case diagram) Tj ET
-0.34 0.42 0.48 rg
-BT /F1 10 Tf 1 0 0 1 44 741 Tm (CRUD actions require the administrator role. Both signed-in roles can browse the course catalogue.) Tj ET
-1 1 1 rg
-0.07 0.2 0.31 RG
-1 w 81 507 m 81 511.97056275 85.02943725 516 90 516 c 94.97056275 516 99 511.97056275 99 507 c 99 502.02943725 94.97056275 498 90 498 c 85.02943725 498 81 502.02943725 81 507 c B
-0.07 0.2 0.31 RG
-1.2 w 90 498 m 90 471 l S
-0.07 0.2 0.31 RG
-1.2 w 76 488 m 104 488 l S
-0.07 0.2 0.31 RG
-1.2 w 90 471 m 78 454 l S
-0.07 0.2 0.31 RG
-1.2 w 90 471 m 102 454 l S
-0.07 0.2 0.31 rg
-BT /F2 8 Tf 1 0 0 1 60 440 Tm (Administrator) Tj ET
-1 1 1 rg
-0.07 0.2 0.31 RG
-1 w 81 337 m 81 341.97056275 85.02943725 346 90 346 c 94.97056275 346 99 341.97056275 99 337 c 99 332.02943725 94.97056275 328 90 328 c 85.02943725 328 81 332.02943725 81 337 c B
-0.07 0.2 0.31 RG
-1.2 w 90 328 m 90 301 l S
-0.07 0.2 0.31 RG
-1.2 w 76 318 m 104 318 l S
-0.07 0.2 0.31 RG
-1.2 w 90 301 m 78 284 l S
-0.07 0.2 0.31 RG
-1.2 w 90 301 m 102 284 l S
-0.07 0.2 0.31 rg
-BT /F2 8 Tf 1 0 0 1 60 270 Tm (Normal user) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-1 w 205 212 340 465 re B
-0.34 0.42 0.48 rg
-BT /F2 9 Tf 1 0 0 1 222 656 Tm (ACADEMIC ERP - COURSE SPECIALISATIONS) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 265 602 m 265 618.01625775 312.01010125 631 370 631 c 427.98989875 631 475 618.01625775 475 602 c 475 585.98374225 427.98989875 573 370 573 c 312.01010125 573 265 585.98374225 265 602 c B
-0.07 0.2 0.31 rg
-BT /F2 8 Tf 1 0 0 1 309.25 598 Tm (Sign in with Google or demo) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 277 517 m 277 533.01625775 318.63751824999997 546 370 546 c 421.36248175000003 546 463 533.01625775 463 517 c 463 500.98374225 421.36248175000003 488 370 488 c 318.63751824999997 488 277 500.98374225 277 517 c B
-0.07 0.2 0.31 rg
-BT /F2 8 Tf 1 0 0 1 325.0 513 Tm (List specialisations) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 270 437 m 270 454.12082725 314.771525 468 370 468 c 425.228475 468 470 454.12082725 470 437 c 470 419.87917275 425.228475 406 370 406 c 314.771525 406 270 419.87917275 270 437 c B
-0.07 0.2 0.31 rg
-BT /F2 8 Tf 1 0 0 1 318.25 433 Tm (Select and view courses) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 225 322 m 225 338.01625775 256.34006750000003 351 295 351 c 333.65993249999997 351 365 338.01625775 365 322 c 365 305.98374225 333.65993249999997 293 295 293 c 256.34006750000003 293 225 305.98374225 225 322 c B
-0.07 0.2 0.31 rg
-BT /F2 8 Tf 1 0 0 1 281.5 318 Tm (Create) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 375 322 m 375 338.01625775 406.34006750000003 351 445 351 c 483.65993249999997 351 515 338.01625775 515 322 c 515 305.98374225 483.65993249999997 293 445 293 c 406.34006750000003 293 375 305.98374225 375 322 c B
-0.07 0.2 0.31 rg
-BT /F2 8 Tf 1 0 0 1 431.5 318 Tm (Update) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 300 257 m 300 273.01625775 331.34006750000003 286 370 286 c 408.65993249999997 286 440 273.01625775 440 257 c 440 240.98374225 408.65993249999997 228 370 228 c 331.34006750000003 228 300 240.98374225 300 257 c B
-0.07 0.2 0.31 rg
-BT /F2 8 Tf 1 0 0 1 356.5 253 Tm (Delete) Tj ET
-0.1 0.38 0.56 RG
-1 w 104 507 m 265 602 l S
-0.1 0.38 0.56 RG
-1 w 104 507 m 277 517 l S
-0.1 0.38 0.56 RG
-1 w 104 507 m 270 437 l S
-0.1 0.38 0.56 RG
-1 w 104 507 m 225 322 l S
-0.1 0.38 0.56 RG
-1 w 104 507 m 376 322 l S
-0.1 0.38 0.56 RG
-1 w 104 507 m 300 257 l S
-0.1 0.49 0.48 RG
-1 w 104 337 m 265 602 l S
-0.1 0.49 0.48 RG
-1 w 104 337 m 277 517 l S
-0.1 0.49 0.48 RG
-1 w 104 337 m 270 437 l S
-0.34 0.42 0.48 rg
-BT /F1 9.5 Tf 1 0 0 1 44 157.5 Tm (Normal users have catalogue read access. The API independently enforces ADMIN on every create, update,) Tj ET
-0.34 0.42 0.48 rg
-BT /F1 9.5 Tf 1 0 0 1 44 143.5 Tm (and delete request.) Tj ET
-0.78 0.84 0.88 RG
-0.6 w 44 32 m 551 32 l S
-0.34 0.42 0.48 rg
-BT /F1 7.5 Tf 1 0 0 1 44 17.5 Tm (ACADEMIC ERP  |  COURSE SPECIALISATIONS  |  USE CASE 2.1) Tj ET
-0.34 0.42 0.48 rg
-BT /F2 8 Tf 1 0 0 1 519 17 Tm (3) Tj ET
-endstream
-
-endobj
-33 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Helvetica >> 
-endobj
-34 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> 
-endobj
-35 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Courier >> 
-endobj
-42 0 obj
-<</Length 5109 >> stream
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0 w 0 833 595 9 re B
-0.34 0.42 0.48 rg
-BT /F2 8 Tf 1 0 0 1 44 811 Tm (ACADEMIC ERP  /  ARCHITECTURE) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 44 799 m 551 799 l S
-0.07 0.2 0.31 rg
-BT /F2 23 Tf 1 0 0 1 44 759 Tm (3. Application architecture) Tj ET
-0.34 0.42 0.48 rg
-BT /F1 10 Tf 1 0 0 1 44 741 Tm (The React client calls a layered Spring REST API backed by the relevant MySQL tables.) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 48 585 140 62 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 53 619.5 Tm (React pages) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 53 607.5 Tm (Catalogue + form) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 226 585 145 62 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 231 619.5 Tm (API client) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 231 607.5 Tm (Bearer token) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 410 620 145 62 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 415 654.5 Tm (REST controller) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 415 642.5 Tm (Auth + catalogue) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 410 510 145 62 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 415 544.5 Tm (Service layer) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 415 532.5 Tm (CRUD + RBAC) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 410 400 145 62 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 415 434.5 Tm (JPA repositories) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 415 422.5 Tm (entities + DTOs) Tj ET
-0.9 0.96 0.93 rg
-0.1 0.38 0.56 RG
-1 w 225 400 145 62 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 230 434.5 Tm (MySQL 8) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 230 422.5 Tm (specialisations + courses) Tj ET
-0.1 0.38 0.56 RG
-1.3 w 188 616 m 226 616 l S
-0.1 0.38 0.56 RG
-1.3 w 226 616 m 220.18962525335346 612.09621397826 l S
-0.1 0.38 0.56 RG
-1.3 w 226 616 m 220.18962525335346 619.90378602174 l S
-0.1 0.38 0.56 RG
-1.3 w 371 616 m 410 651 l S
-0.1 0.38 0.56 RG
-1.3 w 410 651 m 408.283050143168 644.2138314794632 l S
-0.1 0.38 0.56 RG
-1.3 w 410 651 m 403.06829671570006 650.0245567272132 l S
-0.1 0.38 0.56 RG
-1.3 w 482 620 m 482 572 l S
-0.1 0.38 0.56 RG
-1.3 w 482 572 m 478.0962139782601 577.8103747466466 l S
-0.1 0.38 0.56 RG
-1.3 w 482 572 m 485.9037860217399 577.8103747466466 l S
-0.1 0.38 0.56 RG
-1.3 w 482 510 m 482 462 l S
-0.1 0.38 0.56 RG
-1.3 w 482 462 m 478.0962139782601 467.8103747466466 l S
-0.1 0.38 0.56 RG
-1.3 w 482 462 m 485.9037860217399 467.8103747466466 l S
-0.1 0.38 0.56 RG
-1.3 w 410 431 m 370 431 l S
-0.1 0.38 0.56 RG
-1.3 w 370 431 m 375.8103747466466 434.9037860217399 l S
-0.1 0.38 0.56 RG
-1.3 w 370 431 m 375.8103747466466 427.0962139782601 l S
-0.1 0.38 0.56 rg
-BT /F2 13 Tf 1 0 0 1 44 329 Tm (3.1 Source responsibilities) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 44 322 m 551 322 l S
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0.5 w 44 283 185 28 re B
-1 1 1 rg
-BT /F2 8.0 Tf 1 0 0 1 51 295.0 Tm (Layer) Tj ET
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0.5 w 229 283 322 28 re B
-1 1 1 rg
-BT /F2 8.0 Tf 1 0 0 1 236 295.0 Tm (Primary responsibility) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 44 253 185 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.0 Tf 1 0 0 1 51 268.0 Tm (Frontend pages/components) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 229 253 322 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.0 Tf 1 0 0 1 236 268.0 Tm (Catalogue list, selected detail, CRUD form, course list, responsive layout.) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 44 223 185 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.0 Tf 1 0 0 1 51 238.0 Tm (API client and hook) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 229 223 322 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.0 Tf 1 0 0 1 236 238.0 Tm (Bearer token, JSON request errors, catalogue loading and refresh.) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 44 193 185 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.0 Tf 1 0 0 1 51 208.0 Tm (Controller) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 229 193 322 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.0 Tf 1 0 0 1 236 208.0 Tm (REST endpoint mapping, request validation, status codes.) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 44 163 185 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.0 Tf 1 0 0 1 51 178.0 Tm (Service) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 229 163 322 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.0 Tf 1 0 0 1 236 178.0 Tm (Role checks, duplicate checks, course association lookup, delete conflict.) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 44 133 185 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.0 Tf 1 0 0 1 51 148.0 Tm (Repository/entity) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 229 133 322 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.0 Tf 1 0 0 1 236 148.0 Tm (Spring Data queries and relational mappings.) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 44 103 185 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.0 Tf 1 0 0 1 51 118.0 Tm (Configuration/exception) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 229 103 322 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.0 Tf 1 0 0 1 236 118.0 Tm (CORS, app properties, validation and conflict JSON responses.) Tj ET
-0.78 0.84 0.88 RG
-0.6 w 44 32 m 551 32 l S
-0.34 0.42 0.48 rg
-BT /F1 7.5 Tf 1 0 0 1 44 17.5 Tm (ACADEMIC ERP  |  COURSE SPECIALISATIONS  |  USE CASE 2.1) Tj ET
-0.34 0.42 0.48 rg
-BT /F2 8 Tf 1 0 0 1 519 17 Tm (4) Tj ET
-endstream
-
-endobj
-47 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Helvetica >> 
-endobj
-48 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> 
-endobj
-49 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Courier >> 
-endobj
-58 0 obj
-<</Length 3475 >> stream
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0 w 0 833 595 9 re B
-0.34 0.42 0.48 rg
-BT /F2 8 Tf 1 0 0 1 44 811 Tm (ACADEMIC ERP  /  DEPLOYMENT) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 44 799 m 551 799 l S
-0.07 0.2 0.31 rg
-BT /F2 23 Tf 1 0 0 1 44 759 Tm (4. Deployment diagram) Tj ET
-0.34 0.42 0.48 rg
-BT /F1 10 Tf 1 0 0 1 44 741 Tm (Local demonstration nodes and their network connections.) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 45 572 132 65 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 50 608.0 Tm (Browser) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 50 596.0 Tm (React client) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 215 572 132 65 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 220 608.0 Tm (Vite dev server) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 220 596.0 Tm (port 5173) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 390 572 150 65 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 395 608.0 Tm (Spring Boot API) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 395 596.0 Tm (port 8080) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 215 377 132 65 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 220 413.0 Tm (Google Identity) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 220 401.0 Tm (Services) Tj ET
-0.9 0.96 0.93 rg
-0.1 0.38 0.56 RG
-1 w 390 377 150 65 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 395 413.0 Tm (MySQL 8) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 395 401.0 Tm (academic_erp_21) Tj ET
-0.1 0.38 0.56 RG
-1.3 w 177 605 m 215 605 l S
-0.1 0.38 0.56 RG
-1.3 w 215 605 m 209.18962525335346 601.09621397826 l S
-0.1 0.38 0.56 RG
-1.3 w 215 605 m 209.18962525335346 608.90378602174 l S
-0.1 0.38 0.56 RG
-1.3 w 347 605 m 390 605 l S
-0.1 0.38 0.56 RG
-1.3 w 390 605 m 384.1896252533534 601.09621397826 l S
-0.1 0.38 0.56 RG
-1.3 w 390 605 m 384.1896252533534 608.90378602174 l S
-0.1 0.38 0.56 RG
-1.3 w 110 572 m 260 442 l S
-0.1 0.38 0.56 RG
-1.3 w 260 442 m 253.05245455595536 442.85534338305433 l S
-0.1 0.38 0.56 RG
-1.3 w 260 442 m 258.1658719181277 448.755440339407 l S
-0.1 0.38 0.56 RG
-1.3 w 430 572 m 337 442 l S
-0.1 0.38 0.56 RG
-1.3 w 337 442 m 337.2056591367349 448.9969782277407 l S
-0.1 0.38 0.56 RG
-1.3 w 337 442 m 343.55563975144116 444.45429978798927 l S
-0.1 0.38 0.56 RG
-1.3 w 465 572 m 465 442 l S
-0.1 0.38 0.56 RG
-1.3 w 465 442 m 461.0962139782601 447.8103747466466 l S
-0.1 0.38 0.56 RG
-1.3 w 465 442 m 468.9037860217399 447.8103747466466 l S
-0.34 0.42 0.48 rg
-BT /F1 8 Tf 1 0 0 1 180 613 Tm (HTTP) Tj ET
-0.34 0.42 0.48 rg
-BT /F1 8 Tf 1 0 0 1 352 613 Tm (REST / JSON) Tj ET
-0.34 0.42 0.48 rg
-BT /F1 8 Tf 1 0 0 1 125 504 Tm (OAuth credential) Tj ET
-0.34 0.42 0.48 rg
-BT /F1 8 Tf 1 0 0 1 347 514 Tm (verify token) Tj ET
-0.34 0.42 0.48 rg
-BT /F1 8 Tf 1 0 0 1 470 504 Tm (JDBC) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.8 w 45 192 495 105 re B
-0.1 0.49 0.48 rg
-0.1 0.49 0.48 RG
-0 w 45 192 5 105 re B
-0.07 0.2 0.31 rg
-BT /F2 11 Tf 1 0 0 1 58 275 Tm (Deployment notes) Tj ET
-0.34 0.42 0.48 rg
-BT /F1 8.7 Tf 1 0 0 1 58 256.3 Tm (Vite proxies /api requests to Spring during local development. Spring validates Google identity) Tj ET
-0.34 0.42 0.48 rg
-BT /F1 8.7 Tf 1 0 0 1 58 244.3 Tm (credentials and reads/writes the configured MySQL schema. Use HTTPS and managed secrets outside the) Tj ET
-0.34 0.42 0.48 rg
-BT /F1 8.7 Tf 1 0 0 1 58 232.3 Tm (classroom environment.) Tj ET
-0.78 0.84 0.88 RG
-0.6 w 44 32 m 551 32 l S
-0.34 0.42 0.48 rg
-BT /F1 7.5 Tf 1 0 0 1 44 17.5 Tm (ACADEMIC ERP  |  COURSE SPECIALISATIONS  |  USE CASE 2.1) Tj ET
-0.34 0.42 0.48 rg
-BT /F2 8 Tf 1 0 0 1 519 17 Tm (5) Tj ET
-endstream
-
-endobj
-63 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Helvetica >> 
-endobj
-64 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> 
-endobj
-65 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Courier >> 
-endobj
-76 0 obj
-<</Length 3839 >> stream
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0 w 0 833 595 9 re B
-0.34 0.42 0.48 rg
-BT /F2 8 Tf 1 0 0 1 44 811 Tm (ACADEMIC ERP  /  DOMAIN MODEL) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 44 799 m 551 799 l S
-0.07 0.2 0.31 rg
-BT /F2 23 Tf 1 0 0 1 44 759 Tm (4. Conceptual class diagram) Tj ET
-0.34 0.42 0.48 rg
-BT /F1 10 Tf 1 0 0 1 44 741 Tm (Relevant domain classes for use case 2.1 only.) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 65 457 195 155 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 70 568.0 Tm (Specialisation) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 70 556.0 Tm (id: Long) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 70 544.0 Tm (code: String \(unique\)) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 70 532.0 Tm (name: String) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 70 520.0 Tm (description: String) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 70 508.0 Tm (year: Integer) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 70 496.0 Tm (creditsRequired: Integer) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 345 437 190 160 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 350 556.5 Tm (Course) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 350 544.5 Tm (id: Long) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 350 532.5 Tm (code: String \(unique\)) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 350 520.5 Tm (name: String) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 350 508.5 Tm (description: String) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 350 496.5 Tm (year / term) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 350 484.5 Tm (faculty) Tj ET
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 350 472.5 Tm (credits / capacity) Tj ET
-0.1 0.38 0.56 RG
-1.3 w 260 537 m 345 537 l S
-0.1 0.38 0.56 RG
-1.3 w 345 537 m 339.1896252533534 533.09621397826 l S
-0.1 0.38 0.56 RG
-1.3 w 345 537 m 339.1896252533534 540.90378602174 l S
-0.34 0.42 0.48 rg
-BT /F2 9 Tf 1 0 0 1 274 547 Tm (1) Tj ET
-0.34 0.42 0.48 rg
-BT /F2 9 Tf 1 0 0 1 317 547 Tm (0..*) Tj ET
-0.12 0.17 0.21 rg
-BT /F1 10 Tf 1 0 0 1 65 387 Tm (One specialisation may contain zero or more courses. Each course belongs to exactly one) Tj ET
-0.12 0.17 0.21 rg
-BT /F1 10 Tf 1 0 0 1 65 372 Tm (specialisation. The specialisation delete operation is restricted while courses reference) Tj ET
-0.12 0.17 0.21 rg
-BT /F1 10 Tf 1 0 0 1 65 357 Tm (it.) Tj ET
-0.1 0.38 0.56 rg
-BT /F2 13 Tf 1 0 0 1 44 294 Tm (4.1 Relationship summary) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 44 287 m 551 287 l S
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0.5 w 44 248 178 28 re B
-1 1 1 rg
-BT /F2 8.4 Tf 1 0 0 1 51 259.6 Tm (Relationship) Tj ET
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0.5 w 222 248 329 28 re B
-1 1 1 rg
-BT /F2 8.4 Tf 1 0 0 1 229 259.6 Tm (Database implementation) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 44 218 178 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.4 Tf 1 0 0 1 51 232.6 Tm (Specialisation to Course) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 222 218 329 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.4 Tf 1 0 0 1 229 232.6 Tm (One-to-many; courses.specialisation_id references specialisations.id.) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 44 188 178 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.4 Tf 1 0 0 1 51 202.6 Tm (Specialisation code/name) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 222 188 329 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.4 Tf 1 0 0 1 229 202.6 Tm (Code is unique; the service checks code without regard to case.) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 44 158 178 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.4 Tf 1 0 0 1 51 172.6 Tm (Course association) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 222 158 329 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.4 Tf 1 0 0 1 229 172.6 Tm (Foreign key restricts deleting a referenced specialisation.) Tj ET
-0.78 0.84 0.88 RG
-0.6 w 44 32 m 551 32 l S
-0.34 0.42 0.48 rg
-BT /F1 7.5 Tf 1 0 0 1 44 17.5 Tm (ACADEMIC ERP  |  COURSE SPECIALISATIONS  |  USE CASE 2.1) Tj ET
-0.34 0.42 0.48 rg
-BT /F2 8 Tf 1 0 0 1 519 17 Tm (6) Tj ET
-endstream
-
-endobj
-81 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Helvetica >> 
-endobj
-82 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> 
-endobj
-83 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Courier >> 
-endobj
-96 0 obj
-<</Length 4283 >> stream
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0 w 0 833 595 9 re B
-0.34 0.42 0.48 rg
-BT /F2 8 Tf 1 0 0 1 44 811 Tm (ACADEMIC ERP  /  ACTIVITY DIAGRAM) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 44 799 m 551 799 l S
-0.07 0.2 0.31 rg
-BT /F2 23 Tf 1 0 0 1 44 759 Tm (5. Activity: manage and browse specialisations) Tj ET
-0.34 0.42 0.48 rg
-BT /F1 10 Tf 1 0 0 1 44 741 Tm (Role and data checks determine the available actions and outcomes.) Tj ET
-0.9 0.96 0.93 rg
-0.1 0.38 0.56 RG
-1 w 217 670 160 42 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 222 688.5 Tm (Open portal / sign in) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 195 600 204 46 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 200 620.5 Tm (Load specialisation catalogue) Tj ET
-0.78 0.84 0.88 RG
-1 w 297 562.0 m 372.0 530 l S
-0.78 0.84 0.88 RG
-1 w 372.0 530 m 297 498.0 l S
-0.78 0.84 0.88 RG
-1 w 297 498.0 m 222.0 530 l S
-0.78 0.84 0.88 RG
-1 w 222.0 530 m 297 562.0 l S
-0.07 0.2 0.31 rg
-BT /F2 8 Tf 1 0 0 1 283.8 528 Tm (ADMIN?) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 45 503 135 48 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 50 524.5 Tm (Select and view courses) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 195 426 204 46 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 200 446.5 Tm (Choose a specialisation) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 195 354 204 46 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 200 374.5 Tm (Show courses and details) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 195 271 204 46 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 200 291.5 Tm (ADMIN chooses create/edit/delete) Tj ET
-0.78 0.84 0.88 RG
-1 w 297 251.0 m 380.0 217 l S
-0.78 0.84 0.88 RG
-1 w 380.0 217 m 297 183.0 l S
-0.78 0.84 0.88 RG
-1 w 297 183.0 m 214.0 217 l S
-0.78 0.84 0.88 RG
-1 w 214.0 217 m 297 251.0 l S
-0.07 0.2 0.31 rg
-BT /F2 8 Tf 1 0 0 1 281.6 215 Tm (Delete?) Tj ET
-0.99 0.93 0.91 rg
-0.1 0.38 0.56 RG
-1 w 50 82 180 50 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 55 104.5 Tm (Courses exist? Return 409) Tj ET
-0.9 0.96 0.93 rg
-0.1 0.38 0.56 RG
-1 w 355 82 190 50 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 360 104.5 Tm (No courses: remove record) Tj ET
-0.1 0.38 0.56 RG
-1.3 w 297 670 m 297 646 l S
-0.1 0.38 0.56 RG
-1.3 w 297 646 m 293.0962139782601 651.8103747466465 l S
-0.1 0.38 0.56 RG
-1.3 w 297 646 m 300.9037860217399 651.8103747466465 l S
-0.1 0.38 0.56 RG
-1.3 w 297 600 m 297 562 l S
-0.1 0.38 0.56 RG
-1.3 w 297 562 m 293.0962139782601 567.8103747466466 l S
-0.1 0.38 0.56 RG
-1.3 w 297 562 m 300.9037860217399 567.8103747466466 l S
-0.1 0.38 0.56 RG
-1.3 w 222 530 m 180 530 l S
-0.1 0.38 0.56 RG
-1.3 w 180 530 m 185.81037474664654 533.90378602174 l S
-0.1 0.38 0.56 RG
-1.3 w 180 530 m 185.81037474664654 526.09621397826 l S
-0.34 0.42 0.48 rg
-BT /F1 8 Tf 1 0 0 1 188 539 Tm (no) Tj ET
-0.1 0.38 0.56 RG
-1.3 w 297 498 m 297 472 l S
-0.1 0.38 0.56 RG
-1.3 w 297 472 m 293.0962139782601 477.8103747466466 l S
-0.1 0.38 0.56 RG
-1.3 w 297 472 m 300.9037860217399 477.8103747466466 l S
-0.34 0.42 0.48 rg
-BT /F1 8 Tf 1 0 0 1 304 482 Tm (yes) Tj ET
-0.1 0.38 0.56 RG
-1.3 w 297 426 m 297 400 l S
-0.1 0.38 0.56 RG
-1.3 w 297 400 m 293.0962139782601 405.8103747466466 l S
-0.1 0.38 0.56 RG
-1.3 w 297 400 m 300.9037860217399 405.8103747466466 l S
-0.1 0.38 0.56 RG
-1.3 w 297 354 m 297 317 l S
-0.1 0.38 0.56 RG
-1.3 w 297 317 m 293.0962139782601 322.8103747466465 l S
-0.1 0.38 0.56 RG
-1.3 w 297 317 m 300.9037860217399 322.8103747466465 l S
-0.1 0.38 0.56 RG
-1.3 w 297 271 m 297 251 l S
-0.1 0.38 0.56 RG
-1.3 w 297 251 m 293.0962139782601 256.8103747466465 l S
-0.1 0.38 0.56 RG
-1.3 w 297 251 m 300.9037860217399 256.8103747466465 l S
-0.1 0.38 0.56 RG
-1.3 w 214 217 m 140 132 l S
-0.1 0.38 0.56 RG
-1.3 w 140 132 m 140.87086991901486 138.9456162854102 l S
-0.1 0.38 0.56 RG
-1.3 w 140 132 m 146.75952298103323 133.81902420788833 l S
-0.34 0.42 0.48 rg
-BT /F1 8 Tf 1 0 0 1 172 191 Tm (referenced) Tj ET
-0.1 0.38 0.56 RG
-1.3 w 380 217 m 450 132 l S
-0.1 0.38 0.56 RG
-1.3 w 450 132 m 443.29285216815555 134.0035388595644 l S
-0.1 0.38 0.56 RG
-1.3 w 450 132 m 449.31975309527604 138.9668690348401 l S
-0.34 0.42 0.48 rg
-BT /F1 8 Tf 1 0 0 1 388 191 Tm (no reference) Tj ET
-0.78 0.84 0.88 RG
-0.6 w 44 32 m 551 32 l S
-0.34 0.42 0.48 rg
-BT /F1 7.5 Tf 1 0 0 1 44 17.5 Tm (ACADEMIC ERP  |  COURSE SPECIALISATIONS  |  USE CASE 2.1) Tj ET
-0.34 0.42 0.48 rg
-BT /F2 8 Tf 1 0 0 1 519 17 Tm (7) Tj ET
-endstream
-
-endobj
-101 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Helvetica >> 
-endobj
-102 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> 
-endobj
-103 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Courier >> 
-endobj
-118 0 obj
-<</Length 4173 >> stream
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0 w 0 833 595 9 re B
-0.34 0.42 0.48 rg
-BT /F2 8 Tf 1 0 0 1 44 811 Tm (ACADEMIC ERP  /  CRUD SEQUENCE) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 44 799 m 551 799 l S
-0.07 0.2 0.31 rg
-BT /F2 23 Tf 1 0 0 1 44 759 Tm (6. Sequence: update a specialisation) Tj ET
-0.34 0.42 0.48 rg
-BT /F1 10 Tf 1 0 0 1 44 741 Tm (Create and update use the same validation and duplicate-code protection.) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 24 657 96 40 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 29 674.5 Tm (Admin) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 72 657 m 72 132 l S
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 132 657 96 40 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 137 674.5 Tm (React UI) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 180 657 m 180 132 l S
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 240 657 96 40 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 245 674.5 Tm (Controller) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 288 657 m 288 132 l S
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 348 657 96 40 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 353 674.5 Tm (Service) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 396 657 m 396 132 l S
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 456 657 96 40 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 461 674.5 Tm (Repository / DB) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 504 657 m 504 132 l S
-0.1 0.49 0.48 RG
-1 w 72 622 m 180 622 l S
-0.1 0.49 0.48 RG
-1 w 180 622 m 174.18962525335346 618.09621397826 l S
-0.1 0.49 0.48 RG
-1 w 180 622 m 174.18962525335346 625.90378602174 l S
-0.12 0.17 0.21 rg
-BT /F1 7.1 Tf 1 0 0 1 75 631.9 Tm (Enter and submit fields) Tj ET
-0.1 0.49 0.48 RG
-1 w 180 574 m 288 574 l S
-0.1 0.49 0.48 RG
-1 w 288 574 m 282.1896252533534 570.09621397826 l S
-0.1 0.49 0.48 RG
-1 w 288 574 m 282.1896252533534 577.90378602174 l S
-0.12 0.17 0.21 rg
-BT /F1 7.1 Tf 1 0 0 1 183 583.9 Tm (PUT /api/specialisations/{id}) Tj ET
-0.1 0.49 0.48 RG
-1 w 288 526 m 396 526 l S
-0.1 0.49 0.48 RG
-1 w 396 526 m 390.1896252533534 522.09621397826 l S
-0.1 0.49 0.48 RG
-1 w 396 526 m 390.1896252533534 529.90378602174 l S
-0.12 0.17 0.21 rg
-BT /F1 7.1 Tf 1 0 0 1 291 535.9 Tm (Validate role + input) Tj ET
-0.1 0.49 0.48 RG
-1 w 396 478 m 504 478 l S
-0.1 0.49 0.48 RG
-1 w 504 478 m 498.1896252533534 474.0962139782601 l S
-0.1 0.49 0.48 RG
-1 w 504 478 m 498.1896252533534 481.9037860217399 l S
-0.12 0.17 0.21 rg
-BT /F1 7.1 Tf 1 0 0 1 399 487.9 Tm (Check code uniqueness) Tj ET
-0.1 0.38 0.56 RG
-1 w 504 430 m 396 430 l S
-0.1 0.38 0.56 RG
-1 w 396 430 m 401.8103747466466 433.9037860217399 l S
-0.1 0.38 0.56 RG
-1 w 396 430 m 401.8103747466466 426.0962139782601 l S
-0.12 0.17 0.21 rg
-BT /F1 7.1 Tf 1 0 0 1 399 439.9 Tm (Read current record) Tj ET
-0.1 0.49 0.48 RG
-1 w 396 382 m 504 382 l S
-0.1 0.49 0.48 RG
-1 w 504 382 m 498.1896252533534 378.0962139782601 l S
-0.1 0.49 0.48 RG
-1 w 504 382 m 498.1896252533534 385.9037860217399 l S
-0.12 0.17 0.21 rg
-BT /F1 7.1 Tf 1 0 0 1 399 391.9 Tm (Persist updated fields) Tj ET
-0.1 0.38 0.56 RG
-1 w 504 334 m 396 334 l S
-0.1 0.38 0.56 RG
-1 w 396 334 m 401.8103747466466 337.9037860217399 l S
-0.1 0.38 0.56 RG
-1 w 396 334 m 401.8103747466466 330.0962139782601 l S
-0.12 0.17 0.21 rg
-BT /F1 7.1 Tf 1 0 0 1 399 343.9 Tm (Return saved record) Tj ET
-0.1 0.38 0.56 RG
-1 w 396 286 m 288 286 l S
-0.1 0.38 0.56 RG
-1 w 288 286 m 293.8103747466466 289.90378602173996 l S
-0.1 0.38 0.56 RG
-1 w 288 286 m 293.8103747466466 282.09621397826004 l S
-0.12 0.17 0.21 rg
-BT /F1 7.1 Tf 1 0 0 1 291 295.9 Tm (Map response DTO) Tj ET
-0.1 0.38 0.56 RG
-1 w 288 238 m 180 238 l S
-0.1 0.38 0.56 RG
-1 w 180 238 m 185.81037474664654 241.90378602173996 l S
-0.1 0.38 0.56 RG
-1 w 180 238 m 185.81037474664654 234.09621397826004 l S
-0.12 0.17 0.21 rg
-BT /F1 7.1 Tf 1 0 0 1 183 247.9 Tm (200 response or JSON error) Tj ET
-0.1 0.38 0.56 RG
-1 w 180 190 m 72 190 l S
-0.1 0.38 0.56 RG
-1 w 72 190 m 77.81037474664656 193.90378602173996 l S
-0.1 0.38 0.56 RG
-1 w 72 190 m 77.81037474664656 186.09621397826004 l S
-0.12 0.17 0.21 rg
-BT /F1 7.1 Tf 1 0 0 1 75 199.9 Tm (Refresh selected detail) Tj ET
-0.78 0.84 0.88 RG
-0.6 w 44 32 m 551 32 l S
-0.34 0.42 0.48 rg
-BT /F1 7.5 Tf 1 0 0 1 44 17.5 Tm (ACADEMIC ERP  |  COURSE SPECIALISATIONS  |  USE CASE 2.1) Tj ET
-0.34 0.42 0.48 rg
-BT /F2 8 Tf 1 0 0 1 519 17 Tm (8) Tj ET
-endstream
-
-endobj
-123 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Helvetica >> 
-endobj
-124 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> 
-endobj
-125 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Courier >> 
-endobj
-142 0 obj
-<</Length 4417 >> stream
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0 w 0 833 595 9 re B
-0.34 0.42 0.48 rg
-BT /F2 8 Tf 1 0 0 1 44 811 Tm (ACADEMIC ERP  /  OAUTH SEQUENCE) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 44 799 m 551 799 l S
-0.07 0.2 0.31 rg
-BT /F2 23 Tf 1 0 0 1 44 759 Tm (7. Sequence: Google sign-in and role mapping) Tj ET
-0.34 0.42 0.48 rg
-BT /F1 10 Tf 1 0 0 1 44 741 Tm (Verified configured email decides whether the account is ADMIN or USER.) Tj ET
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 14 657 96 40 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 19 674.5 Tm (User) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 62 657 m 62 131 l S
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 126 657 96 40 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 131 674.5 Tm (React + GIS) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 174 657 m 174 131 l S
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 238 657 96 40 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 243 674.5 Tm (Google) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 286 657 m 286 131 l S
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 350 657 96 40 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 355 674.5 Tm (Auth API) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 398 657 m 398 131 l S
-0.92 0.96 0.98 rg
-0.1 0.38 0.56 RG
-1 w 462 657 96 40 re B
-0.07 0.2 0.31 rg
-BT /F2 8.5 Tf 1 0 0 1 467 674.5 Tm (Auth service) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 510 657 m 510 131 l S
-0.1 0.49 0.48 RG
-1 w 62 624 m 174 624 l S
-0.1 0.49 0.48 RG
-1 w 174 624 m 168.18962525335346 620.09621397826 l S
-0.1 0.49 0.48 RG
-1 w 174 624 m 168.18962525335346 627.90378602174 l S
-0.12 0.17 0.21 rg
-BT /F1 7.1 Tf 1 0 0 1 65 632.9 Tm (Start sign-in) Tj ET
-0.1 0.49 0.48 RG
-1 w 174 581 m 286 581 l S
-0.1 0.49 0.48 RG
-1 w 286 581 m 280.1896252533534 577.09621397826 l S
-0.1 0.49 0.48 RG
-1 w 286 581 m 280.1896252533534 584.90378602174 l S
-0.12 0.17 0.21 rg
-BT /F1 7.1 Tf 1 0 0 1 177 589.9 Tm (Request identity token) Tj ET
-0.1 0.38 0.56 RG
-1 w 286 538 m 174 538 l S
-0.1 0.38 0.56 RG
-1 w 174 538 m 179.81037474664654 541.90378602174 l S
-0.1 0.38 0.56 RG
-1 w 174 538 m 179.81037474664654 534.09621397826 l S
-0.12 0.17 0.21 rg
-BT /F1 7.1 Tf 1 0 0 1 177 546.9 Tm (Return ID credential) Tj ET
-0.1 0.49 0.48 RG
-1 w 174 495 m 398 495 l S
-0.1 0.49 0.48 RG
-1 w 398 495 m 392.1896252533534 491.0962139782601 l S
-0.1 0.49 0.48 RG
-1 w 398 495 m 392.1896252533534 498.9037860217399 l S
-0.12 0.17 0.21 rg
-BT /F1 7.1 Tf 1 0 0 1 177 503.9 Tm (POST /api/auth/google) Tj ET
-0.1 0.49 0.48 RG
-1 w 398 452 m 510 452 l S
-0.1 0.49 0.48 RG
-1 w 510 452 m 504.1896252533534 448.0962139782601 l S
-0.1 0.49 0.48 RG
-1 w 510 452 m 504.1896252533534 455.9037860217399 l S
-0.12 0.17 0.21 rg
-BT /F1 7.1 Tf 1 0 0 1 401 460.9 Tm (Verify credential) Tj ET
-0.1 0.38 0.56 RG
-1 w 510 409 m 286 409 l S
-0.1 0.38 0.56 RG
-1 w 286 409 m 291.8103747466466 412.9037860217399 l S
-0.1 0.38 0.56 RG
-1 w 286 409 m 291.8103747466466 405.0962139782601 l S
-0.12 0.17 0.21 rg
-BT /F1 7.1 Tf 1 0 0 1 289 417.9 Tm (Check audience + email) Tj ET
-0.1 0.49 0.48 RG
-1 w 286 366 m 510 366 l S
-0.1 0.49 0.48 RG
-1 w 510 366 m 504.1896252533534 362.0962139782601 l S
-0.1 0.49 0.48 RG
-1 w 510 366 m 504.1896252533534 369.9037860217399 l S
-0.12 0.17 0.21 rg
-BT /F1 7.1 Tf 1 0 0 1 289 374.9 Tm (Verified claims) Tj ET
-0.1 0.38 0.56 RG
-1 w 510 323 m 510 323 l S
-0.1 0.38 0.56 RG
-1 w 510 323 m 504.1896252533534 319.09621397826004 l S
-0.1 0.38 0.56 RG
-1 w 510 323 m 504.1896252533534 326.90378602173996 l S
-0.12 0.17 0.21 rg
-BT /F1 7.1 Tf 1 0 0 1 390 331.9 Tm (Map configured role) Tj ET
-0.1 0.38 0.56 RG
-1 w 510 280 m 398 280 l S
-0.1 0.38 0.56 RG
-1 w 398 280 m 403.8103747466466 283.90378602173996 l S
-0.1 0.38 0.56 RG
-1 w 398 280 m 403.8103747466466 276.09621397826004 l S
-0.12 0.17 0.21 rg
-BT /F1 7.1 Tf 1 0 0 1 401 288.9 Tm (Issue session / reject) Tj ET
-0.1 0.38 0.56 RG
-1 w 398 237 m 174 237 l S
-0.1 0.38 0.56 RG
-1 w 174 237 m 179.81037474664654 240.90378602173996 l S
-0.1 0.38 0.56 RG
-1 w 174 237 m 179.81037474664654 233.09621397826004 l S
-0.12 0.17 0.21 rg
-BT /F1 7.1 Tf 1 0 0 1 177 245.9 Tm (AuthResult / error) Tj ET
-0.1 0.38 0.56 RG
-1 w 174 194 m 62 194 l S
-0.1 0.38 0.56 RG
-1 w 62 194 m 67.81037474664656 197.90378602173996 l S
-0.1 0.38 0.56 RG
-1 w 62 194 m 67.81037474664656 190.09621397826004 l S
-0.12 0.17 0.21 rg
-BT /F1 7.1 Tf 1 0 0 1 65 202.9 Tm (Open permitted view) Tj ET
-0.78 0.84 0.88 RG
-0.6 w 44 32 m 551 32 l S
-0.34 0.42 0.48 rg
-BT /F1 7.5 Tf 1 0 0 1 44 17.5 Tm (ACADEMIC ERP  |  COURSE SPECIALISATIONS  |  USE CASE 2.1) Tj ET
-0.34 0.42 0.48 rg
-BT /F2 8 Tf 1 0 0 1 519 17 Tm (9) Tj ET
-endstream
-
-endobj
-147 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Helvetica >> 
-endobj
-148 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> 
-endobj
-149 0 obj
-<</Type /Font /Subtype /Type1 /BaseFont /Courier >> 
-endobj
-168 0 obj
-<</Length 6485 >> stream
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0 w 0 833 595 9 re B
-0.34 0.42 0.48 rg
-BT /F2 8 Tf 1 0 0 1 44 811 Tm (ACADEMIC ERP  /  API SPECIFICATION) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 44 799 m 551 799 l S
-0.07 0.2 0.31 rg
-BT /F2 23 Tf 1 0 0 1 44 759 Tm (8. API specification and error behavior) Tj ET
-0.34 0.42 0.48 rg
-BT /F1 10 Tf 1 0 0 1 44 741 Tm (Protected routes require Authorization: Bearer <token>.) Tj ET
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0.5 w 44 686 215 28 re B
-1 1 1 rg
-BT /F2 7.7 Tf 1 0 0 1 51 698.3 Tm (Endpoint) Tj ET
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0.5 w 259 686 100 28 re B
-1 1 1 rg
-BT /F2 7.7 Tf 1 0 0 1 266 698.3 Tm (Access) Tj ET
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0.5 w 359 686 192 28 re B
-1 1 1 rg
-BT /F2 7.7 Tf 1 0 0 1 366 698.3 Tm (Purpose) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 44 656 215 30 re B
-0.12 0.17 0.21 rg
-BT /F2 7.7 Tf 1 0 0 1 51 671.3 Tm (POST /api/auth/demo) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 259 656 100 30 re B
-0.12 0.17 0.21 rg
-BT /F1 7.7 Tf 1 0 0 1 266 671.3 Tm (Public when enabled) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 359 656 192 30 re B
-0.12 0.17 0.21 rg
-BT /F1 7.7 Tf 1 0 0 1 366 671.3 Tm (Issue local demo session.) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 44 626 215 30 re B
-0.12 0.17 0.21 rg
-BT /F2 7.7 Tf 1 0 0 1 51 641.3 Tm (POST /api/auth/google) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 259 626 100 30 re B
-0.12 0.17 0.21 rg
-BT /F1 7.7 Tf 1 0 0 1 266 641.3 Tm (Public) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 359 626 192 30 re B
-0.12 0.17 0.21 rg
-BT /F1 7.7 Tf 1 0 0 1 366 641.3 Tm (Verify Google credential and issue session.) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 44 596 215 30 re B
-0.12 0.17 0.21 rg
-BT /F2 7.7 Tf 1 0 0 1 51 611.3 Tm (GET /api/auth/me) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 259 596 100 30 re B
-0.12 0.17 0.21 rg
-BT /F1 7.7 Tf 1 0 0 1 266 611.3 Tm (Signed in) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 359 596 192 30 re B
-0.12 0.17 0.21 rg
-BT /F1 7.7 Tf 1 0 0 1 366 611.3 Tm (Return current identity and role.) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 44 566 215 30 re B
-0.12 0.17 0.21 rg
-BT /F2 7.7 Tf 1 0 0 1 51 581.3 Tm (GET /api/specialisations) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 259 566 100 30 re B
-0.12 0.17 0.21 rg
-BT /F1 7.7 Tf 1 0 0 1 266 581.3 Tm (ADMIN, USER) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 359 566 192 30 re B
-0.12 0.17 0.21 rg
-BT /F1 7.7 Tf 1 0 0 1 366 581.3 Tm (List specialisations and registered courses.) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 44 536 215 30 re B
-0.12 0.17 0.21 rg
-BT /F2 7.7 Tf 1 0 0 1 51 551.3 Tm (GET /api/specialisations/{id}) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 259 536 100 30 re B
-0.12 0.17 0.21 rg
-BT /F1 7.7 Tf 1 0 0 1 266 551.3 Tm (ADMIN, USER) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 359 536 192 30 re B
-0.12 0.17 0.21 rg
-BT /F1 7.7 Tf 1 0 0 1 366 551.3 Tm (Read selected specialisation and course list.) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 44 506 215 30 re B
-0.12 0.17 0.21 rg
-BT /F2 7.7 Tf 1 0 0 1 51 521.3 Tm (POST /api/specialisations) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 259 506 100 30 re B
-0.12 0.17 0.21 rg
-BT /F1 7.7 Tf 1 0 0 1 266 521.3 Tm (ADMIN) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 359 506 192 30 re B
-0.12 0.17 0.21 rg
-BT /F1 7.7 Tf 1 0 0 1 366 521.3 Tm (Create a specialisation.) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 44 476 215 30 re B
-0.12 0.17 0.21 rg
-BT /F2 7.7 Tf 1 0 0 1 51 491.3 Tm (PUT /api/specialisations/{id}) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 259 476 100 30 re B
-0.12 0.17 0.21 rg
-BT /F1 7.7 Tf 1 0 0 1 266 491.3 Tm (ADMIN) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 359 476 192 30 re B
-0.12 0.17 0.21 rg
-BT /F1 7.7 Tf 1 0 0 1 366 491.3 Tm (Update a specialisation.) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 44 446 215 30 re B
-0.12 0.17 0.21 rg
-BT /F2 7.7 Tf 1 0 0 1 51 461.3 Tm (DELETE /api/specialisations/{id}) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 259 446 100 30 re B
-0.12 0.17 0.21 rg
-BT /F1 7.7 Tf 1 0 0 1 266 461.3 Tm (ADMIN) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 359 446 192 30 re B
-0.12 0.17 0.21 rg
-BT /F1 7.7 Tf 1 0 0 1 366 461.3 Tm (Delete if no course references it.) Tj ET
-0.1 0.38 0.56 rg
-BT /F2 13 Tf 1 0 0 1 44 418 Tm (8.1 Expected errors) Tj ET
-0.78 0.84 0.88 RG
-0.7 w 44 411 m 551 411 l S
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0.5 w 44 372 100 28 re B
-1 1 1 rg
-BT /F2 8.2 Tf 1 0 0 1 51 383.8 Tm (Status) Tj ET
-0.07 0.2 0.31 rg
-0.07 0.2 0.31 RG
-0.5 w 144 372 407 28 re B
-1 1 1 rg
-BT /F2 8.2 Tf 1 0 0 1 151 383.8 Tm (Case) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 44 342 100 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.2 Tf 1 0 0 1 51 356.8 Tm (400) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 144 342 407 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.2 Tf 1 0 0 1 151 356.8 Tm (Missing or invalid code, name, year, or credits.) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 44 312 100 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.2 Tf 1 0 0 1 51 326.8 Tm (401) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 144 312 407 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.2 Tf 1 0 0 1 151 326.8 Tm (No valid sign-in session or invalid credentials.) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 44 282 100 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.2 Tf 1 0 0 1 51 296.8 Tm (403) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 144 282 407 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.2 Tf 1 0 0 1 151 296.8 Tm (Normal user attempts a change, or Google account is unregistered.) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 44 252 100 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.2 Tf 1 0 0 1 51 266.8 Tm (404) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 144 252 407 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.2 Tf 1 0 0 1 151 266.8 Tm (Requested specialisation ID does not exist.) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 44 222 100 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.2 Tf 1 0 0 1 51 236.8 Tm (409) Tj ET
-1 1 1 rg
-0.78 0.84 0.88 RG
-0.5 w 144 222 407 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.2 Tf 1 0 0 1 151 236.8 Tm (Duplicate code or attempt to delete a specialisation with courses.) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 44 192 100 30 re B
-0.12 0.17 0.21 rg
-BT /F2 8.2 Tf 1 0 0 1 51 206.8 Tm (200 / 201 / 204) Tj ET
-0.96 0.97 0.98 rg
-0.78 0.84 0.88 RG
-0.5 w 144 192 407 30 re B
-0.12 0.17 0.21 rg
-BT /F1 8.2 Tf 1 0 0 1 151 206.8 Tm (Successful read / create / delete response.) Tj ET
-0.78 0.84 0.88 RG
-0.6 w 44 32 m 551 32 l S
-0.34 0.42 0.48 rg
-BT /F1 7.5 Tf 1 0 0 1 44 17.5 Tm (ACADEMIC ERP  |  COURSE SPECIALISATIONS  |  USE CASE 2.1) Tj ET
-0.34 0.42 0.48 rg
-BT /F2 8 Tf 1 0 0 1 519 17 Tm (10) Tj ET
-endstream
-
-endobj
-173 0 obj
-<</ca 1 /BM /Normal >> 
-endobj
-174 0 obj
-<</Type /Font /Subtype /Type0 /BaseFont /AAAAAA+LiberationSans /Encoding /Identity-H /DescendantFonts [355 0 R ] /ToUnicode 356 0 R >> 
-endobj
-175 0 obj
-<</Type /Font /Subtype /Type0 /BaseFont /BAAAAA+LiberationSans-Bold /Encoding /Identity-H /DescendantFonts [359 0 R ] /ToUnicode 360 0 R >> 
-endobj
-176 0 obj
-<</Type /Font /Subtype /Type0 /BaseFont /CAAAAA+LiberationSerif-Bold /Encoding /Identity-H /DescendantFonts [363 0 R ] /ToUnicode 364 0 R >> 
-endobj
-177 0 obj
-<</Type /Font /Subtype /Type0 /BaseFont /DAAAAA+DejaVuSansMono /Encoding /Identity-H /DescendantFonts [367 0 R ] /ToUnicode 368 0 R >> 
-endobj
-178 0 obj
-<</CA 1 /ca 1 /LC 0 /LJ 0 /LW 1 /ML 4 /SA true /BM /Normal >> 
-endobj
-179 0 obj
-<</Filter /FlateDecode /Length 4441 >> stream
-xœí][%·~?¿¢XYI] Ã@O{&»Y IyNz“,ãq²ÿA•Jb]xêÔL'66ĞÓTI¢x•>–N»€¥ş7ùÉOÿîÔ¯™À(%O¯?ÜşzŞOóOÊ.qÉdÀaúñ·ßşÛôçÛ_oè pkş´ôzıáæÀ—<¹€Œ“Cb˜~ı‹iOüñO·o~ÓŸşv“QbŒS’ñÿxs&—S¦ÉÀTûïˆÒÿ¿şòçßüıÇÿ{ıûôí·ßüòù?¿Ÿüôİw¾¾ù‰rÚ 3õñ—Ï·o^ş£mD˜Ò&lcnŸË“€õYfìÏºÂ±L®Ä'WRä:ÿØçÿuûü©ÎÏmL™Gh2¯x½©÷¦àçŞaôZíİh.•“Ë”äÿ9PårGì\şî÷ŸÿĞ§â.úEP8)>…$35R{fb\	JŒ¼¡øY Yù=®ç	›Gf	E=³Œ»'–Íïy7îê‘:nÌ»q7ãP ùÆï~;îú­5înœ[ù
-IõªêÙ{Gì*ŠVîQ­ß–09^|nG\¿9µ‘?¼Ü¾ùDxYâK^şxƒ9èÀ™\ÁÄSÄ8½üpûÖ{ ï¦—ÿ½±dD&?½ü÷4>¾ÜD/nÊ9OÏ¾³#ÚÌeÍOVLù	©1æ9‹‹1zàØ™	Ñj0{$«!·ï±øˆ½}m ïJ‰¾`]k9D,™èœ-Vsv6†Ây¨ìRNàÏƒÑ VƒÙÃœ£±{©­Ñû”a4ä/\9ºœsLPÎ­áª™Ø|CÃÂĞ}¬º£D<9Î~ü;¢ícåÄÇòâc¶¸/«Ô–Ñew}ÃÉaö¤äbÂ”¡X=ÈèaÎ‘JkØjÔ‰CîXZ2ùd¸Ò—Ä6³‹å2Í‘“$&b„­r³K‰e¬s×·…~w-[¶äŸÌ±,W°ş‰ó×lyi§»÷dğÚ•ã„[W†°ø2<‹UËÚÅç¼çà=ƒ÷T¼§gïéÉ{ÎŞ3{Oä=§™¾<ç?Í}¥âüSÛòÜ.Ïs\?WÇOóïì[ßçñ<µ¾ıYwH'$'‡uó@ç½ÄxG:°Ùé Ã0¥6Râ²D¼Åü€ 9mÒ‡Å’!PRÚlüîzæI>”œÒè‘¬¡Èhàdeõ ¾<ÇU£‹‘|¬Æ/^`18X\ÍQ*¸ÁÈÊâŠ¹ù#aÆXváö€+°†²Øå§Åµ‡GDbšÏe}Øë0Ùµx]µ¶•˜—‡[><VÛ­ğK)<0ûğ5‰”cÃÈf<—âf¨ËR\Y5“êñlxÉÕ*˜¤p°UŞ²kÛ¨iX–ÛÚ"ù¯^à“•)Râs~Á[šúš°ÿ BÌ¥¥ÅeÃà¸<àæ2Ú&{ß`.#|lé9ç¢“³¥?[±—}v•¢Vë6“š)s3k«9 øGÜÆZÇõ¼b7èlœ¯\Û?àv¶û¤LàĞFÖ"Qç˜|de=¤¬ÇµÂËÉ eµ/ç{Ë´ì-¯ï°Ì}Ÿ½!4ÓFŸ¾J%zr{÷óI ÿj»ê‡"µŞñÚañz"4÷È—-ñ¡è·¶İ7Ü
-_w5Sƒæ/K×\‡Â#bòHåpöUª0·w-ÛVØ¡Ö²È§<9–ŠV…¶Ä;ë°† »7q/ß‘‡–?0dPìÛV²@Ç:l³íĞ@.9áÖv#5_Ê.dÏòÖ8÷æØAFôG ‘N“Ñ‡Xv'ıÜMsÑQ[`îF8:Ä´ìÿñå&E§ŠÍî¨ï‚¿Ùñ4$*œ¦ÏeLwG†àe¡FIZ#MÃH¿²’¼AÖü”)d^8I
-ó®l…GYã Çá†õ¡ÉÌw‹º#·x—O0Wí;·Èuó§ZYUûÒntŠ2IoL@wÅ!§í¦8ïÏÊçğ@˜?3uÇº³€|W<HRóY†`¢#ĞuLM?Ï¯D{1½Ú¿e<ÇMÏÛ<Ô{ksŸú¹úQÃZ›Ph3§1NsáIÿÔ°ÚÜ³¾i—‹İë\!¶<ÔÑÑÚØ~šzëLGHp[qE|›-.~Üä6.?iWî:n$¹ğTB,Rª¼=+t‡ê3gúHn–•“h€u4hZ”5×9W&}2Wğy4búğ¨G	òèÍ²<ù’ç†pßs=»›‹ıw©/ş‘lßàEß|K[Yl´¼¶ènAñØÂWuÃkîÕ:îzÚ]ë=±&•™ëJŠZ­’\÷-eY§>ğÌGä‘Uî>®ÍCùG.zµyıÜ?øÄ?B÷>A`ÁÚOš'¬ÿò¼T)FŠ?Èg	è¥ğ'ÆFÏF3=œúÆı¤
-¹àQ^]ê<ÎÆv6îıtŞ»ü¦+—ës^6-îîçr"vk½<¶ærwÍÄÁyŠ9¿åª±=ÛÏS‹{İ×æï§‡–¸ØÙ…ÅòK«>‰ûÈÖ£ß'ïùy‹ë3K58­ãÊ*êÆ±«Ñ9œQÍ“¶yüL(÷³Br«>ªAÌs[õPişû3fîg.Âàæ2ø©‚*j«ö¬2í§!¤¥ßVíù¾yÂÍ+¬…\qHn%|•¸(º*çƒÊìô¼gk>şDÚ{úk U?µDQµ-õŸzÇcÉnÎ^fÈG[¸ıè(‘‡§6v˜ÇÔ›lñópmÕÅòæ ñIm¯W®8£9\( ß¬\ÌåÊïg@BšÌaİ<•Íö‡%/n,ÍÄC&²nø^o3ÎX»Ÿ÷8KW¼ÁGu8ÿä¸»X/™û¶Ú+Ëwf¼ŸÓ GAÖVs.ÛF¾¤ÔûY. :¨æ©ëi¯Ş	Ø2,ğdnºŸ±BÑ³îıèlô³Ğ_¤ü÷V¶–¤:Ë”³¹OÎ(¥¸ÙûÔo£Ã¨ì—ÃÑu•;t´9¢”´Ú<l¥P(†ğR«ÁB^ï€™`¶Àèb¯ö:l~ÙëÙÀŠM€÷¹›T©øfI'W–W{wÄfR'.4ıP?„4}¾9š¯
-¥‰CtœÄ
-	"B•ìå¢@”³<ÇNKÓëÍ%Ÿ–JEWoêef»äŠÂI¡”C	•Äˆ§×8ààãLÈ0CÎˆA®ut‰äFp\˜(Q¨D”÷²kÿŒc Jõˆ¦ ¯]x¨·^‚KYh$›ºÊzıœdö¹µÄJ¥LuX8ŸS.¬$acz½U¾bô¥‘sÈSå_DTiÀÙ!Ì"óU2ï,’X'ñUVaª¢C;'ÁW™âT…\ ÌÏ‰ôóôz›ÕáS©Ôª§©ª-xŒ3mJíß×¶Ş<}–ÏB\zNò{¦BQ„!¸Å^ôœBY®ªîP$^Ğgµ
-¡QN´Z®s†J.È‰â´ü„ ¯-£Z!](„I+.°ã!®4,Ô\Rae(S5ØÅf„F(¯¬K¨‘ jo1D¡eª<6{Åœ¢¸²l¡BÌT†)HYyŠĞ0q]Şğ)¡g¹bÖ½¯Ò6^*´Ù‹ç>³k¾©gU•ÇIY¨ª}5{áªvh#5>‹Úy©-§Äªö ^>L¸mP‰¢v¹65äXRU;j‰—TÕÎ­sÓMI¢÷Ii°äªuĞº.¹~Â¦ëf%KŸ\&e=’”cBme¥TB3³f¥TfiRv[Ê¼¦nßÑûºöÒì{v¡BÌÕD‡Z(³¡,®%´YîÕA›
-U4”¦á¨B«Ú>½ŞRûôù6œ~¦ŒÀ0FZBH\Í9‚Íàn¥±Š%zñj½-ÎRr™Ã¡Ü>œÅUÔlb®qd„×¦8(ÜÕ¦ÂµR°
-ìİTh³d
-\Ëçš(æ¤âIÙ Î>İXU¢RV­2Z·•ùºŸ¨©<JeÓî{*ëvmüzûŸùš¬¼ÌßnÄÊëıó5Ù±^³ÍrÍö=³¿gö÷ÌşÙß3û{fÏì?ÛÌş››ƒzï>Ä˜äRÍ—ñwÄñG0ĞöÅ©ãW‰&¦^ÿ]î;Ë«ÌÌÜkáJÄ”5ÂÇ0_‰4_¢¼ğ&j}ö÷íÌ¡ì÷c-vÉ¼Ó÷v\Ù²²z(Ğçkï9ÒïàKJ–;Šı¯å-\L›—úñj«G¶¢5”ÙƒïuáİU…“½“{È•Œº©‘G¢£Û4+d3YO‡öt†cÜ!ˆä|*H
-ˆmb8èq4±ÉfÓñ~{aæÄ`4ô÷S æ¤|ÈšÜœÃ\µ½@“İ~‡=xZ‹ÖbË\H-}ÛĞïAlÙ²ÅkJÑ–½SZ×Ù²ìĞ´\S&oÈ•-SŠ½¶|ß×%öï¸Œõ²úæ„¥$)®-Û×óQX@kV¼8/˜íŠœ‡Ëdjo)ŒÅÚ1ÜLV¨¶¬3OXÁ½ß¤x8åôÛÆ_¿ÀqÅËRÃ®ò{lmì]Â"TñRÉ1wl¨}®ğ|Ş<¥ê‘·ŸO17¸`u’Å¼€ãÌ‹y=úÑsƒVgh,.`uØÆÒĞu$Ç2£«³;–†¨S>ù†(4€|Eò7 _ÛWA'i$‚ sÖØA=mP¨ĞØĞä|k´„B•	jX…°Ê®hø…°IyÔ‰>(kH‡¨©­Á>ÄŠ\:<¹È9¤b~õ<É¥UV@Sôrª\CRÑïà¡a	MÏ¸Z±Påœ”lbrHCV2Ú(aq‹Åˆ;|Hhr,+=u‹ÅHr2%m9B#Oj¤N)¤5<#×“3®L[¨ó»û€æ£øp¡UïV.%49Üƒr>¡±òÏå÷åùêŸÛSÕ¦}Nu€U¼õ£®ZB?«ÅªÃóJ?eÑõÓ¸’±B„”6Ú_é¬Ã J»
-0PvĞ¡e/"¤ìJ!BÊ;"¤,uA>†Ikˆdÿ S†“Ğe¸“†g†ã g8g{¸tHHz…†³7è¨/õĞ±¢zQUF
-Úêak‚ ×A¡;(Ôâe\£B#²vTHEàæX­q¿ÕB8¢ÿ‚#ö$¡P!•M09’Î 0GzÒHçÈcùn`§#3j”µ§ĞÇL;`Û•¿°ŞóÖßÓú{ZOëïiı=­¿§õŸgZ£bÏöËW‹=(â£ıwo¾o—÷Y/T|ø	‹!d–šN¾£åJÁ%XìÈåk.¼{şù©JìÕ„^²Û6ĞyXf8$>YXåõÚC2z\«†ØpúÓUX·£ÚU³ö`õ…ÃÅ½M}æg=ÈçzAÅœ„EúárÉ,XÖ¿oîáe‡å«Ï8äkzfÉÄâêj)?±'XjàëX÷º©)+[ìf½ÏŠs×|Ø¶rÓ ¯—9Í5êû0A˜öz¹âûÁãŸRö|ó:âÇûgTPÍ–7ãÊ–ûiQ’w·ø‹’I_ÿeŞBáİ=ÃCéDš_CÁãRá×şåŞŞñ>şÓ/^ıÍ—°h|Š¨¾Ê3,Ò‹…£×9Óì‘¬ÙèÑşAv9Éû¦j¨ñíw>’ò“«f¿=ÌÉÙ
-—mU ˆvfb?Gû›)ûîQ fê°bö°×a­—QÈ9%uxÄlõ0W-ÕZB4Ù5‡B¼:‡m‰¦•˜&º|Í_	‘J~`([$KÚAˆÓîÛDÇ¾„¨‚ˆ=‡©A¸ª¨ŸÔDWêÌ¾b×*ÆúâW¦ gXi\Í°š9QÁò‹ê-Z`e9w‡ƒıkÄ~uûUØÿ‘ñ, 
-endstream
-
-endobj
-181 0 obj
-<</Filter /FlateDecode /Length 7206 >> stream
-xœí][¯Çq~ß_1ÏÜêêª¾‚ òˆtòà ¶	ø9alÁ‘+Îÿª¯Õ3[gwd)Z$wjfúR×oªzzŒÃ\şlv³ÛoŒ8L&CÎiûüıåogíVÿÆd¢ÏiC€d ¼Û~øóåOÿ´ıõò·p¾´Uñ¿qønÇ$ÚLŠ‰6“ãö‡ßnGâß]¾ú-nßıÏå«ıï¿şñï?üïç¿o_ıÕïşåÛÍnß|óşÛ§‹İÀbŞBğşr17“ÅÍdïriı@üá»Ë‡ß•û¥í{ş9oÏõG2)âf¬‡Ù‘gj4Ù· #ÄHP©„ÙÁöùbœƒC&“Ù¸²1¥P‰ä0áf‚M9`ˆLô&c¢Ä$›sâ2yt~c} ›R¡’ÉÙAŞÀ %GXiŞ{Ü>_À²6F€JH709BpLD(mÎ !•ˆ„ÖmŸ/Oû˜K_oôÅ)Ä•È}À†Ü)a•ˆ”€¶Ï¬ãK®’­.nT¦â21x–	6âi{ä¹01Ø”òöùâ+‹êÌ€¹—hó…™É¥Jt™
-ãct•K!T)U@‘`Üb(´Î¶Ú_ìÛÏgşi¼ó.VBğÙXòe3LôÁØu¬±Ñ'X†¬ñ1ôqÔ‰„ Æ uÎLõB–ü	Ákc%vN2‘ˆhÇu&§Uóº„B@ã’G’²dbğ!­bŒuiÑ¦¡ÏUq».11x¨Š;ô©™ÁH¹
-½+31ÛŒ«â3ÙgÈN	#aU»nNLLœ_MÉ™RDi§…˜ÛºIWÁ¦Î7…jşÏq©£®¢QGU@€‰¬± Öù®bZLô1Ø…Î7m¨÷7n1•µ¡r»ñÕù®BL¬ÚPeĞÄÅä” ¶)Vç‹.¸$€iÁ‡X»ºâ|»I(ÓĞçH]½«ÄàrSÀ¦¬LÎ„6¡ÖÎ—é•V»0³M±YP3&W¦	³bb$^š [˜æÊäL)°“.ÄœSÚŠÉ;Ï<k?/Â=ˆ§#MV§âÚ}wP(‡*\Ùœ”p{’ÂEN^	g:¹*¯”€pÒSZÂ±
-Ï/5@D‰©,- „œ…VµĞãRZ5Pª©®"¦MÅñOØ€•Ó\DP†%#°´B¯§ÉZiÔ-â¾ü'ƒ°9mÆ¡ÇÍ y(`á@d(òéŸø€>`bG‡6ğÁB^éÚ•ê¥ˆ^½ÛµÈÌæ‹]ˆãb“=ó2‡6“cğÕì‰Õ|õé£YšƒõÖ•ÁRm“Å¤2¨F+3±tŞˆ&æ ›Iùßä¨t~ ÎÿíßŸÿ<ú÷©å-øÔøS¸ûF"Û®rÏ5
-lç°WJåØzQo}’llèäˆh	ŸãkÄ‡æUeØ|™v¨·îûÃÈ„°ÀrIi…~?€åª: Çú‹v'¦ìEÀ4ÑT‘êƒ‡)Ùhí‚Á‹ÕO¹ßşØæØtlM¿ÿtùê#m`MğÓöé/¨Ï),92@6àòöéûË×Ö}³}ú¯âåD›İ>ıÇÆ'|9ñáÓÅ@°là>¥Í óÕ˜D}xI]Í2,~&q¾ÇÕádB°Àúp\ĞN¨wDíDj'¬ÅÌìè'Ğ–`MÎÁfLó–§r†"æDt{Xµ;ÔŞ½ÒÖ¦’‰)‚Ít»à” PïĞç¡Í]çâşLÚ-êÔƒÂ,•‹êx_®¦A§uî6÷×(z‹6.ŒÃf‹I2Ló›ñÉÖt ê6›oÚlì6«‹õí¤wŞüß°óæ
-£	“K0O€v)w¨}ÄÜNìµ@gInnÑÚ(úP'Øx•LŒÏìõæØÔy‹}…aª} 6Õ³Ÿ`n‰r÷b[ÅbÀJ“	LÀ¨k- +3†ÕÛZï¬õÉZï­õÁZJõ}´–¬õ`-}¨ç
--Öc_E‚ÖšT3ŠuŠÜniƒÛcº.Ú°,QœÖ ~ ¾0]Ø4èj"t?mo{tVì<xÄ›½8ŠB¢>i'|S'Â„!O{iS&²Ağ´¦šf¢‰Öåã¼ƒ´Îµ>ôÎ+€p&°ÙN¤wZ hXGèğöõ¶¢2u'Y9¡Š>jS×NèÚğNÓïê<Ô™Ó{m§õgz¶İpQ¡ûØ&’!&kóùö,U]TÕä\ÔL‡üi5ÑøŞ¢/wÎ.ôÀ+n*RHW`J9F+Ì3j£ROœf¢jéw££;ì@:¿¤hûÒ’rƒî1¥èïT¾Ç÷ù|‡[º‡U«ÈU}Óïø¨ŒJœ½g¸îñ>RªZéF«Jê.×·(ƒTÑF…‰:wÕ@¨ºW5ØÖ’{<õ:Üû,ÍÓUîîf®zmTº&ª2×äñŠ™KÎiÔ7‰ƒw*ÃÂ>)[°ïÃ§;€jì@UE—ºÏÏQíCÓ ğ>|âìôVPêPzO©ƒ†ãÑoßpÛó< ã#rAƒ	¡T·8x^3ÀÔà(•BXJ1—éÑ&ğÀx†©¼D¸›M¶\6ajÎc£rõ¡âm2à“Í¡Ò89ÁTô	×Xlâ*wb“ñÙ†JÅ”J-ƒé©$8
-Ù"×š³ü`ÅT¨çÙlÈb²P©d1äÒDæ+|Ê•JåÕrkx‚6”N\¡bJ1æJõ™«Ÿ/LçrV)©ØÀ .¾OŠg[¨à#Ï•YÎ•¦Bõ…5¾´Ì°TÛğÌHÏEYÇÌÅ:jÏL/e]Ç¢È¶µÁ"J¥dÁQ•^º1•…\íYî¥´X~~¾8Hıà™¹0(|œ(S–:ÈÆ…dÓÚ;“C
-ıæ:Tç¬±¹hØœ)Å=˜œÄ…_Î•Å(9Ë´ P>ÅÀä‚õRfÎ9ã2á"^&ú ¯ºÀä”k)p(sh DrCÇB.D²Tô¿ê£¯3@*Ó›ò”kAZôÜ92æòjL†JéxXym“ÆÆDŒ¾T^…e2™|*†2Ì¸Ki@X<›?¨·5Oñ|‘—#hC¨ƒè#u³£>Ë³À`\ˆ©·ÖŒ•¢^Úg†ÑØìòÂŒ¦,#¨LìüÂÈá+Ã;g1µå#R
-˜X%ljt‰a29øL›”-æ¢°èfşY*ÕRg0óm6©]d¹€EÉò`°)bÓY²<l^L$”›,O0ÄÅ˜ÍºÉ0Ó(lÒ¸˜»Ñ/†HÀ’¨ö<L– È,nÂ®	ª]÷Ÿì6¨<_oQh‹W-6”²—7å2Êq.¾mLiñ„cö‹×ŒZ<ìàéâ'ûç=Dµ8ú!Õ%,X‚ÈĞo†f-ÁI¨áÊ†Î.ao¨÷$§),µ[M¾…İ¼z¤®V3M±Çu·ØíÍºRhUÿè l&¹è¹Œí\­gï‰ebâˆ¬ñÀ¬ñÀ¬ñÀ¬ñÀwc?^¸Í8^ g°¿p Î—´¼îÖ/\Oú [$ÖçR_ÏD•À{736}! twVH-œ)œ|ÔîĞšòjçjª5j))µ§°Ä\•q¼Ÿ×œ¦ÍxŒX+Í{â9,Z+ÍÎ™1:$“<¯š ‡PÅ˜fâïşlY_}éBš¶Ë¤âÓø
-‚5ø…Ô Ê(C*V´ X&²½­á7¤QÖPr1d¿„õÙæ]’è•‰ì VìÊÔ„®B«]]´¢„DvmÓ­D[Z\M„êû¡øÉ°ÃKŠSu¶ŠçyaÑW;À]ñë¸€»ˆ…›açã2F*¡¥ãÍ
-/#±8ı„«„ãà™ØÅO7ª.‚lŠ?Lv×9Uß¼(/‹ÛÖ)QõÈ´Îª÷IrŠš£Ï’§T£Â¯R	!AJŠZ¨!)Sªq	Â*ªA,/9TãN­
-¹É¥­R¤A‚Uª!·Š´k5Õèaµ j¡<Kk¡õH»¢
-
-N6HML{¥
-:¦Q‚k· :Z“`';‘Q´GQ9£nûäW*ù4¢¸`èˆ÷÷Åt8rHBJt`)}P¤¦435jÀ©{"I5pJ*ô@^B÷F“F2àœ4§üºé‘‰ÒH‡À¤)±VCoµº€Q¥ƒ¨hV¸‘	y…Ë™àX8§	£…›€[¸¼	Í…sœ ^¸Ñ	÷…ËÂ;ÏgáÇçÓ†ğùòÉDÄ‡ù#"É|Ş™AG>‰ø4£D$›\"ê‰g3 ÇSœˆ¤ãiO]ù`8ãó|†|>mÎ¸ÿÊÜ×9<Ã9<Ã9<Ã9üj‘Ãf²Â]™,—8«Y“¿#“¥f€™¬Ó™¬+¼R×jªlWûHÚ‰ºHŒßpg<¼æp~¡è›däâ­ŒygœÅjb_’‘ëïRòW÷ƒ‚«ùà€«Ë;\Í46q¿‹é©@©¶füOJaXBªXÊíPE
-G\ÍÄ®f"c©¸k&€5¥xÖLd'ëwÀ*•ü
-ÂRmŠ¸–J·q‡ëRaX0`*s° ÅTæİñï@–©ğhÅ Ùa5¯Àj*»Ãì`5XMÙMXíı8xæƒ‹G©™	±Q6èy£†zQ»wÎä¬ö¼ÿÃV3‘ãJ\gÏd†!^rÊ{ßK/“§Lå=°…ÿLŞájïC/şL‘2‘‘®âgrÊ±/%¨ªâ},xMÂj¦1¬v+¬fr èÏ{W31ôåU«½OZâjLnÅµi-Llu¸iWLdhVdòW3qÁÕƒàÚ-WÏƒeƒ#pËÎEŒ—íp@Î¨Ã9ù	0$Ÿ‘¨Er_ !¨…¤Dj’ÒKjÊ@cS£jkºgW\-Õt`A©Ğ5JåøRšÉ@¢Ò f•Æ7Ğ­4Óƒ¥1´\M½ëê°–.¢bğêH:nH½:¼@úæòş›[pusy+®îÎqÁÕİ®Ï(ÓãŠ§á›çƒğâóIx|ù0%¢Ã|ğqd>¢Õ˜³ƒÕ2<Í'?Èæ#¢zâiRÄÇñÜ)éx>1W>ÊÎğ<ŸzEŸÏÇ3ì¿2!÷ àğ àğ àğ ¿Vàğ†ù¸ıÎ8×óq”ÓX’4òq·ö¿ø)CœÿÉ%É“£ó›É}s ±ee˜pû¾ür‘÷ÿ,ün,±yÙ,ëòÛ›/®ëøk®8†á·ë2ş\ª	14_µ¾®-¾Eƒ¢CÉã~.ãg…°¡Ñà(+Ñ‰Ô—ñ=¦º27Ò\Æ_Bfà…‰LnÍ²ş²¾bÀ	ùZĞ¬‹5ë,p4‹Ù[ŠØB-–|yµúèZPÆbÉeu*gé[ôÆ’…¥Î]3«²u,ó¬Ù¬˜È¤v<ŸjWĞÒÜ¾,Ü¯5Îó—<·/n\»²˜P\-%Œì„âm±P&n±ÿø|ÁŞûPt0
- …Ä„^&Í!/jnÑ5“»«ÃD‡#(Œ	1±ÕsÄÜ™ÊëšA²	yx+†2±×“$ó•uÕa‘“óÅ%ÆE¢Îz–>“{ík(
-º0ªdC¥˜Ø«™Bı˜Ì±>J]e"—é¤V£‹£š)L€É½ö7Ì…‰“’4,&vü"ŒÉèHl!îM›‰ÍøëmÍ'<_Äå°…_Ñ0eŒrˆ=z¦ÖZ0“YŸkmj|Ñ	'ÙÀÄP&Ã˜XCà,†Ğ‚”ysh÷7‰1¹ª„-†Ø¢¤Ğ&ÖüUšÎ0¹Ş&´C*©‰L¬®jbÓZ&×è/ô›‰'LSÀ¤¬¦Ğ¬†É|ûbb…)Â™ˆÍ’†Õ2‘<?ÅÛ.Ä²Ão±~>äÛbÿù|c^,|Ël¶û¡  <ÖªğmsRİú•ÍefZxU+¿Î ¸:üğ"€é²§°¦oŸRa@j€S[Dp™zÕ#®:ØÃ–%©°2ÄMİñPXÓ`D¦%²4C¼§ÉŠ0?»Û~ËÇ¤²7Zûï–V¿N°#Î|ÌN<àÄN<àÄN<àÄN<à„„%KÃ»»"ïCJ±eivÄ?väì}ïş±ŸÊÇÇw©ŠZfl‘—¼Mü6ğí5FêR¢Ó+ŸÔNjbèüZ)=+5÷†ÿÒmdİ~Yv)ÖZëÂBkm3xëÁï€›Bp{ÎOŒMËÈ"‘Ü¢¯oèµì¥Û÷ì²1#ù¸O®Û×Gµµ¦ìGå}ê¨¢v¢o~,œU‡ûŠQ’:\½u‚*K>*3Wïx…µáú«Ê†§çp­U¤ªtV¨Úqµãóª¯¶ïÎªÌÕ½¡®ê
-v^WoØƒØºğçˆ=’éúúşŒv\WÉó’SmúİÛxdU3T6h>üº¿¡7ş	üŞù åÇ÷'œ¥•*kó)FæÇ/EÔa÷Ÿª|¸2¢±ñµ¢zÜ~È)Ï‰5t{Ÿ'ñ¸¾>ğˆJo•t»}§!ÚÓ€ŒŞÿÜôõz,>eäç}§~B•š
-qÕ¡ú³¶ğ¬ç}¯øV÷^ÑpÛ'“üøŒzÛ‰Lüµ¯VìGÚ<@ófğ¤ÍüI™àÜùÜú
-Ä4k"í –Eøà˜;ÅñFÚL²â|yM&dq¾ç6“·8_ˆ›i^œïÎÉ”0Î÷ìfúçy3ÏŒãå=™’ÆÜ·0ékªoæ%ÑMóíA™§ù¦áL Sy'±¬Œš©vª¯/îk"4_uœ)|š/EÎd?Í×'ea€æ«–³†@8Ö€ÍjÍ×7ee‚æ«³ŠAå…PèÄÉÏ²Hğ£ò\¾ÔÊ[¨¹NbBßhmVY‚åT,à®"ì±,R>)»/‹0±o	'¦ÏdÎGÉ*şz-ï3ç%S™ØW¨
-0ùP)ŸÏİ×E˜Ø7Å*ÀäC]„¿ÔÛ·ÚŠÅD~qy§„åÀ´–ğ˜¶/‹ğ'…û*MaåKÃmÁa/Lì¯bË*_*®&4m‰\» i¯åCÇÒ¨a|İ¹DæAË—Šgfut-s°b3_+¦33»bê"	<™4ÓÅ“™3±,ø.³ĞBF3c-¤9sÛBò2.´dæÌ…>ÍäºĞ=™ˆz:söB£gv_h¿¬K™UaS³¾ ìoV"„¥Îš…°gQİğy–BŠ/èÅá)DådúQc™şGTc¦§u›éÓD…gú¿¥4}¥(†L¯*Š!4^ _ª!Ó[‹ÒÕôë¢È5cÀR›ñBÏfde¶„–ŠÜŒW¢z7#›¨óÍ((+‚3`Šâá­¢Ì8ÃğR’[T/ghuÎ‰^¹¸â%Xâ%Xâ%Xâ%Xâ­WV¸»VV`qpciÅü\õİo½¨/·èk.Nï6£ÔR}çæü+o¸PïZ(Qxÿ¯”Ğ² zEMÁjiğ7ªÌ<*o]Ñx£:û+Öhõã·ªhŸ®¾aıçUèü±×RÜªß,[V§7W@¨]-\«æ©´j·jSj¡ètç—¬3·
-×Ç¨¯N8_åúYV~OŠMõÃÚÎaU'OÖqŠe~ªœîCE:ŸNWÇu!½ùîqtsÆùÕ>ªPÔà¥Îòtç·–§$Ñş0Ï8Ñ_ŠÆª_pO
-”¶Dá|È›!yÄB}FÚ_ éË§JÂi¿1¢İ€ìnÑ9 ¡è2	Vµ7€Áì3'Êvó‹¬.äwéøbßîàÍwù¥€fgƒ.-Ş'uæbôâAƒqàB<ˆ<—¬Çãng¶|t~÷¹š@y¬%ë±Ü;ŒW¾ğœ$lĞºØï©ºvÁÉÉòM Ñ¯MûŞUºÕE|±²ÑØXùE'Ø:àÎ°u– <*:ŸÒfÊ¡Š‚î‰/07íŸ"—aå(æ®ï¬ui¬Ãxa®Ë–ñ
-;CeçhXJTgIOõ˜gZÅJçkècı]8AıO;Péåşíh-»ÎÑGní<µ¶ø·o¿“µ`kC¼¾s]ª¯2u´/ò“Åì›˜ÇÇÅ˜O†uX@=_&êæõşiª}¹¿·	¼«1±_ë½ı7›Éñ«èúÀÓÜNøušVãâá%½Vzç„‘à=Z‰î>­œMÿdZù‚°Ç=Ê5n´ukú‡|‘&àÉ Gµñ®9eb ~‡6Ä»6Ñî€aj£}_Ûr±ò ‘ÛyºGè¦2øØ«‹b“ª®Šÿ¿Õ¿S1F7ÿ¿#Ü­ƒşÊ@lë<×ãÕ¥œW”Îf»´û•ç‹¡Æ; W–^ÁDØ@¿M
-ä’€j;ˆ#ÀœHø
-V
-º£ !,¯œhÀ“èˆÅxŞÉ­Ã¿0{ r½„À¼Ÿ¸È‡h½=<æ©Y®ïÍv®õ}]çóM$/ØÍå(Å0`s) ÎéYGäC¸WND}8AZSñtSN;¡6u¾síRg®ö¡1Q ÀÙ¦¼:Ü7ÔƒöHPyë8aw¯S=ÔR”şÎ®ªøQ9qS¿	îÒohòC‹ÔïÓº×*yWN¨JùÔÖŸT“Ü]š„göeŠÔ³8‡eh5M½nzº)¯JıIÏFüúéÎUKYjµbLÁOh{´wqNTŒuîöäë>p‘zâtç³¼Ö¯Cº©?o8^]„ªĞQ›H¼%BåÛ3WúP=­:A{œVÅ[sQaÌyh,ù"Ek]wdÑGt‡Lã÷“¼¢‰p(/-µ¸,ıÈh¨ã:­Yº©}¨šuc-Ë±·Tëóºøş¬.¾Â¨¦scW“UPöµk‹Nô-…?ò
-¬rBg‰ªpş¬&l¿.eˆÇ
-é¢û+.ù´ ÚÂš3nI•à‡í+,Q›Råq—}¤CŠå„¥-•”@Ï{{]Ó*ş4Ã‚ıp–Sk„ä…¦Wuz–&YU÷ÙS¼¶bâ0óÓö´Àğxu±ÈÃUÜåŞî3ò/èbµq•…*Ó—Ñä/0)İ5qVİäp_Á+Xjš{ŸÕx:7—ÖLö–ÙÜwãHÓH|~W<>T¹{,«Î	3ïòX—¢ˆz™öµ-k‚ç©§ıÜ#äu­ı"ZçzÊ=d¬°\ı¨İ‘”;°g»Rä½AES“ñ6X”¢j,¢9Ü¡vî•¦°/yÊ¼·¦Xv£öœrÂ5c!ñ»Q·ïĞç¡Í{Ğ¥£x “v‡:ó ‰Vc¢:\µ©±KÅİ}èš¨j‰ª¢UŞd(§;šÒYÒ—Œ!âÏíÂm0ŞfÜÑ‡*A8+¨¨Š.
-Â.ÃµŠÈƒÒƒÌ·-ª {X$.zXzŠW°
-ÿ‚(‚š“PìˆÚcs©ß_~_\öÿôãä“
-endstream
-
-endobj
-353 0 obj
-<</Length1 28756 /Filter /FlateDecode /Length 10887 >> stream
-xœí}{|SU¶ğZç™¤99y'4…œ¶€)´4m±€ä´;Bx˜ÒTÊË…tµ- b©â0 tT@„S¬€¤:(>p¨¯ñ:\¥*ó¸ŠÂxñ1@O¾ïì$¥ÅÇ}|}¿_×†dïµÖ^{Ÿµ÷^{íµÏ/ 4Ñ)ÓsóoÛ~p2 ş ¢ón¬©+yí‹l ü ¶Ì»¹^ºú/åç ˜ jÍ‚º…7ŞQ³Ï`  ¾}aM¬Ü €S `^xÃòíw>0á€œ¿-š_S›k Œ@Ñ¢Eók„i¯àX È\tcı-êûŞ\àË¼aÉ¼şNÛß,í æ7ÖÜR—v€>	  @º©æÆùƒn+^@m ÀGê–Äêã° 34zİ²ùuİ»¯šÀ½ @O  t@0@7	§Áø%p@rá— Ô6Šh ?¨Éü@ ~œ:&ÚÏ?~îVÃu¦7è&5`Ó·÷o®Ç~^¡¼&ÿëwÚ÷G+F8Ï?ŞıÃuüZ ’UiæØ, û;6€Ä7ı6, ¬:–JãJ†<€”jsä•Ó'€’oû®:ƒü8Ü<tâ; f4ÛDxs´^%kÚš ;0° h0Ã 
- Æ@	L‚0TÀr¸Z}âq"e(ä$éWÂUPÓ &Eöéå¿µ_ª¥fk½b´¹´6&óƒà–d\—ÌÓP EÉ<Ó‹‡…tÈHæ9ĞæÄ/`1\óaÔ@=,†%pL‡¸	b0“àcI¬ù0FÂ(„+!ó`>Üµ„G‚á ı¨,©GÚ4˜áWpÔÀ²ÿ‚w",†…°˜Pn…ùPÔÎ`,:XË×"¨'šŸÃHó`$äWÁXá˜L€%°êÈçÅG€Bûyyù ‘şkı(#õs@‚IpÌƒ ìQö(ÜÎ6–“Ï>ÀŒ;ü ~Š¬OuÖ9êÿ#H¬#h‡ƒ°ZûÖÀ °«îü$¹Í°îgÄ>;“¹°	îşI¾ë`¬ƒmĞŞ…ë`9üvÁx cş×'©Çáõ…Ÿàëğ l‡ëáØ×Ãf jõ5<@Mƒ›¨è&X	÷@+lÅÅ°XÏm8æÂÊ¤€¹0–\"´Zà1¸/¢Ø¦ø‚páiX÷ÀzØ‹a){Äƒâ_Có7Ô÷àí…'`7<Cª4¥êòeôuÔ>Šêş Üá~¨Á¨uô•?£Íÿgàš˜E`gŞÔæPü]µVÁqØ	ÏA+»Òzb1Tà¸ä÷x”Á^¼eğ‚Ç@GC^A2ò€à%Ÿ[‘‘wbG7îéFèFÃ”ó(ÇoÂC½_—õş³ô2ï™Ò€·útÃiJ<=åtõéõ§÷œfÓşzr÷³OK½â§(Zêô~ÒUê=Öu¢ët-w‹J»JİŞ¯¾Œ{¿ÄTœ*û¢âó|¨øü£âïePñ7ˆ{?ºâDÅ	¤+>¾‚®øw:îß÷¾O‘ù·§ôØËx°c¬÷¥p¶÷…‡zãÏbø@İÆôx‡?`Í/õîíŸ²Éş†ı[÷ïÙÏ»÷aİŞÖ½Ê^ZÜ‹-Ï òŠÏ N|:ôôé§éF¥E¡¥CéTèÜ=¡=TëSÊSTÇSOQ¹»B»¨­ObÇÎÎÔ”ëwP¹;–ì8´#¾ƒÙ²9ÓŞŒK6â¡¸±t ÷Á.¯¸Á»¡aÃúñlŞıòıTãıX·¾q=Õ²;Öw®§¦Ü[}ï’{é»JãŞ­wâêU#½õ±7Îö.¹i¬÷¦ÒBo:º+İ|®àè¸7ÎöV‡³½¿,é3»Ì;»t¤×–o­`‘®`òéŠh4Òcé_Ğ7Ğ·Ñìé©q¹v*%O-¼¼Tš5´ôX'•JŞ²ÒBïU¥…Ş=¥x¢ôt)ÕXŠÎ|G…Å
-s¾XA!T  ×+†Äj±AdD1Wœ".×‹'Ä¸È‡Äñ´H/œØèD`KÛŒé@ù>>­\áÃs\£dM×>å©³n³çT¶!Ş¹sİ:?°\ÉŸ^©DFÊ•Úé•Š¬e§W*æmN‰ÕÇêĞ ¨b1-‡Z) ‘bĞøcõ± ê±@¬c±zˆÕ×Çêc87«Å Äb€  HÊï‘TÌ 07VŸh"›‹Å0‹%›sÏùª9³#•3¦O›2ùš_”_=©ìªÒ’‰Æ_)‡Æ]1vÌèâËGÌË1<gèì¬Lÿ`Ÿ×m·˜E“fĞëxeh
-!GR0Z¢ĞY’¥´Æ_â¯)#•¸MSâ/*R¤”F&Û_VFPşEŠJJv"ÕôBG¹FR\Â)'8åN4Kca¬Ö„_RŞšè—àì©•~IY7Ñ‘”/Iş’g²IA˜èø|Ãs$Ò+­·R‰Rzó¢æ’èÄá9Ø–f˜àŸ0ß0<ÚiüÒ†ç€2Ô_×†CÇ!ÉPCKF·Q ´f:«¤¦V	O­,™èñù"Ãs&)&ÿDB‚	D¤ÂMPx"RZ¬uÖJm9Í÷0ÃµÑ€±Ö_[óËJ…®‰Ïi¦Kš›ïV,e˜¢2ìÖ“îá9%ó•ÿÄ% I-ŸÖÓNùÅ&Qa³Ì~©ùP0êÿòT_LMÃe™¿-«PœVéÓÀSê/67—ú¥ÒæhsÍxãµ~Éìon3›ëJ¢’áJkÄŸ[ëQJï(æè"I>zé´rÅ6uN¥Be•J‹j:K¡³B~ßåŸ¥‡'üSdPø	
-§iØçÓÔ°ö€×Ïñ)S+e	®õì97Q¨¨FéHQ¥1Eé©õû†ç”O¯lV˜¬Iµş’ÅŠ¼¶Fi¼V‘j®ÓÆoVLßz|şf«E*Î^I¡³&Õ.–6[á´Z½+(L¶V¥ÙL
-¦o__zš&Ûb•ŠıRq®&§Ä_Mş»y‘[i¼V£”aF¥"O”J¹&9b%my¹%ş’š¨‚ÑÅÉ`*¹ş:Åîß3ºZ·JO¯$U’Õû¢ó’µ”Ü²®¤’æèÄD4Yş©•ÏB0ŞÕV yBD&jÌÎ	•
-]Ò\Y»@ñF=µŠ] Uz|ŠQ°&â¯œÑ¦ß¬ëòÉ!seFeùtùÔÙ•—';’ hâ˜¬’KÄø+=	1
-›¥è²tR%å¡#
-“eVØ,©Ta²üãÇ*L–Âgé>Ë¬p	¬6qÇ•*Ñ)neX—2L*™?1É§•ûeµé4¡,%ÓŠ
-F'”y|_†çP
-“%%VØ,¦Ô²‰Î’&K§PYÊJÓ¥[›ôR¥¾?â_$)r¸R{6M=DËIe'ÇjFŸR/eÏQÀW>£§ )S)xz+W¹Š”{Še—'¥ÈR³Î_>½YîO
-…Êš¤€6…åË-b´í/­ñKf©4± ›ÛdY[Ì‹FkBü“j›ıÓ+Çîòi•·{nÕÚ²B9–Ï?<§‚ñm~\3µMÆ5ÓgW>kÖÌ¨ÜK!5!:>Ò–‰k¦V>+ÈKiX©$­ IšV¹—Ò~Ï³2@#¡2AÊó œ.…C˜w€JàÌ‰†²IC2P0ï “ È)næĞ%pG 4•ÉVÖÉzÙH	”§5Ô^VÖ=‡ z„§( §­‘š0 `c›^ö$8Ar¢‡k*.6]1»òi#è!Ÿ‘Hd¼ÃsJÜ‹üåÚ¶R"Õjå¶È¢æhD[làT¨,…ÊBıã@¡üãÚâŒŠÁ?¼’æ¯áC>”Às÷WĞ‰ÿ·z£BM+¨Í€9•>¿Y‘Ò_÷4›¿ÔF*Ólşëp ÈúÑTw‘ô$á[¼k±ÛğëT¢fQ³¨»{¥¿Ğ%ôãôß˜!Ìf=ÓÅæ³ùì"ö..ÊmãşÉçóùü]wHÏıDzPŞ0ÛğBZVÚ}Æ,ãíÆ#BTxÙ¤q®ø¤Ùj¾×|Ğ’kYf9j}Àv¿}ãf-93IÊéOı©?õ§şÔŸúSêOı©?õ§şÔŸúÓÿW)Æ¼•º³£ŠşNÚ	ÔN0öâ?@í„9T1<¯Õebfb°…‰ÁBÎÄ ÷RL¢©º?Ö;v&lgÀ"öl×òä>±jeª&ù¶31ØÎí$¼Û¹b¨Iñ&ëU1ŸÁö<ò?¹·db0‹‰ÁjÈ÷L­LÃÀdş><÷à‘øŸ€f<ÍÜNXÃÄÈÿ™¤^fR ˜*/ƒ; =ïf \hï†$õg‡ıÿ]İ÷C?ôC?ôC?ôC?ôC?ôC?ôC?ôC?ôC?ôC?ôC?ôC?ôC?ôC?ôC?ôÃÿt€¥½#Áæ³M@^Y 8–æh½¥ !ôVî[+[‚–àÈ<›Ïâ³Y|–·˜ùç7ÿ‚~‹m:×Àw1ÿ¡ıòDƒZI=Â–Í<¤hÆÀ -š ²XÑEQfë¨ GYÌV—?›²4<óÂîç÷<up÷ÁvÊ><úf§š£~®~¡x÷(¾…^@0ª•Tà¢|šI3 cĞäí¹T>š)Ş_dµ˜©!A§ÕBya÷»÷<¯5`VO¨o¾ƒo£]øÎÛGÕ ú‰öÔsØÇAƒeÃ‚ÕÒ€İ>G›çè 7è¥Œ,‡ãıE…şBlÊºbnåñí×İwåš;k’æ`'5…ª¼²h†Ex>²!•‹ˆ[µ4!jd­Ğç˜ƒg±³µÀ;à8Ğà’4 ÃnKØµfƒ…AÇó<NZø)ª˜=
-4ØöS,0`Ó¤ƒ"n~D]lg»ÎIÚ¯k„ã§?»ÒÀCe»•3îz1Ñó´#¡@( îPïçD3å¬”/ßJ§òÁ|+ãÿ×şçÙ/şõåşu>~ÿoZ·n ^R·ª÷â2œ‡×ãuêê&‰VõkõMõ=õsÌ „- ŒÈ6²ÑQTš‘ešãtX7„ºCÁ`n0ñĞä©}¶0+hñ9¶àBõe¼æqœµ‰ûÙÎ¿woÒt±€1²aŒ“¥0‰:Ç@‡ŒWÒe˜¬Ö´XÄÊ#d@Fª+»ISÖâ>3'X8-,Èöæø!ã0˜ïtØMÈ›÷9óèÖÆ)k–ÇØ¿{ùı¿–ox;¶fu¢áWOßÛmkfÖ7Ş¾Ô²ãµ×Ÿöè£;ç>Tº	(íM!fyb+ÉéÖJQ:dÑfÆÂÄ":‹Ó8İ
-­Å¹A­SÉHÍf‹ßâ+Ô†Õ&äQD½tg÷"êÎƒ¯ª-T >TdÆ¯1¤¾„¡{é}~qıkn®­ûÔÕv  ?ÅXÙà‚L˜!då9·€³ÒYÙFŸè‹EDÑ+R&Zi‡Ã‹8xZ‹¸xäµ¬JÎ	(vçVÏ­JöÏÕ«fğÎ2ÊÌ·ÚLèLó­<Ñ£ÃîæCÆª~÷ÍcG»ŠlŞÉ}¹şÅ“ßôÅ×‡·¬Z¹qcãä»®¡>RTo]»Ù£ „i³oDæƒºÕm{vk{èwO_µ¨Ä
-eFƒ! tK›Ä4Ã–9ibb­nI¬Õä<vı`½Z
-ƒäšıã±-dÑ£¶;h/1Mc›€3Ì‘‹#Es¬h†Ññ´Õb¤ª#F#1VÅŠa+±b‡[¬µbs­XE`éRå‡‚Å¹©Nä[‚Akq±U[õ>ÚGû1¨Gãi=„Yÿûî;}•
-}HuÏÑÙN‰ÏddàµV³²Ì?3¦¯TGâÛ%³€ÖŞc>g›@ '‚Eòè4›Îæñ0&@ÇĞ^)Í–nK¯Ø2mÔ5¢éq6dDšY›aYku„¥Ou„±ö¬÷äØVWU/b¯Ea	Z¬Å#óĞÎø}Ÿd±sü Ä‚l­”_d+†Ú7ó¹úÕÙîÃà™{·ïS¿Ú²A=„Wnzhªú¨ºc{Zqİo³MêÎÛw´?‹ç–]«uÇÿ¥2+µ¼(~Š]În„0W.¦Í.§N¯wšétèBv¹l6¨ØĞ™u².¬kÑµê:u]:‘ÖéŒF®:b´I¬JÚía.æúîƒÁb† dsqŒp&Uh_>ãâG íş\½€âßqèƒ[f©¯t¾¯¾ş¼Ç‚#®zfä‡Ì9õ]õœÚ­¾‚Y“÷½Ø†“>Á©x‡òÔØ+5ûº€Ï6l#»DÖ ,Øœ©:ÂÑ¬Xa­’ƒôğRk§ªÚ	mZÙù;Õ×vÿßÁxg‡ú‰zFı'ŞüÅÔ±¿¨Ïîf›ÔMê3È¡í|Û$¿ı¤Í•m‚4˜!ç³z=h£Àêª#ëY|Ååì=,%²¨£Y™êÒ ¯€Uzu,9ªÛTjiÖ×—ü¿~á:ÿÂŸè‡Ø¦-êØß©-šŸb[‰¾VÃsØÜnÎ¡Ya§£:NtÓN§‡ö˜«#m¨äñ2Oµğ]<Åó4Ó(aTBIÒ–„‚Ú6y‰åéëC¤ÆÍŸÑü¢Q…¾BŸ%1¬±¯ù3§ìûîÃgU­_7Ÿ¾ZCUÔ©Ï¿ø‘Ú±ƒ:‚³ğ–Gvİr“ú¡zVıF}sF™Úª¦/»]Áò¤FY‰ht™ìâišÑ¤1iF§ª#a»xäÄ?‘GØ&-çïá)‘GÏë‰yìP°UÀFëŒ
-PÓtR&bnUU å¤–ÜÈ<ŸÅgñ[‚Ÿ%hajº¹C‡¨s‡¨uİ1¶©{5ã\ƒÖÃƒ xñßî•kˆÇ€4XeóX”X4³,ŸaQa±•Å:£,†Y”	á‹)RiNá÷°ØÒ—_b/v<	Ë’0—`NXÂM±-i¦+©ÅÑbì4^ÓdšŞÀ0FÁÀ#Å0:–ÍCA««¯é™çCèA³—Ì´î·:D=ñI÷vj;µıŞî“lS÷8êåî->K­\¶	XğÊ&M4ĞÚOLï¤’]ô9¶¢^c›Î{¶$êrÛé8M>í†t³`J7exhƒÛ ÒÀÛi“µ%Wg`]ÖfàÄ,È@)íx6;3ğpn#õÍÀ„ÁœL.<IÈí¸Ã¤~&¡ÍÀ÷iu/¹	¡	‰kI•„8&GÌÀ7{ÉJJK	z>%¨<%è|LÉjÌ@ª´/g`ˆô2OŒ`UõÏï.Rz!ä
-†ˆkĞãÄÙ\0ŠãÑ¹èÕü™ B×8…A;S?rˆºá.uıå>šÙymÏâtA=Ö}CïÚÒòôü2İ±ó¦%/Ì`›.ä¹{ĞĞ?8è·{æ–DöÂ°œƒÀ3+°¢)9Z¬U±CDEÄVE¬1*bXDIì½ƒ¤Ç—¬¿TG³µ8ºÛÄ²;?¦Îw1JÍ*Ù¦óe‡+é-ç€‚šø)öv#˜ òät‡Nx2Ò¬Õ‘4†qWG[#QvÕOÙÿÈÊkîTÂ¢ûÁõğª¯<ËğêpìTÿuækõ{Lûò,²Ô‘Ôö½
-^ó1NÃÛŸTŸûyÌQÿMıFıN}‡'v%â-ÀceIdY.8°ÚD¦:"Š,Ï›ª#<ÍZ%J6Ô´‘2¹½-Rjÿ÷[|ùoÖv)‰ù\=ß¥^{ˆšú%2êõN\…2ıák§º³MEK÷{É}qQÒ_™%ç¢ÑhÓÛhš1éAôír)U±Ù åœ€µÑun”Ü‰½ ÿb—zœÏ×$1XÉ®inÒ)ç„¹W}@tˆzè+¤÷ÿ[¾âau¾õĞcÔ¤îılÓû/>üçŒîßÓ§V4u¿N³UñSÌ÷ìF÷É^#Ìğ;9–uf “;Âh¶9Ë&#ÆÅFZ4¢ÿ@üŒ\ls–•úgúøiÁFÆè§ª#Kbd –D¢8€¡õÕ‘(‡Ó8œÈ!GÛ4ÇºŠ¸ÖAâxUU‘G,®&»AŸ½.©}ŸD„Áü¢Â‚ÔtaA¦/ß™Ø 9‡}º±Ì÷ê1õ‹îîiÏJO?ûzhÙ#Ñ'ª-DRgÔàŞİ¿Û±·dåËW6İ¼ğ¼óÆY¿nXQ2óòlgÖÕsnòÌáß´ùêæ×-¹²bL@ôFÏX¨ıÊÓ®yÆ˜'ˆCñ´^ËhÃ…Öz,×ã=fêñ¼ßÔãózÜ¬ÇµzlĞ#U­Ç)zÌÓ£¨Ç…'ôxLŠ×ë1AõxF	ü=nÕc!Ézôêñ4!mÕã‚$èqÔi=vê±E„Öc.!t)-¤é^Ö£¤G³ãzìÒã!=¶†(!…UÔ÷XÁŞÖì§àÒŞ„ê‹4²~zfiêôæsP/ªÌ]Ì_Ï{˜¿nÙ¢Í¶Gâ§ØalØ`’œ#˜yÆÌ8ì&–Cul’;¨8°Õ¬s`ÔajNäEÓEfP/cÂÎ$K;u‘ÇPÇŸRÕû~öÅw_¼_ıÎ~Ç™Çé¦ë_zíØºöÂıO~¿Jó_gÅO11f2ø!î“gJÃ†ñ¼Ã$ iÑ‘Îäèè”ÀÂ›áy„L(š–˜¨4Úd²XÒÂ‹2Ãpväck>¶äcc>Öåc4Ãù˜G½¶‰„LºèK-VrVJËû¬pòPÙ…E!LÌ­¾|§ƒ<â(§=ı&’?¯@ŞD9ìN|äÛ>úö?ënY~SÚ#põÑ?]6&İ7ñªÚ9W²ö¼ßE^iXUZmßµq{;ÇŒY½lÚlf>ß¦OåëÌ‹ën[x÷ì‡§G*¯vjeTÓÎêø)f {\à‡*yÔ ÖdÜ @fk¡O8â0`pP¾p„r*YÊÂ–,¬ËBoÆ³°+;²01G–-K<}ÒÒ÷²³ä8íÓ(q^Õj‘+}ñ8]ÄT—­øCÒQ»¹v†ÉìÖ·^:xËİ¿]»fÓšåÔàî7"ó¼†¢Ì—jäÊÊE³ÕSê§Ÿîüôı7_ÔFš~ƒ™`\‚İÆñ¼M Ó=fW8âµ7Ø×ÛOØ»İl–¸:®‘ëäº883%Å®“ãõ4Çt8bpzû»–j®{__I§G¹Hp€Rvmkî‰6‰û]»>;}¦ëñãÏš–-^ßHş·ÎE7·<‡^´¡½»2Í¾îEm$fÆOÑ§Ù£à„Á0S9L&ÑÅ‰\¦ßê0¤Ñ:èÌtz8B;[2±.½™ÏÄ®LìÈLA¯ÓN±;ê;YÉjö58D—&#1	éB¢t¼oÅ¶|ŠjçvÑ|÷_n¹{SsóCk–ï^4íè¦Šf_»_:oÛQd®¿ë>;üŞ‰^{=¹ÖÜÌd°Â øµ\j³pü  £‘·Ğtz „#Â ´3èEÑˆf=èìğ`«[<ØèÁ:F=ö`—^º¶zœ´Ü¶”Ä P¾Ä˜HÇ2&<Ú·áWë<R£n?sşüàGÏ‰-w¯ÚÄáwÏ½1·lxp¦£u¿än~òá=› a  5–}°^^$ØCŠr0Æå4ˆáˆ€æèpÄÆ‰èğºr]S\Õ®×z×V/ºB®××!×	×i?¦ÚuÈE%h´èÊuí!xÖ%Ï¬-sÉCrÊ$W+ê¢eV-ª–.›K¼–`"rH¼–|â-Áü„öILÊåĞÆn ¸¸ı·¿]yWyÁpÉ¸wéı&ÑûWİºa¥ñ]é/kVióLEŸfÊA‚°U®õ¹ôz/CµXh/—›!ºv“=+±›MpÄä>q0È1˜Æ€GÎC)å¡’‡-$y>‘‡y8%[ó°1sóPÌÃ3yØI2º¹É=¤g¿!a¤¹	?¡÷|í3”$¨‘=Ds$K¡¿÷"
-r‹™.Hº	$Ge¶½3èëŠZ¨àŞ_yşõ·b;FP:æIîé²UÓ›ï¸y}Åê2uÖÚÆôò©8f÷¢Å¨Cæ/®´/ÚyáõrúÕÕ‡æ¿ÖõñËµÏÂ} ôWìQpCTã°X¬:ŞÊH·ĞVŞAámîLÇtTÒñùŒ§cW:ö [Ó±.{vÙe)+´‡úz¢‰À¬ÅoI>9jß£ÿp»òÄ3—E+6µ·óH7]7oÏŸºs©İË–(v¯dªw\±Ò Ü€Wè97Ée4ÏÃèô¬È8¦G¾Â	=voe+ñ3êRŞÇ™^¤„31…ª.qzL}2˜M"…Am	Zîioog¥]»Îu1£Ï¿
-TüOê¬dŸÌğ¼Ë@3˜L«(òiáïItì˜Yq½ÁŠKN[±“BVŒ[q·’â”IPR²â	+*Vl%‘Ê)„9—Ô¿"nÅÓ„|Œp´X±ÑŠuVôZQ$¤CDt¢rÜŠ]¤Õ^Ì}£e?<!öq›æ&â©Yİ£›ü„r,vÎ?xH¡‹80÷´ßrË5ùãJ.Oèjö¦fıZ®ló˜æA504{Ò`¼P§GƒŞÀ@ZO3Œ`ô
-!Ò>ª…¸ÀˆB"Û °Å‚<}fYThZ…¡S`OB¢Ì€`ò9IìÎzBŞÀèD8 
-…\Å8W›¤¹UK—%ŒM¾Eğş0hAç©¬noÇãïª“ğOøÕj{ôB%¨¹İ%Ç‘Q¿YJ°ÚMã‹],HEh¶²ØHâ1^E¡9Ñ+xÓÂâã¤J'Á÷0ÿÔÀ\­ing+ Ô~qó3“aŞ!ÇİÃ |zŸdÕé%}à²Œ¬p$Ãì¶€ÃÁhşQôéÁQÀò †´ŸxEo Å ~À|>€Opm WpI ÇjZ ¯û"€oòBnàœ N	 '€çxšTîaØÀDÂÀğl §D7ğú ’Àâó„ö| [IÍz"º<Õµ4Ò@¢ùm¤_	ª‡í ÕAj¶0ªõHNÃ¼ æ	Ûœ
-’ü Ò;²´üX¤$µGçç‡zìy ×µ81ÉN·‚!ÁA”‹xÎäA'è4Ì¬‹İõ4·)š¢Go¼aÅúúò­K·=¸wfİÍ«¨İß¢´v¯£§¼ŒÍ)›}íõ7F÷¾©YÅ‡oÙóûîu‰Q§¿b&C:ÔÈc­z½Òé«œl8â4¢Ø‘J!Ÿñì"q¯²•ÆúšïÔö1ß¾^f»÷“9,tñe¿Œ¬ÜØ|”qX¾÷1j÷õ7ì}äbÿëªÚvç&ü@f 3à„29ÇBâ.·ÎDœ?»æüµº±Å‰XBÔa7æ¹ñ„»ÇJÿô}§ïRûÜW_~ışóƒw>üÈºµ>º–¤T?GZ¨<õ´úI×›ÇşıÏt’³‚:‹È\CnÜªäQnğZt:=è³³,ŒƒJœŒ¢ÎC&g…lecK6Öe£7ãÙØ•ÙÿÕY!Ù]ßà!~g*½
-&¼xV87“eÚ¹İÈ°LŞ#M¯½zğÖ;¯_Z³é®Úaáİ£j„å(bF.°ÕV©gÕ>}yö¡Mï¿ñJÒ:ÃL&şö]ò—Îb1¤Ít¦ßì1šu6Øôp„5ƒ¤ıäL”2ñX&*™ØBò‰áÄó’‰­™Ø˜‰¹™(fâ™Lì$™÷{~Æ?g{œó¤ã·Œò›ĞÖkÄğäŸ:ğ¾­E”yŠog¨¢GŞi~è[–ßµ©ÙNtRE³æú;æÔù"Ü¿íú9Ô¸w=ñÙá¿@b=Pk˜É`¿læl6 £İ!r3#&6€`ï3wPS¾3¡û„‡é°ÜÇíÔ1º™Y™cën¦Ç-k>µvá1ÃKíİG¡8~ŠŞÇ”ÃeP+å¹Á àqpL GL»İŞp$Ãm¦áO;Í99x&»r°#£9Ø˜ƒ¡4ç`ê $îRÏ<éëì“sr*€”‹#·´}H4½ïïo÷muµ4ŞÓPymÓæUW¿ûÆÓïf<*®ºéÖú¼¹­¿cÒPlzüÎuŞYSgÌÃéƒ‡^sSxÃæ;ÖÚË®¹º|ÄØË²2¯¸ºFÓ¢7~†ºŒÍ;”È™‚İ&Šz†q:L¬GÒD=i½¬)«¶©;¨ô·ªçVõ\„'<r‰Ëùj¾ü¨ #èğ' Ôe‘ª»}uá-¯½eNÔ¹¿¡ŞYõõ×«º+&‡LZ/îŒŸ¢¿`FC:TËc¬:]Há±²Ä´9‡Äÿ¥iƒ`_ÇÔbOè7yb¤†g<»Ğ‚£hÙ˜ÑİÓˆm£bºhÛ¨· ÿÅŒşRşÓhŠâtšQO‰:6qµ£FœaÄ‰F”Œh7"cÄ.#¾gÄÃFl5â†¾<	†…	r‚Ö›pœàrç¼§/~-Á—|šG7â›}	¡ÿ^Gzx~È@…˜kD³Á˜ÇUÿÌ¦úÓ7?~1õk[‘ƒ6§+„¶ 5ÿ}õ×_	—û‡|{ˆİ-}åW7S/Æ»µ¿0¢ıÜ-Ç,<gM´Mo¤-´]ÇÛÑîÔé0Mç M6Z'¢ÑBó›¸À‰3œXêÄ"'f:ÑéDÆ‰gø7'vâ^'nsâF'Ş•âœH8íNäœ¸ø['~êÄ÷œøª÷¾ÕN¬'¬½%r)‰ûˆ¸DÜb'ÎL‰ãœxÒ‰&MîsâãN¼Ç‰ËœˆQÒf&éÔågIS‡‰ŒFÒN¹óÙîÄó„Ôª‰—óp…k‰ô'zœx†4ğ¦ÛIó«	5äDÊìDpÓ^ı“AÕ¾ÑÓªãK‡ó’›&—ædÏ­²«,VW1yÍ¢çÎÉO1!ãQ¶ Mû`6¾}0SŸıl§úöŞı|¦åÓ—ğ¾¥Pİ;†ïèÎcFwûÜ»¯¦çtxq-. úsf4¤á¹U»½40Ès,EÓ,¯Ocãjop¢0C¨è"3t
-Èø­€'ü³€‡Ü'à6ï.a£@×
-È	N![(f
-ìB|k”W…?t›„ªVÀ™šXì-R#+Ğ‡5ÙB‘P*0£û´¿ÈQtÅø²bˆÚQ†:«]Dw
-]İ®İD·­]On£g(X@î¤IÕÁVwY«€”V/,Ô	7ÇdxšÒq"PKÚ j·^#V½lY`ÙÜŞ‹ñ>±ÅÚ³øRÎ ızí”¤”|êGêñ—±I½ÿšĞøºz?Ş…/¨©Ê¤ÎÁÇºÏv¿£YtVE_`FƒOÊq›N´Xz=-Z·Kgm.‹^6Ïn\éÆz7ÖºqšÇ»±À™n´º‘rãY7tã;n|ÙínÜæÆŞü3{ñ;	ÿÂD…?÷ª°ñg+ôæGÅ­nÜàÆÕ)wt†'Tr£İŒÏ¸±Ëï¹ñ°û¿Å?ªË-ÏNò÷0÷pö°õÈìÍC…S²À)G9ìÆ\7š	²ç>DºêY˜}—å%Vºú‡Ëøgk¤®2’WÇ½¬´mğBg0?„´¢´EŒ&êĞÕùÙ#¶_kQ§wœdM¿ K¿|QN¨_§ÎJ»›û.Àvï4ùXx…j;ÿêS;¦Â~u2Viçl¼Rş‡ö¦ÀjëÉ+3XœÈb‹™äı‹‡Ylgq‹	Zò„E†ÅEgY<IÈu„ĞS9qßÆâ†Tµ1,RoUPgzÏX\’z³¢÷»—ëû®†7õBFW¯·4N“À1¥^×HúesSq~î(ûÇÆ¢úâ@üÌ
-¹Ä™g³-ûW'ów|¿È__#`æÈ_pC|j¹¹ÔDpÁXíÒë9—Ñâ0™,œÅ=À¤×§9hÒ ÷­üÔEnÒ‘²ö|ÌC§ËŸ=¤Póñy_ö ÓåĞnEFQMÅãÊÖ¯o(WL©ó8lÂÊ'eNzpå„Àÿyo$
-endstream
-
-endobj
-354 0 obj
-<</Type /FontDescriptor /FontName /AAAAAA+LiberationSans /Flags 4 /Ascent 905.27344 /Descent -211.91406 /StemV 45.898438 /CapHeight -687.98828 /ItalicAngle 0 /FontBBox [-543.94531 -303.22266 1301.75781 979.98047 ] /FontFile2 353 0 R >> 
-endobj
-355 0 obj
-<</Type /Font /FontDescriptor 354 0 R /BaseFont /AAAAAA+LiberationSans /Subtype /CIDFontType2 /CIDToGIDMap /Identity /CIDSystemInfo <</Registry (Adobe) /Ordering (Identity) /Supplement 0 >> /W [0 [750 0 0 277.83203 ] 11 12 333.00781 15 [277.83203 333.00781 277.83203 277.83203 ] 19 28 556.15234 30 [277.83203 ] 36 37 666.99219 38 39 722.16797 40 [666.99219 0 777.83203 722.16797 277.83203 0 666.99219 556.15234 833.00781 722.16797 777.83203 666.99219 0 722.16797 666.99219 610.83984 722.16797 ] 68 69 556.15234 71 72 556.15234 73 [277.83203 556.15234 556.15234 222.16797 222.16797 ] 79 [222.16797 833.00781 ] 81 84 556.15234 85 [333.00781 ] 87 [277.83203 556.15234 ] 90 [722.16797 ] 95 [259.76563 0 0 277.83203 ] 2120 [1000 ] ] /DW 500 >> 
-endobj
-356 0 obj
-<</Filter /FlateDecode /Length 329 >> stream
-xœ]’Mnƒ0…÷>…—Í"²1	!%¤H,ú£Ò€à"cgÁí+fH"uèæ½y0yy.Mï¹øtcSçmo´ƒi¼¹øºŞ°@qİ7~%¼7Cm™ÈËs5O†Ò´#KSÎÅtıäİÌ_z¼Â†‰§Áõ¦ã/—¼Ú0Qİ¬ı…Œç’e×Ğ2‘¿Õö½€”mKÆ÷~Ş^òêÙñ=[à
-9 4Í¨a²u®6°TJ)3EQdŒş÷>!Õµm~j‡İaÆS)•Ì
-¤0"Ê‰D¯D'¤¸@Jr¤B:¢Ë>Úg<UÁ!Âë¬ÇägĞŠ$MQ{t’äÄT${İ[–GPñxoÁbBÅ5$}UDYC2I+,Fä“|¬Y)İòã–?¶ÒÜœãñà&–ôÅvQ-×HÂ¥ô
-endstream
-
-endobj
-357 0 obj
-<</Length1 12636 /Filter /FlateDecode /Length 8239 >> stream
-xœ­:xÕ¹ÿ?¯}fwg_“ÍBv6Ëæa²	d É’·fÁ°ÈBˆŠ$Ö
-1XÕR!íåZ‹&ˆŸà»÷ª­"¥RÁZ¯Xhê2{³›PÛŞûİ3ÉÌ9ÿù_ç?ÿùÏN &è"Õõykv?z/ > ‘ùKZ¢ìÕœ ¿€İóWvŠKÂ7ÿ@Ó @­_½qÉ-Ïñ ¦Å šİ7¶tD œ Ë‹W/üì«yå NÀ=±mAK«aÓ¹L Œ Àø¶¶-¦dú ,€1mK:oyaµù v1 şyqûü–ßØ÷! õ$ |¹¤å–(ó#¶ .€¸´eÉŸu²€Ş€¿Š¶wtÂû 8Jí._íùó<€î÷ Ìf  AèÅ€uì·b4ÀÀÈƒ èké` RbŠÊó;
-h¦(³ L¿ã¢ÿü­úvÂqd¹•@(×#ç7V™Âæ’sàÑ’_ÍhKW¿ÇnËÊ¾è¿8¨o×–íâ…fS/Àş„  ;ş¥ÃBÊªe)ƒ†¡ÔÂQ(ã¦Ö—"ìaßUj1 ™‚»"€{?ú
-€™Èv«–U«¥=a	;0Ğ§ÎˆÀ|S!
-`*L‡P†X ‹ 
-+`5ôÁXŒğã`*”Á˜	uk>´ÁbX>„;ñŸ×b¯}ËnßWüÿô™Ğİpà=xÏQ×R›¨?ĞÉt”Ò2y3Ï2çÙjöööo\DãĞÜğÏ
-Í
-ÍWš¯´åÚGtHj]/yöêËô÷ë?0ärQÃŸŒ~cGüIºuÄsçÿêy”Œ[³ÕYbt ğ$¼–¨#¤ÂöD-ü4Q§¡Úu2AJÔYHôDÕÿfÂ"˜`9´@',‚vX
-õĞK¡ra´Ãbh…ëFG¢_„2çc¡è;éÅaâ0‡©Ğóa,…V‚-B.ˆÿ„zˆöc•Ã"¸‘[a´‚­³D˜í…Õ°œ`µA'ˆ	ó!‹Œ"ÆA>ˆ0Ú¡n„Å° D(ƒvXQò¾$q,èIÏ?æV "Ô%´¨$Ô9 ÂX
-óa,ppÈ‘©âÑã¯(T1l¤ŠÁ®Ö™èf:`úÿ û6ßömØÀ^˜°+††„¬C¸¾6¨xj¿Š› Ué&1'@`ß†Ûş¹LGìTBÿ’Ä·†9êw„¼^ªzGŒ»W3Ö1'È¯Š¿N…Ó*¬*©àbNÀÚËå€å»äÿ_mÿ¯jlb°`ÛXMŞ—f"Øa@Ü—ŞÊõ±¯ş?5‰ï3èB?œƒÏGt¼
-ïÂ Ã;#±1³@+œ„³ğÖ÷qEzp&©~‡áMxö{ğ(ø%Âè‚.ØƒƒV
-G±ı°º`lÂ‹¸½Ğ‡d–pºĞ„ÌwğšŒ18< Çá,‡ãlí€¨7á§t7uöÃY˜EmRM	ïÃÌÇ
-è€İğaĞ]°i$Gàçğ0üà”}Zy‰íÌ>ö%</¬…ˆÁ¿àfu3G-Íé+CšJú&ê9Š¼ îƒá>hÁ# Ô&zêÃÙ¡´+mÈÂığ0|ŒµĞ¯ÀÓÊóÊv˜;©ßB#ücĞuÌÊ{ø_±¿Ã Ñ}>Í±sqf\7³
-ÌÕ‡bo*ka„¿!¿E×ÔF,ÄbhÄ)‰ï4”ÀœŠxÀƒ“ €¡¯†€ÚÛ±Îb1PX “q4â8@ÌƒFÌ‡Éä›ƒYfâUĞˆ™03 3ít˜Œ~hD¢íÃ4‚Ÿ–hgÃdõ5¨„<òŞ‰ŒTƒ‡qï Z±ıJ°ëÜæs}çè¿)òäÙv†
-ŸÆ¼ÓáÓí§·şè4û§“¢ç“““=ÏğüñødÏG“5şa2İÇòQÇnÌ›jÀT@°`*ˆ˜
-¦Û‡©R¦kTğ÷tÌGñC¦ÄóŞoFyŞıMº'rxóá}‡iõ#Şwøøav ¶ï™Ã®ÑÁØ¾İ‡õIAó :%3î}%İ#½˜55(½˜–@¯”şÜd`û ìÑ{`Âq´'²'º‡U?›÷Úsf;€¢”T9ÙÏF¥ú=ô,5Û'™5˜‚æ]á]T?]âQÕvA)º ]@C/º AB—”™ôìÌÛYºsÛNÆ¼¥&gŠ>Õõ}ü©3OQOì(òì¨I÷<nLÙU¢j”òš‰æÇñ%Ğ%àA‡tGM‰gë–Ï£[2<?İ’áéÚ‚3=Û~¼óÇÔCÁ"ùÏÔı›Ó=?º/İcîõô¶÷®íííeï½'İS½	Í÷ tÁ4oğl îş¡Ùş!¿3x'µ²&İ³¢&İÓY“îé¨I÷dEÑE:Šg£ø»èŸ¢T[CQˆ‘ÖDõIÁö¥•¥ÁO
-&7ºÉš İÈÑ1OKMº'.ğ„kÒ=sgWznfxæÌ¾Å3;8Îc+°6²H72tc;fº”®¦Ûéµ4®G©>3'(Õ§¦¥z[rğæºÛê6ÖÑµÕ£<5Õ£<®ê¬j*T½¨š@«”ô{f]Ê ×3=Xäù:ˆqT¥»ÑYàhäÑÜh)07R1Ï ò»Ü:Ï Z¤\·Îã1—šÃæµfÆlÎ3W›ÛÍ½æÌ1³¦Ô¼Ö|ÚL·Vv9‘ÅÜÜßPŸ]5 ‰ÕUÉšš92®—ıõê[ª-sëehœ=§©ñŞĞ7m‚i£«ä‚ú&92:T%·Ö7É’Zéªo’-£û0-ÔÑÙÑ¹";Q°£Sı€úéÈÎÎîèP»P£pGGgg'ÄI:²; [}ggw`vG6tÄYå•øAõª8"	fG§ŠDˆW¨oÒR¡*#R°££cX<áÿ$KÓçÌ556Ô×ÕÖTÏºvfÕ53*§+ÊË¦M•J§L.™4±øê	ã‹ÆåçÍÍÉÌH÷ñ¥y=ÉvŞb6%ô:­†cšBÈeŒTÈ´_äƒ-¾
-_KenX‘ÜV›SáFd±E”ƒ™I÷UV¯E#¢œŞ"‹-#ÀYjå…W`JqLi-b	”¨"|¢|°Ü'àìÚ&Ÿ(o*÷…DùR¿–Ô™tÒH*÷…¼ŞÜ‘h¥j+VÈÁ•m=‘òÜì7èË|eô¹9Ğ¯7”ùÊ¹9 gú¢ı˜9I…Ê¬˜ØO6I+ÓşŠ–V¹¦¶©¢Üíõ†rsfÈ&_9é‚2ÂRæÊda).RU‡bÎ¾{,0/’mlõµ¶ÜĞ$Ó-¡Üœº¢§gÌgËY¾r9ëÖ“É¹9ä_y…œ­r­ª–SuI$Ê¬ßâ{ÎŒß§.‡´$ œßrÔªL•ÉX×äU‹;èFzz‚>1ØéiˆuÍó‰_O¿ÑØ­ˆˆ2Ô4ÉØ2{a£[Ş’-‘6œJ=XW%Ûjç4É”?(¶µÈ´_¦ı¥>ïÕn/?ŒSó}İ kÊdNµ°×«šaã€órs¼rWmS¼-Â<÷.ò²C2Q{öõ8Õ®¡aòˆÏ››SUßÔ#3ş­¾ŠE²´±Eîš'‹-7©ã³È¦/İ^_•‹óBW”iÿŒÖE¢Ì¦ËœJ5’@fÒU’i˜¾Œ¾p÷ÈL:o‹}bqÊ§ÂWIü¬lK–»æ‰¹9revÜšd©\¬¥–ÄŒUôççUø*Z"2F•“É”ó|QÙî›6<»ªZ‹ê›I‚L¶—É™Ÿ ’ó*Èº+z"åqT^¾Ú¦ç!;Ş_(ºŸ	@!„ÊUdgY“L§Wô4µ.”=w«,FŠMn¯,…dl	ùš„T·óYä¬ãnâ!â+MUõ¾ªÚÙMW'‰w¨ìÅl|Mî8™õËZ¿Vl¢ÜtHfü™õ‹A™ñû¦•ÈŒ_Öøµ²Æo‘¹8TuÜi%bºa[Î:.g‰Êxjû2¦¬êNe•CÜ8µ)c¤¬Òíyã%7‡’¿˜,³~­jÔÊ¡.Ú/ÊŒ_+Sş²JRm™¬:½Øä[àùÚDYªiRÇ¦š‡X9abóÄ\5\Öa¬Ü¼UÃÕ˜r0Û=Ò¸òtÒnV^Ñ=c¨[ìÑúªê{Tæ¾C)ÿT–®æİ$¨Úlñ‰1_Ğ=ı’¤.æ¶‰*ßŒÖ_}S	Á®ªkZã¾U•e…*¬j˜–›ÓOÁ´~®¯í—p}ıì¦ç- âú†¦]Re‘i¡ş1¸¾¶éy@"PJ…ª@µ!ª•S]Ó.JKğİÏK ]¤—! Ò?€@`Ú!Âü*³Ä¥AP0€‰÷HCØÌĞÆa]FJ?¨&“ô¬¤•t’‘J¢Üı¨‚v±’öĞ!<cÄ$t÷wQeu<€]ı:ÉÇèJq×7^İ8»é#$¡›¼C¡Ğ4µäæT$·ùªÔm¥BlUåöP[O$¤.6pÊ”_¦ü(£o
-È”oJ?RœQÖûL“¾i*¼T…—Æáœ
-×ø¦ÉèÄoÈ»dª¬FFÕæ4y}YLùwåu¦BÙ¹9=–OrRï,Ø¶hĞ€GJâ(–¦h–¥ ¡ô`ŞAŞŠÅÅ|€ŒË·yy¯÷ò™¶Ì¤²İç×²Eæ3õ¶t# >‰ã€AÒÓ ¸e@^¶ÊB¥ğ^~#zqœò ØcïS~ö Ğ`}bQo	óJy$¢ }Q>ÎbÏ7¨ü»7œzÈ–ìŒ–¢F–‘hÓ"`g’¡4›‡@ri å`A\¤*³ÈË³E~/ïutc³ò4¶ ËÓ¯¾{ì“5‡ÕÆË>£`²äIc’Æ6Ê–LêhXŒF‹E×²h ¥#.’ãbòxk1oEØ†Œ®h
-N˜‚E…¾4NãŸ‚§Ãnb4^Çô	ûòÀªçg‡MÊ'ÉçŞ=yvÖ­ŞÓ1Šº÷õÕZsËO«ZZ,oüúĞKóûÖ­Œ.Ÿú©z{ `ïc»AfJ#Å’Œ”–Íp¬–Ñjh¯1RáP’–59uº¬wóØÉc+õ<–ñXÈ£ŸG'çñ$ïñø&Ïñøo<ŞÏã]<®àq!<Vü1<:xdxl;Çã'CÏğ}<şˆPtò8Ç§ñX@(âÎğø1!xƒÇ]<nçq3wá×ñXÎãx‚o!øg‰F¿Âÿ9ğx7+Éâø…<¦óhç‘“Úy¼úoC$¯ñ¸›ÇÇˆ>qüƒÙÊ#áş2}„oÜ,5CLí„Ñ„Ë„K” ”Ç•µs›ÃÍCeÙ¥²<¼|d™Û|EYvEş'PZP(Î³²Au.âYÄµxkq1_\<.ßK{i/zu¨1!í¥3˜%k?]£¡(¼‚Á:N?j+>¸1Û”‡ÕµÉ<îsƒRˆ®W×OCìÛË>ÉP'8u3EëÌ4â2ÚÂ!‹ÅÈ e¡( $ª‹ÚG¢XMQágËOÁæÄòÊÏm^V «ú’óûEË1>xx‹¾4Îa·Òn4´!Ö+{+O*›p!6|W—*½¯şàWïüö=4¶x»q6ÎÁÎ·_~Óš¯Oÿ=¦®€ ì2¶t`…Bi´™Õvg
-‡8š5‡C¬µËùvíØÜ¼lhi^
-Wh§Ÿ—÷Š€…éÙÈ
-¬ì²'”·ÿsğ-T°ïVŞ?uôğùWSû?T^|’íVQúOœ¾8\•ùÛè”®au:0 8=­Æ˜ÄjÃ!3»–İÆÒf¶—±´™ffí,ë4Î`Y@dÂ!¤AUJÂü$“°¹¹yXU(NÎËÏmV—ÅÛœ'¼×áMün`.¾K´Ğ×±İ'•­'•M'ã2UJW!ËrZŠ£õU¬Ñ@£”4®‘Õh ÒĞ¬5ß€¢U.“><“ãò1.ñ›h‰2ux0O9Â˜™G•™'/°İ'^ô‰–×HY)&»Ñ˜l¬†IÍ±áÇx^‡ìv1@8d°å§¢˜ŠCc&nCä^î=ã'y‹¼ü°‰¶K”ŞñÁ$åqjaTyäMåqå^ìÄf<³N9“óÒÚC|ônYáëï¸×à\¼;”ûên^zñóÓÊ…¸P&ûÛB©‚ìJHƒõ8ûûXÜÌb‹5,J,‹gXÜ7Ôe1Â¢‡Åã,‚w±8rÙ-n(-¹ÉmÀuı%¼ˆÙÎv>‰Wås¤V]¢Fƒ	³$œ6NìulÀê,Û}aşÉÎËvƒ€K¤˜K’I0¹’½Æ&Ø2l´VŸ¬ÏÔÓ:½Ía¦MZ°ntáÍ.¬rá$º]xÁ…§]ø†Ÿpá6nta§ç¸°Ú…….4¸ğÆ˜Oºp¿_táN>àÂÛ\ØîÂrf»ĞCÎºğ¨ß!8ß°ŸpßHçxNøœôívá"¶Ê…c».|oHŞ]„]Ø…”äÂR"ğŒi}.\KT-u¡èÂgÀ…š¹#ƒgøŠ™˜ûíÈú}{(ìªq·xn³ºîâó ™ƒ—/?ÒĞ>:ê¼Ø<8½<ëFİô4å7ÊÍFå<n¼èÌ/E7Ğ×ø{åï7]ümÅU®º¸ƒí¾xjæËÓ“†=ÌvCÔHy ×'i†MbÍ&Ô8škÄŒ5f”ÌØeÆ¨÷™±ÏŒùfÍW—8Ñv8ÊÅ×7¡!¦ñ^>1ø«rk©v+rÌä­‘‹¯²İ^øñítàüZ È>Á>FH†J)Ç¦I¸Rô–pHÏ0Îpˆ±õ¥`W
-FS0’‚R
-æ§à™SpÈ¬ßm‹°ò¥Q»U¹'V^ú@Ù­¬Ã[°«qµòî¯¿õÁ±½o½O½ı{eW?®Ã¬ÇÛ•.¥ÿ$ÒJìOVÎ!“Ø,$Û RÊ2sœÆpØYK8¤<­9ÒÒœµËQF˜ï@:–ˆ6ÅÃÑí&ô‘ WÀ°…YÈ{Æ³–Û?İ¦ü\9B­D^y_9¯¼ƒÅ·ŞE¿¾şw+ÛıÙ‡P&¬Ú—%óè€f)€F£Ug¥iÆ¤ƒ¤$CN£•¢¬áEËòáIÎ¢ö	˜/ (¨³I¶ûKÚÁÈT’ìøñiMhé°s&Tej•ç•Ç”#Ô¾‹h}¼×(÷)•»ñÎÛ»(ağ3¶ûÈşŞO”éÃû•HTõ¼I±S,Ç>WA”g„Ñ£Òœs&'Û˜F»\b84z´‹¡õáE#jò5t¾FÒPmƒÒ@^ó²±ûrMUk2^qL†?bQáXÌËñŠñ@tØSQH¥YN9¨¼¯üU9ƒ£G?ş MïŞ³õöÖ`zĞŠjÒ•ëîPÎGŸØ¿sáx|è£û^Ï‹.x©dV¡ßŸ;ùºÎª½û·¿œ1ç†Ç'Çù³g´¬SÇ& 0Õ<Ë¥?#ÅPZ§†eT»£µF‡’u8F‡ŒÏêğ¤÷ép··ëp££:lÕaƒ'á´] HûuØ§ÃÍ:¼‹t—.qGIïnBß©Ã9CÄ^Ğáç:<¤Ã7t¸…P¹	|ÂYBó"nÔám:l×a¡Ì&|êğ	Ò5‡À:ŒéúH‡ïè°—è™¯CQ‡ »ÃÍßŠps¿ş–}wôk¾´F ˜S²ÿóŞ"¯ƒf•#J1óóè…ùÌ£'Õÿ¶Ø)ö¶x˜!å$™XÆÄØ¬IL<¿±ElXcCÉ†]6ŒÚpŸûl˜oCÑ62x?4X\èåíÎ@Áx5tY€zW9¦ìÇŒm?Ùº3”gí8
-µô²‹ıâ©gI×\ÜªœU ÆNÅ8æ‡± Á%ãÇÇC€ˆ·<;qˆÔyvæ‘ó³f©ë¶$vŠébfA:`‰T:&#C£q˜Ì94mvĞE…\f]ˆã dZd¢rMH›M¥cLV«¡6dµ¸ò ¯:4ÆÎ½EX]„dÄœê;LNÖ+R›Ä(ÓÒ‹
-Ç—bQaúˆ³!õ‡‰ö¥¥gø8›ÆD9TĞ,ÂÊG}vMÃ¬:å¨ûóıÿ•/¦º23sSoZ çV†6Ï«Ë>iÚ’)ö'¶<.SÌ„›nœ^gÚúoÿù‚²rN÷0§ç˜¶¿¥tã«,¹¶ªrítuµÔÄN1˜YÓ¤1v‡^= ètŠ‹Kªéõœì;•DÛí |uœ#’şoåülšíÎx¶Ï[ã'°&ŠªûR9‹¦¯÷•OŒ‘¦#Çj'aŠ¹û7vô#‡FÌŞ÷KSı|åA¥gAkRûÓáøÄÜÀ 'xaŠ$
-´Õj­³éÒ|V0¦T‡ÌFç©ÑœQª Ş4"â÷X,òq¾4Š·XUí¼—·H¬ïPµ¤g2fNìå_y»ã¹….­rbÅòeKµßj^ùf “Ğ	ïÂÄÖõ”oçË{^R6¿±a.3¬à‚v©LĞ[x§Á@Ó¼v§8u!§×ÂWšhbNà8[]ˆ³€©6´Ö‚õœÛÜØîÆ°«İ˜çg”PZ×Ü<â` fæÙWÛ!“[y‡—¸Ka§ñEêš³ÊyÔŸıìËÁkV,~0uJßü›iÜ®]jG/:Ğˆ¢²_ùvëÏºåCº¿çöü@õ‰^ ¦•= 5/±šÍ­Æ¢œ<X4MjB´¥OÀÍP&ÛØ7õ¨€§lN˜á«—ÒËwÚ„§{y‹jz5¶ğvn/~rÕ“ÊŸ_]¸Fù]ZzŞíÑ÷ÖQsqôÎƒ/³”›—´©k¶ 'wD¸NOk4À0Zkfõ!„x|—I¬^«Ãˆ=:<M"ğ>ïÒHØ‡BP"Y_jyjÔëE—ª3øÎ;hfâ…·¶IÈJ¹4 «ŞR9âÇ…ø)aíĞ)áô÷¾u:èE{à|¡Ê ·•©†t¸_š+¤x´T‹F›ªÍÌH£ítMÈ"¤Ğv‹ÑìÑ‚ãd&¾—‰webC&NÊÄ£™øb&njæe"åÉDÈÄã™x(åLÜ–‰]™!}ÃQ?<bW Ùo©Hì‰ä—¤$š¶Âôo*:ê|
-ËfUÃÓÆí7+Ÿ²4i=S¸eñ×EÜ„Ÿ¬Úú˜òÙöºE,ÆÑO÷¾DW^ßcûwÏíÑSw,}ÿ?kÕm÷îŒÛieª!ª¥<H¶h4ZmrŠËbWM _¾ÜLÒP9ãõh
-NáƒÃ›Ù%üî18<=“¸_Bkâ‘ªB;7ŒÔô½ƒµXó÷3³À È—RxÎN¹:¤³ĞöêíŒ
-ğ;3cxÓ†ãtŸ¨F~‘¹_ù½¢*ÇQüæø CAùğ[b°f%ÒTªòßÊo19d1[ùHùë«O+÷=û²ªÉ:åz¦—©¼P"‰É`­ÓÀàKs¤T‡¬‹É¬wÓbuˆ£ñ8I"¤-‡UJhE‘‡LdaÜ4ãV$öRƒÓ{ä­å¿Ìå8åS-ò¬†	_xùrô£èªUKÿH¥)UÌoN}Xiaşë‘ˆõ¦Â·•cÊY\ü†¼soÂ·)…©'L‘üZ§Àœ,$YkBÚ$kÇ¶d\›Œ‡’qg2†“1/9‘(ÀåÊªkfxê¨@à aœïMÌ\–Ô4m¼·¼pÑ
-º$´j¬uOêòæ\óçæ¿ü*c§S™°\ªĞp^»;%	 ÅÎ1YWy“ZH­½æÆˆi³Ûã¦ôŒÛ-Xh}mÈ®CR`gÍU(_…ùW¡tæ]E@ËIZÏŠã;ÿ÷åÆª'¤¢šß¦gŒ¥Š
-Ç«{’&q»áRiÆ£ÄN|ôEÆW»V.¾¾í/]úè«ŸşoãÜ…­­×ÎYûæªéXòè3›ô_+•H…“yµİs·<õĞ½)Ó¦Jò&XS&Ì\®Ø_¨ûØ«Á“¤Ñ6£QŸ¤Mb§ÄrluHÏiµœyx['ºóÃ+?~êÊVx_Q`BÀpøY
-‡Ûo¿{Ã›äƒKJ½“Û¬ë6Pw¼¢(¯şººÊôt ¬Uwpf"8Õ5lÒh´àÔ:““ÕJ×„¬N£Cæ¾dÜœŒg’QNÆx=šŒ§“ÿÉF’Z‘]Ü›^ä3¡OÕŞ·pºuŸ5²W?µêÉfâàÏ”;7PåzÚ6O¿-úîj§ê‹åz¦™|AŠô6‰·ZM´q
-¼Şl3é€­	û!ï°CÀùB€Ó,pŒ€v9ÿ&àq	øš€»Ü.àCŞ)`'Yúu¿PÀt­2ŞxVÀü€o‚Ÿø€€w	¸RÀ…6XN¤	øRÀ÷|‹l³?ğG#¥ïÂ|MÀ]&vä»ˆq¦ñs¦h1á¬€û‰üNÒ–&ğ$½(àD§N'‘‚€Ô2Ì½v‘m¾†°³¾w/á+#Îáo_…/¿¢|Ï=xxøn!/(/§¸¤e‘üxzmN¡m^4!ºÌ,Ê)©.ÍP0kGæd×Ô>LW®{^¹>éWÚô¦ELÂ.ùcøsŒ]Øt¨ü_;)ü‡<Â&Ê†OÑå@ƒ[J"»<à–Yı¿õ¼æá¿^©ùÚ„"e#¿‚ÿl h‚
-endstream
-
-endobj
-358 0 obj
-<</Type /FontDescriptor /FontName /BAAAAA+LiberationSans-Bold /Flags 4 /Ascent 905.27344 /Descent -211.91406 /StemV 76.171875 /CapHeight -687.98828 /ItalicAngle 0 /FontBBox [-481.93359 -376.46484 1304.19922 1033.20313 ] /FontFile2 357 0 R >> 
-endobj
-359 0 obj
-<</Type /Font /FontDescriptor 358 0 R /BaseFont /BAAAAA+LiberationSans-Bold /Subtype /CIDFontType2 /CIDToGIDMap /Identity /CIDSystemInfo <</Registry (Adobe) /Ordering (Identity) /Supplement 0 >> /W [3 18 277.83203 20 21 556.15234 36 39 722.16797 40 [666.99219 610.83984 777.83203 0 277.83203 0 0 610.83984 833.00781 722.16797 777.83203 666.99219 0 722.16797 666.99219 610.83984 722.16797 ] 66 70 556.15234 71 [610.83984 556.15234 0 0 610.83984 277.83203 0 0 277.83203 889.16016 ] 81 83 610.83984 85 [389.16016 556.15234 333.00781 610.83984 0 0 0 556.15234 ] 98 [277.83203 ] 121 [333.00781 ] ] /DW 750 >> 
-endobj
-360 0 obj
-<</Filter /FlateDecode /Length 344 >> stream
-xœ]RËnƒ0¼û+|L‘¼	!%¤HúPi>€˜…Z*Æ2Î!_á%©ÔF³ÌŒgÙee}®ö”}¸I5ài¯Mç`nN½Â ’vZù…S­%¬¬ÏÍ}ö0Ö¦ŸHSÊ>aĞ³wwº9vÓ¶„½»œ6İ\ÊfKXs³öF0rR´ƒ°òµµoí”Ù®îÀxíï»KÙü1¾î¨X`5u0ÛVkÍ $çœó‚æUUUÓıû¾GÕµWß­ì¨ 9ç’’q@±@T":Ë€’
-2Sd&ÈÌ™"óˆÙ! Sò¬79±…4Zù´oIxEk¬)GLa±B
-¶—¡­º=&—˜å1S”Ç§‡.÷XDÏ=SôLĞ3Ay&×®°å‡/‹ñœ¦º9Æ‡í	\f§<ÌNvQ-Ï/¤^°µ
-endstream
-
-endobj
-361 0 obj
-<</Length1 12456 /Filter /FlateDecode /Length 8076 >> stream
-xœz|SåÙøóœK’&Msiî'!'=¤…¦%¥¡”ZÚÒ-­m¡-æÚ$R U¡…/ ÒíN‹NçåS'Ÿs¥“2Á]oû~ÛtòmnÓ!ƒ97çdƒ9ç§b“oçMR
-èöÿözÎû>×÷}ŞçyŞK €<b]Áò/¿ı@% Ş ±Uëâ#Ìr¶
- ?€ƒ«®åc7u\ š  ŞX3²vİÍñgL ¹Ç Ô×Æ#` 8 Æµ×Ü°æ©ÊGõ –m î‚ÁÕñ*T² c 0ppu\ÿ6ó .€™ƒëF¯ß¶P½€ÀÑk†WÅŸí{a' 5 ß_¿~„¾‹)€Ï €__·ZÖ `ŞÀc#Ã‰ÑÔ»ğ" ºüÈÆÕ#ö=åór¶Ğ- @ƒ(Ğ¦R@ƒ2ö>\İ°T@‚°€ºŠr,¤¤ŞQd~NA µ/ÙWè<çÿô¤öy"qzé#ÊùÀ‹6«!jXøwğjâ?«|OlYsİ¹Ç'ïÖ>¯1’Ş¥Í<D}X ö?Ø úÓ_z7¬¡ÌÈR”†V³,E3é~œ/suÕ<ÜÀ^lÂÚ‡ß‹9ù? ô[£Xæ3D“2BKÆ``·2Àó:%0Ê¡
-A=´@,….ˆÃZ‚Ø7¤RD–BU6ª“P­‚!¸6*T©ßı«ç»ı{e>Ì‡Dàø	º/xnºèyß£–L{v’çgé‡¾™ÍÌf¾ñÅ;“É®g«Õ¬úAõƒê³ê³šÿÉ©Óökët‡t‡rósoÏı‘^L?y&UÕùnRÿlŸS( .óíU¾@;ğ°ü‹x€ÿL&û_`É|>O{ qŠv9Èşªª4“€uÿÇádû&zv@“€.åK=	F™Ee¬UPš‘¢ª`–êI¨dPIÆ W†·’ö@-õ$ø˜x/’¯ŒO½Šw3JNš€gê<<™©S G3uæÃ5™:ÅÎÔYpÁ¬L]³  †àJX!£0Ã°ºH{Ö@)„a®XN`‰å0æÂ¨ø\	ü4ü”ŒE€U°ÖÃ ÁòP
-ü¿äÏrÿ+º"­à6Ãj mxXÃ07Úµ0£ÀÃ,X³ÉXÊ`.”‹a†a-\«‡z†0BŞçuÎ-ÁüsiåÀÃ²L/š	w	ğĞëaÌaw€†Ù0dŞzì8á @JY{¦½“m©Oÿı¢’ÎßhF¼Ÿ`)¸ó¡`n„qM§Æjlƒ^¸	Ş‚X;P_ÿ<©èÃBÔÃ0‘³n‚WáíÏU¿ƒ³ê€p/<
-› ğ|Ûp ^%’Û ”UíÒB] ;àzØ	ë¨L¦ÎÀ+ğ¬¤£Ş]ğT¦yp °záPF@+t]"ô0œE-¬…àVØ•±5ŸırRƒ§`	< -°vLq|ŒD­…ÔìŠlEİL_E=CQ“wÀ]°î‚8¾	@í }®}şB÷€gÓ~²s¹¤PóÀü”*O¡g‚zRg³°TkêotüÿO‡ê.fhR¿OnI°A69,B=ü	//®†­¸öáj q×‚¼ƒvŒB.‚¡E@CÖCùÎÁ/Ö b-ôàB¨ÁjèVC«¡«a+V9X¡)ƒB3íR¨Áè}XHşhÔï@l†\œù6A6B6fÚ-P£|AD5 xÉûdÄf<:‰û&&Q<‡põoŸªğèùMè­8áDÙ‰Îc'äì	¤{Ş¢mŞáŸcôçg~Nuüë^@ï'_ §ŠÕê›:ÄŒ¡Ÿ[\ì…Ã<=´óĞ¾C'±ÃßAÃAïAjø zŸîx:õ4ıÔDØkØ³uµoìÁº=h¼Ÿ¿¿ì~zä~¼ï^·7øµº¯QÜWñ®[¼ûîÄ;:¼^¸%vµëôŞ‚»ş~¹Ãë¼›øMÔh,åMDSŞ‘ÅÅŞáÅÅŞõ‹S^gÈÑ£Ñ=*:åU:ø­UsBMG¯ÄSqŒEçy£ŠÀ~ûsôM[Wî\ùÈJzEoÀìEèõR»zÏöRŞ^Ì™{X¤{˜İc ½tİAÓ;é#´ZÓµÄçíìğz‡Û·¶ïl§/_,x—,æ½†f›u†¦¦ÅÅ^ÃbïbÊİÌõØBÖzŒ!C…Ğƒ!è	RÊ`ˆ¶hÔµË†,Æ]û»»ÖÃêÔ²VYİ¹BÆÛd—ò—öÊªÛdèé]Ùx§tËö´Êå]9æ‘Zå®ˆ,*•±®ˆlôì·AXJ$F¤`"@`4èOvbtS`40
-@"A( £	$‰Q$	¥>
-J3ÀÄh£€„ò7Š‰ÑM
-³"ĞŸHô'	L$V b‰¶tÓ ââ½R¤§»kÙÒÎöËÛZ—´4/njl¨/ëjkV_Vµ r~ÅÜ²àœÒ’YE…ş™BÏë°˜Œ†<½N›£Q«X†¦Jxc2íçMMq¡Qˆ7—–ğÁ†Ò’F¡)&óq^nŠÉL¡ĞÜL@B\æc¼\—ùø4pLã¼¼æ"J1M)NQ¢‘_/¿Ú ğ‡±wiDàå‚ÄË&õËI)$}ƒ ù|¥%<é•Ò[¾Qnºvp¼1ÖPZ‚ûuÚz¡~µ¶´ökuõB½®´äYÂÈ~œU‹¤BÍj¼l?½¢V¦ıñ¹si¤±óù¤Ò’9Oh (¨'"eU½¬&"ù!¥ë°ß_rtüÃF¸2Èâ+#2—JKÆéÆññ¯È¦€<[hgo~ÇQZÒ¸Z.å€"µuÙ”Öó*QfıFÿ;Èş|úBH<Qù¥*Sõ2.‹ø”Â5	M±ññ&oÇ§Æ®x£0¾?7w|¤1ÆËĞ‘1~8õİíœÜt‡$cƒx™”zÓ²V9éŠˆLù›øÁ¸LûeÚ_'øp>ÓMç¡AV×Ë*ÅÂ>Ÿb†í‡E¸²´Ä'-¤Û<\É 1d*¦`f1Ö3–ÅL±Ç_iIkWd\fü-Bã,nËcWÊ|ü*eb£œ÷çÆÍ&¾*(Z^¦ı-C¼ÌÊ*…k:ƒÌ*,ãFÒÈû(ıù37.3…&3_%ğUAEN£ĞËü»vĞ!]É—–ÈÍ´#tGd±o”ÅxfÆ÷—…ÆxLÆØP™L9(ŒÈ!<5»J·‡º"„%Ã&[êeˆ­ÊpÉÁFW|ãx¬!İE–°4ò,„R§öÏã¹§C0¤…ØV‘éÂÆñÈÀÙãd>¶†p>Y”dŒKBdµ¤¸`”gŸâˆsHÄWº#­]BëÒŞÈ‚LGÒEão¼HŒáÒbdÖ/kü>Bq´$3~£Ìúù&™ñá…2ã—Õ~¬öeUª8nx!A²ÔòìSòl¾quC†Ni_ ”UÜ©¾9+M¥4eŒÕ7s>É—.¥%”ÌøùŒb™õk£6gQ´Ÿ—¿F¦üõÍ¤ØÒ¡8=V’0ÈËbgD›bbåŒ1ˆÍ3sÕ}Akš±JKdğµvO5cÊMnºqåÅ¤=Õl¾İ’Eóã¡µk\.d‚Lù[dP\X\`âH.PZhŠ¼‘oJôø~QT‚yğ2EˆĞ20.tEêÖe‘›¸ÍŠ.3´bkw¸´d?áıŞ¶t¿ˆ·uõF5ğ·uGPHÕÇÂÒş™xÛÒÈ³<€H ”U€JƒWŠ¤e‘”†ĞsÏŠ cË i¯:Œ@`š,aÕa*3¦E"P°ê0“ÆˆYjVÖ¤acFÊ~PL&jYQ#æˆ¹”âö£:ÀŠšï"@ÂÓ¹¨GnÿU¿Œ€ãØş‘KSŒAŠéŞÖs^uOoäé\Ğ#GŞ’$…•RZÒèZ•e¥‘PåFip<&)Á6™òË”ejA¦„ÚıH©re­°:,ë„°¯Sàui¸J«…°Œ6üû˜LÕwÊ¨xÀŠˆO0Ê¼ëGÜ¸ñÏÊLIÒ’qãïKK¾ˆ°ÌP"Ú5@ƒ^oÉ§™‡%#½g…Æ˜o|p…‚„“«L¡)4·ÌoQ©+j©Šy…E…óæ‡ÊmxàØÕõÎQÚÖÛØ3rÕC¿š·2¿¶µÀÆ;gu/jX§Ü•õ¦~‡ctàu94­ÏÕƒ+ ê2¢ç–±qV‹
-¡1kjŒÇ<äİÔ
-ÚS§éì2Ğ‚f‰«ìM^BÒ¨)KB¢œP GZd•‰ô¾Êd4‡ÊÍh¤„l>l~ı7Şzı­äñ¦Ö%ubË’ÅÔc“Í8€İx9Æ“ßHîÃhJ~œ<’ünò´*£x€¾—m-TŠn5°l®N•£µQMåĞju
-Xš•h‡2,9êBÁh_È\•1ßÜ2¿İê«¨4©+ü!êÛïMæıñ]Ü|çzÇòåúom=¿Tn—è=lÌ€E"o0‚‘ÒØ=”â½ÁbÑ%$‹šBz®“è1C•ƒ¨K«!ã6W“ÎÆŠù•dª„•S-ûæ¡Z¥öÑ{>{jyËî{¯ŠÔ.ñ®è| ÷ÄûM÷ıvù õÕ¬lùúw^¸qİ­.×8×ì|fÏĞŞG5IÊ…Ø‚Ôiú¶œ ÀR1§×ƒÊ:c†Ê šé·»7I`7Ú©\Ún×ÒZsBÊÓ:é‚„D«ÓÓJ÷Y1Íù™2…LfÒç|ÅÌ&¥
-ŠL!û•Ï¯T	…~c¨¼²B™Ä:öş›[ÿò­Çïº" ÄK¯¹A;¸ö;ÿ…µ-i¼â^ú±WŞJ>“ÜıvòÇ_àÜœî¿ÿÑÿÆ‘äÛæ<ôáL ”[*ö0Û0Ãíb—Şœ›«V±¦<£ÁÀ0F5mÉ×ç™òb’ÙdB#Ë¨s4ƒLTÒ¢Y¶à.Y°Ó‚¢y-xÊ‚Ç,¸›ÀG,XfÁ>R6¤(C»âæª R™Ìh¯"c®*/7…LUUsËüŠk ‰‹Ğ>iN$ğàñ5“{›œÜ‚_:[ZZ8æsn®¥…ÃÉo2®É}€0:ÍØ6à`¥Xi¤µ99víp{Tú¨´\‹Zó¸ï³c£i°—Ù)=kÈJñ`Ğƒ}}ÒŞíï‹öõõ9êBSÓJÇËƒÉ¾r{¾PT˜©ùu¢ULîKŞŠCïSU¯{Û¾?şòÔ/7<QÆ¯Põ&OYpÖ`W×'Ÿ{¡7y2y,ùnò×g¿•œæ*Ö¨üÆÁÖ€VˆUJ€éu***ih%´¢m>¥Ç£zÑ£¨Ç2=ò¤)ëqLÑ,pšõ7fC1cuâc™(,ªğYÕTÉÄäº‰	êî‰×’%.f“bS@åö•rãµXœEéTjÚhÂÜ¼Ü¨”Gçè¢’*'‡ŠI9æİ&1¡hÂ2QœV˜ÎCi•ÙT¤6ùÊ+óCtF7õækhúÅÀ²ŞÂs-{©ï0ºÎí² =yuÇ\ëjQbM ``k@øH|‚Õj`3Øœ®ULÊÉ1ëÍLL2£’™Öô†¨¤7ïvá˜;\t¡Á…)qá>nuaÌ…¢Á…g]xÊ…G]¸Ó…Ã.Œú:BYšá5Â³‹ğtº°Ì…F"ë¤T4Ëp† _#²F1¸23€ÙÒß×÷9˜©)Ê$†éYanÎ+ )T>Ÿ5MMÏX>zíu÷vtm¿9ùØÉÉ¦G&¨ô +i£åİ['¿}Ç§ÉåÊL*†<òJr%P0<ÈdÛÀ¼-ŞgU³˜¡gé×‚sh£U´rQImÍ§|Q‰b¾çÇ½~|ĞÛı¸Åœu~üĞïøñ TÈ9?¾ïÇã~ü‰¯öã
-?6øq?.ø	a^áÇVB R¾çÇ{üØMêÓá?j¨hÿ”}¾Àhp6™‚Ëa|5ÚßW~>HÍJ:É7ú”8eí¶Py¥5…‚9TÑL@²ş™ÈZ8@=‹Œ%ÇËïš7Ãú@mË†xßUÉ§“»±mßs?Ø·ïÏí£vSÉo&÷%;kk–k½\UßW(ŒãÒäóÉ3hÆZ¬Amò#%z×¥N3n¶fÁ±Ü›ÕªÂìbNPSà.s‹nÙÍèµÛoö³Qib¢‘Ä\úóÍÎ¨t…mf¦£ëŠ1XŒ$ªB}d¼™´D\¥J1ÖôÜD&Ÿ,¼²A™C“-…İD•Êj±ÙgPV£¯ °h]¤´øÉè]·iâ¾ÁÚ¿şqÏ+RéšÛ¶l[¿é÷{{“9‰3ËñÁ_ÍŸ^²fVÕâØíûŸ$Ÿ?¼dE}Ôß:üØp²§ˆW"4œ:Mÿ–~8ğÃíb§İáÈ5©ı~šÏ¥s‹
-ív0™Üí’ÉZ­°TRkm*º]RYÁÒ.Š°µ³OáXÆŠ°³Å"„lS,Âó³Şß—ÙİL[B3ŸiñJ¯¢È;•u¤(Ş4¯ë°bP`@¡¢óÕyhµ(^A`¼?ù¸­ıf1ybù£OmŞŞ=X¾ïÎñîxëÂ²†Núùäg“;ÂÍEè¸jkCßşä¼M¿³ç&í4Ó?ÔÓ)(³Ş”ú3İK¿ÔŠ6U^Ï©8·GkîôZ#GÓÎ¥m;ãÁ×<¸ÏƒS)2=Œi‘îWœ´°b²KQ¦l
-Ù®Ò½¥tŸûdÃÏ¶ßñÍæâ‚ğüêXÅM·_Y5sÖŸ<xb“üÓ7–ş½×ıhÂt¥N3+Ù`Ü(^nWçÛ¯Î/lùí’Íj2´K&Ğz;¤\­‘quJÀØ@@^@£€ `õ1;<* ,ànGHS°LÈæ¶t`’Å=‡‹6Ÿ™1QBfck/¬Á¢
-Ÿ’ÅŒÉ¤ø$ubÁÂ¶9Ç^9~lİ°*†_Z›¼7yk¤sy{gï@ÅL{Ş™?Lr¾Íq„?}ÕÆãß{9@½d}Yñ=ÅòúE°‚ââeN–Íwå2ùÌ¯‹é\.0µK%£lÏxñ5/ñâ>/nõâ°£^¬óbĞ‹Sfj==gq¹Íƒ>«EÙ‘¥Š2.{Êš7ñ/Gö&óË®éÜZ¹¯ëİ?ÿñÂê_›ô‹¯üj™ñk7‡=—ûüèƒÕ_şæ­ëæ)~c  cV‹oš­:­IkµÒ.—›³º®vÉa‹ÉÒ!Ñ&ƒ:¯SÒ©ñj7êÜxÎÇİø [İp£— ‡>tã÷Ü¸— ¶»q‹WŠj7	Ïû„í'„,Msu–¦Î”Á)7qãI7¾æÆ}nÜêÆa7F‰ƒ«Î¸ñ˜¸q—;İ(º±Ì¼p¾æÆİ„ç¬ÇÜË²]œÍ§çó¾ÑçËÆK(6œ÷®‹ö0¡LŸ[–/TT¦İËJ’œCV!½R>|ç/ZU/zEG<0yjİĞX´úè«ù§Ö9R·NÚá°Cù6¹>ÍpPs¡®ë´z0›«+ôÕ¥/¤ù"§P\\RÂ;ùºZ3è4k4–wHÂìÙv£İhg=`§äq³:$ÖÈ×á†inTåÿQöªéûıÙ>U%ş•9ÿÙ+íjå(©g`5ò&KÖÙ*ç`Î|*’æcùüôÙÆj±!øõO_ñşVØXû«Ÿv,qPM¡ãxÅuïN¼rªe¨º‹:´5ùbdËÕw=œ<±$¼¨µ±®W´şú¡'ÚáÀ£m_~don›'”üxİÃ‘MkJ»kìë’?ˆŠKE±Ÿº'‘H¬[§Ü‚SÊ/äÇî€°BT\hÔjemv^ÙN‹ö1û.;²ã.ûnûQ;m°{íÃvZGçë»¤ü1GÕ.å”­l»D[§ö=ÊşÓ ’¥ÃFr
-]¸OÅìÉX((Äƒk“æ51üRò+êD)²HìíU&’úØÆæEI¬[!B€aw€ˆ)u^Ú 2€U*½ÆhÕX9—ÓÖ.9Á¨×Xó­í]¾UŒª]bC.ç°ÃùÚ8ü‡¿äğ%pø‡÷rx-‡„¦‰ÃBæp8ô¡ÛFĞkÂÂ!Ãá‡YæQ‚mâp&‘®âğ=ßäğGY÷!£Ya±ŒC>+®êCßáğurxplá0Æa7‡u%ÇHŸïáP,ÙÆá!¡:99šcnåp˜Ã(‡uDp¨éŸ¶áŠ^éøŒöM‹ãK£xZ”g	¦–=sU•R….Z.”—¹ªJÙ½å(K…Õ€™Ó ÚzŞâğ ®¹æÖw'V~?Ñ—œ-ÅğKø"î²‡Ã¶Ó“(Ş€-Ÿ(_æMGXÉ¶³ (ñÛ5b=°¬V§QµKÈ:£¬Ãİ:Ü¥Ã1vêPÔaÓ¡W‡§tx”@vê°N‡Aİ´3ÖÔv4“£.9dá¾ŒÃöNu¡@õúe(ÅgÄëpx<³-Ìœ9[;;8§¤¸]*1Ìô8ÚÙE³Û%—¾ÈªÎ_&±j#í[&m¼6ˆW±;ˆMAœÄÂ ê‚øaß	â/ƒøÃ >Ä‚xkGƒ8¥t‘	âàÓèî!Dk‚XE¤¨²¨ƒDÄ¶ ^Kø—q^gÑÄ?ñ…,ÁíA¼!ˆC„ tÅÄœ .x'ˆ?"%„q{c¤DÌToQ¾D9ˆ{ƒ8B”5n¾T¸)9ˆcÑÄº BpÊA£Ó=oÊ;£9ß?]b.¹¨ÈîeB¡´‹^è¤™k’®+•Eg~¨Ü™öQ“’‰Õ6«iZëü‰4Ü1¼gÁ«;’ıÉÒîEá%ËµéJ¸gy²tåJ\G÷
-Í›7'ßŸ|’$³`wqqåùFÑdS6É¥½‡é&{ÎGÄµ:˜Ív•İãv9Ú%—Á¬SÙ­övÉjÍ±Òâ-3=¸Âƒ2¬zİƒ/yp›G=ØéAJô`™Ïzğ”eÆÔëÁ£¤¹ûüÍÈ´#XtÊŠY«Õ]ÒY3ñ˜èB£Œ £bq¸­mš!¦›¡`rÑÔÈ3· ôË ;l#¹`VÊéÈ1tH9FÚÚ!Ñ¶™N|Ç‰Nlpâ<'Ît¢Å‰Œ«^wâKÓÚ:ñ”©cN<êÄ˜E'‚!•ÌH£Ÿ™Ú‘|Î+Y”ÒK7›]Cåóéo|ãõ_8ùßÉã‹:/_XÓÖÆã“üıÓOşúÉ_ßzâÑß½ûØ·•]¬+ÙÆğôË`/Œ‰nĞëÍvÖÌò>k~»d5˜õ}»dà43:%­ÆF9;% ŒàCŞ‡F‚«ù°Ó‡G}(ûp·GHSôa™ïŸíÖÏç«ìáin¦×YJ((²yğüL•‰³…Êñ«xéÈo]uj|òÌšµx<Õ×¾4"Ó7¶üáã’ç¸ğ²WI›p„“óğÚÂÉjkÚcé8ıc°À°hÎ¨bYõ´‘µÚlÊhÍ×6¤Àf´•Ù:m1ÛˆM¶²µåh‹©]²tÆ<c»”gÕ‚:¥F5cTNÅ¦P(;eİPÖhß”Öb5š„¢Õt×{õš½‹ç/¨®Û]sßäO7oÆíÔ{×%Ÿ¸¹Ò?ùò”»Bmê4õ>ı2Ì‚„Ø¤Q«­n3€`5X½Ö •0´^ÖâÙ‚ÁA;øvÉí0Ò¹í’†¶Šq_1n-ÆábŒcGö8Á\m"™rÏ®…çkê˜œéqj»«Ó‡z¤ŞşpÛ¡`¸PØX}EÏ²ñ»nxîŞµO…yÏP°¹qù­_İŒÅÿ§ÏŒ°M¶^V”>´qì~Ï_×{üÕ¡Š†Y¥w‚/ušúOæK`ƒ*Ñ­ÍËSÓt¾İÁèµú)GTk ÓR	lS+¹ëÕi—|¡ìÏ&¡¢CVe#nÉÜ¾à3_¹{Ë]›îıáç—T\>ã.Ëæuõ¢¢_übpò[‹ÂÆkòyRï2é	°Ã×ÅµZkq8í–vÉn5ª”İ£9Ç@ë•”¦DùŠ‹"{›GØéDJtb™N<Kb\&ñİéD/‰uÙ‰»8âÄ óÂ¬ö9i-ti˜Ì-ó«Uï$§ÙôI6s®¥o¸c$ùY?n%ù¯[™¼{™ĞŒVj¹#<y]wuÄşì)’Ã-É&ú4=¬ßRkòÔ ¨ÑÛ¬VêÑê<z†ÙÙ)ÙÌn•FO#í£ÕÑ´¡Î‹^/¦¼x’g!ÇÙ¨;²ÇY¯^¼:åÅ3„hêØ;EúE"ÒpğbõY/òbÌ‹éÊ1/õ¢ìÅİ^ÜåÅ1/l§E/ò„gŠl7!ˆœ?]o¸ \z³wéÊ¬,Éö©ÈwÚ‘œœ”3 K6‹j.ıAåÊ¡¨"¤\üÕRøÓämaüíÈ‰—×c¨!¹CŒmj]Ú½0à)-¼,4ÇC;Âa×äÇ”Ö[>şÆİ-ùÜlŸÙ°
-à"²éâ
-endstream
-
-endobj
-362 0 obj
-<</Type /FontDescriptor /FontName /CAAAAA+LiberationSerif-Bold /Flags 6 /Ascent 891.11328 /Descent -216.30859 /StemV 83.984375 /CapHeight -654.78516 /ItalicAngle 0 /FontBBox [-543.94531 -303.22266 1344.23828 1007.8125 ] /FontFile2 361 0 R >> 
-endobj
-363 0 obj
-<</Type /Font /FontDescriptor 362 0 R /BaseFont /CAAAAA+LiberationSerif-Bold /Subtype /CIDFontType2 /CIDToGIDMap /Identity /CIDSystemInfo <</Registry (Adobe) /Ordering (Identity) /Supplement 0 >> /W [0 [777.83203 ] 3 17 250 36 38 722.16797 44 [389.16016 0 0 666.99219 0 0 0 610.83984 777.83203 0 556.15234 ] 70 [443.84766 556.15234 443.84766 333.00781 ] 76 [277.83203 0 556.15234 277.83203 833.00781 556.15234 ] 83 [556.15234 0 443.84766 389.16016 333.00781 556.15234 ] ] /DW 500 >> 
-endobj
-364 0 obj
-<</Filter /FlateDecode /Length 332 >> stream
-xœ]’Ënƒ0E÷ş
-/“Ed›GÚH)u‚Ä¢•æˆ=PKÅXÆYğ÷’J]€tÌ;w3YŸjke~TÚ«=LãÍ+ Wè%"¡Ú¨°R|«¡u„ÉúÔÌS€¡¶İHŠ‚Rö	½™‚Ÿéæ¨Ç+l	{÷¼±=İ\d³%¬¹9÷Ø@9)Kª¡#L¾¶î­€²X¶«5Ø`Â¼»ÈæOñ5; IdiÔ¨ar­ßÚHÁ9ç%-ªªªJVÿû.,»vê»õQ–´à<áe¤
-IFéŒ$#¥‡HI)H{¤	•ÙªDÏ=STæ¨ÌĞe.Öí±.Gz:ÄAÖÄù=ÿc^ˆÓá)¦hŸãa¶†<b—5Áù'¾`k4ËŸ1A²&ÀË_]¶ÿX™ºy6Ä+×´,ÈXxÜ"7º¥jy~‹«9
-endstream
-
-endobj
-365 0 obj
-<</Length1 10608 /Filter /FlateDecode /Length 7480 >> stream
-xœİz{\T×µÿÚgí}Îœ33g˜†çà8 "0¢¢ø~ÄXµ>ƒEEƒÔøˆ1ÔJj‰À1Õ@0&¥Öc½¹Ô‚1%F1‰!Ö%µVÓÔ„o‹Æè°ùõœAb¼í½÷óùıq?Ÿ;›™³Ï9ûì³ÖÚßõøî@  J¡àÁ)Ş%ÿÁ@v À´ùÅsWà—ô( i€=ó]í¼Z-™ Ä[ ‚gáŠ‡‹gK.Û àÀÃsW­ 	$ ĞÆ›^ºnaJ¿ÕN Ë GŸ¢sSW
- ÈC Ğ¿¨hÁ\C½P@şcşEÅ«»°5şA ¶€üléòùs›ÒŞW0 šŠç>¶B”èP ¸ Îes‹8:²¿  @V¯X¾juçy˜@¢µû+V.X‘óÎQ	@î Å€ :;AÓ{®ĞRa	ˆ €jÀ À¦P@Ğ?Ã,mr¸ÿC ¤b@[îlî´±Æÿ4f®~E˜ÓĞÖoË©™so@¢A¿ñÙ”ø†»Ç;›;k4ä h’İ›¶mÀ X« 	¡#~+€`e4PA ÷K6iáÈBğƒÖ‹6n#;¥br¹ ÈÅÎ‹]´7hšÙº,`
-ÚÚ9Á©Ñ	} r FÂX˜?„éğ#Xk¡ÖwvvHƒ#`,L€Éúˆ¹°44¢óòÕş‰ïû¼&‰Œ¢@ ¯ÓR'¸ÇÖù0ÃùîÌ¤´¾÷:-’³&Õ…­s6tvNšAcÙÌ:W‡nCu».ı«›—ÒúŸ4ÃÙ@¢FèšvdÁˆ´¾ã§Ì¨ÜÚÙˆ™IIi}GĞïio­cî:æ[Pçœ_ä|Êò”+ç)Ë‚œ4 pÿË¶Ro›áyxíŸ¶ïmÄOvä÷äN¨	ÉzËv×1‹°O'ĞbzdCîkSØö®h§Š»ÄëRª´Uz[º­5C²á€á²œ(É¿•o)ÅÊ‹Ê='CÍ”nJ7= ÌÒĞ@e h„‡ºúœÛÕ×¼¦_Wï¹Nïé3ˆ†¸®¾qÿğ×° Ã\˜k`
-Ì…e°
-€å°–Ã4X +a,ÒÏà…tÈ‚Ëa9,ùŞ³Îî§İÏ‡å°ÖÁJXC¬'ô‚ùĞ[ŸËÈ'Ìƒuà„<X«a¬†•° æB1ô'Œ…e0ÒÁ	Ã`),'Lîk•~¶ VéR>
- ÒA¹OªùP¤Ëõ°>Ò	sõù°H×h¬y°Á|pB!,‡b˜«ßShİÅ;mùï<¢{ÜŞïú¤¶«´şÏÖŸ¹ú_Ìí¾;?m-´NÜwÿä=ıhL£-PN[`Íİ±´]×2hlÿŸèv÷>m2ÚoÑ8N[ ¤ë{üãÁ{©¥-PÜu]“µ1t$‹i´ÒØØu¯ğş÷Ó¸Ğ}l€fı»Ÿ<º`“°„îÖ Ç¡}\i&[ÈëĞ{!Í°şF|‡€Ğ 3h4C véOğsXƒoÀ8	ça~N|ø:4“3D.Blùî-Ø[à86B	6â’HŠay J ,‡B	4“! §tmNÁ&ØÛa,‡SºdÉÓpA9´Ã³ÂU˜‡àu8A“€Cxè¤nÂa¿0XXåp°v’Ğ
-«(8\b­B*ìC° æÁ.ÖÊÕìÁZY+»{  ^lm’‹œÑí¶—¼A2…‰p†(PSñ!|Ï“2ê¢kñ*ÀX§Y«hƒ€ä‚€¸¬£z+ÑôÖÒ²®Š6iŞ‚!	NÀ.]c€CÂd6‘MÔ¾vé¿Ğ¯hSx6ÂÓ'cè(
-(¡àYØ )° –c6,†åPÂ*CöÃ~Hc•X%”„¬A²„Á°KXHÊ! Ü„S°GÀ Xñì”‘C¢@Z«X«–&¥Ä~pG>GìPHìP
-”Ø€’ı×
-V@¢ê}‹şk†€$\ï‡ür4æ&a°˜ÀHŒà$Š>Ÿ¬2@8 ‘ô¾¨azŸê×Q¿"èWˆ&GÎ±c=9ŞáxÛ‹ßÁ[ëñ››ìß¥7oÌd7+ğf)½ÑÌnÌÄ~ÚŒÿ[ûûmü[şÇë¿öâ5~U…m_fmÛ:[üôËÑøÅÕBöE^-Ä¿rüü/±ìs‰ÅÏ8^Y‚—9şù^ú“ƒ]ºràÅ*ü#Ç?=ogŸr<oÇsUøÉÇvö	Ç+ìc;~´?ÌÁÖJ#kÍÁ³Ï| °3?P°…ã8~Je§ãğ÷‘xŠãûUØ\îfÍßãxr=¾Ëños<±3Œ5q<ÎñÇ·8­4²£6|Ó„¿;Â9şî|ö»#ø»RúÆ7{#ßğÓ#n|ãá*lc¯q¬cõ·ñÕaìÇW
-ñ`!ş6ë¬øï_æşü78şÆŠû9¾´/œ½äÅ}áøâ^•½Ø÷ªøë=iì×ëqOşŠãn¿äXû«-Ä_¼`a¿pà|^Á]ŸÛÆã¸3kMg5ŸMÇêÀ0V]…UÏaUŸÙ‘Ï9‚Ï”ÒÛÜlG>îğÓíÎñémnöôÜæÆ@¹›†áÖJ#ÛjÃJ#V”»YE!–?¥²r7>¥â›9nâød™ÊäX¦âÏ8näøS5ıt
->Á±ô1Üğ“õlÇŸ¬Çõ	øc%áø8Çµå¸fµ‰­1ãšşstµ	W¥«¬¸ÊOWr|„ã
-Ë—MaË«pYq/¶l
-÷Â¥—xq1ÇE^,ºÁ…p,ä8^›ÏqXØ¼œË±€ã8Î™edsÂ1¿zgÏ2²Ù6œeÄ™gØp:Çië`?ôâTS8Næøƒõ8‰ãƒ6œÈñ’Æà8áï…ãÆF³qpìp+cFF³1G·²Ñ…8jd4uGFãˆáV6b ÏSÙp+oü~™æ3³<óğËt˜?œ3ã°rÔ/SÿPó‡£¿”úe:Ô$³¡&Ú@üşB:„ã`’ÆßÆ\ƒzaGŸšÇ|…803†8öO³±ş³Çc?Oë7³<1,‹£WÍc^™i6–ƒÌH³±ŒhL—#YúLëÁÒl˜Ö h¯íkQYßì«‰[ESû¸Y*Ç>r$ëãÆŞBëÍ±ÇÉftGæ1÷HìiFÇf3ëÁ1É™Æ’Ö£3Çc‚šÇ8ÆsŒ‹u°8±`a±ŒáèàÍ1*2EÂH{‹ÌC»ÍÂìih³`XX„­j³rTISóĞb63‹Š–íÌá&f6£9d»ğ0……›0<d»0“ÌÂk şCÔ$£IÃÖ jä¨È‘Lá(G¢Á‚G‘¤1‘#³!
-9o£@Ò˜ƒ,Œ¤!X4Â²J’úçÿÛü~â5VYÄ«hÛ$¾¡çE ‘Øê‰m(d4mËËÙ¶³m5Iu'©IE‚«06ø¯’Âoım¥Ø[c³{…q4•]&úûZÂŒ@M²DjÀç™jz^!áUVƒIAYT‘  35Ê0Ñj9›Ûæı4·ÍåS­Q¾L°´kWš´Ö(Ÿ‡„É­ºT–’F05KuÓT¾“,ôñºU¼ÎGò>2i™D/;>¯™o"ëšç?6¿™¬ã›šBr‹…€ ÖC­@	PËÙ&]+I²'‘BAîøFØ¸ˆVkŸ‘L@°ÔÃnÄkcÛ2!£ÍC²T¹’L~,ìÌ£X+ Dûl¦$„¤º­4%š<$‹¸p]cğÚ›¬õÛbB³ÓİÚ±ş0a7 »EFâ)t3h/j½Jíz]0HSx÷ñÓÚz¹èÖ
-(ğ¬¸	PF7£’›QÑÍ•İ¨Ü¨·‚
-¸@Tò ¥jR‡›e&$Q'ê2ËPŒ–OÛ4“gä^	¶Y}ñSfHÃW’…}%…şîé¾šÙã „„äûc0C @‘Š&*K¢áI²E0äC>Á$]õ$t	E­d?ÿír²eYÇ¥-ÌÕAñåÛ©¤Œ—h;{è#¬ ‚û]¨VäjëfR­ü6Q5:#ƒğ„HæË”!ÁêI²Û¼Á¶³mj”Ï§ÉŞÖÖŞf¹æó5ËÛ?»_²ïvÜIŞH»M”ˆİF{òÈ×uU/ìûúËŸo|bG^ÿìÖÆÛ_ä7ù·|”p²ãBIåÏ·ùë)Üûö«[^°E®m>l “»äìå·‹Õòf¨6‹`–%ôš2¥‹Çj	¶ÛT_—Pím·³¿jINr©NP-Ğ›¨ät¾w²
-
-É42‚¿Á÷ó–½wÈ2şÎµ,ƒïà¥ü§ü­t%?£Y+¡·?R¬¦B5l6TÓß*„É™&@–I7ESS·<Iö$µë{í˜*líX)¼\ËZ÷óQû;.ï×f>	@E}f·?BÑç¥Õ"#0A‚²ÉrV³°Fo{›·{Öì$5é$æï_ğ8ññwXëş;öï§Oh³~@µª›A´ß¤MJIfB?ÑlÓ\èJ›'"K›æ£f¡%XÈZo·êÒL ëX+˜ Ìß×   !
-
-ˆ,$O‘Â!#“(¦ˆ"ÍPDğ„…Âo›·Iê0;)Yh×—œÙã Y!ïïÉŠE¢1Ê-'“Ş˜lè-÷'>ìo(‡›%³dV0ŸäG$É$Iu©ÄET×4NB‰ù¿YÃo¼ÎZ;Â­Û©,%øFÜş”ĞQ¬d(öÇID ‚(‰yšØ‡L$’ ÒLIr !y}]Ò†$Ùã`Ñ\+9Jˆ–zÉÒ@iºP(,–ÖKJ´˜Lz‹£ÈXq:y˜‰š›E$5KM"ª«œ ¹u¼¸á8k½“EOİN¥§îd k:/Ó‡Øu0B¸ürµ«íUæšhğšú‹^kv´.T&X®èø!ÁÕCP-Ö,¯5â>nÙ´³fÓ¦š›Î|ÓÑqó›`Ç7ÂU2–Äğ¿ğ×xÿq±üq^J~B6“M¤”—‚ #xî5ê&Õ¨–7[-ŠA À¼aUH³l!‡-d»–iÈ=Lí6šJT	|Qñü®J>ºMŞyç‹÷XFÇéeeÛ÷^>áÏû´øĞv	X+D@,ö”*¢)27¥˜'R°#µWË¶ê°ÍFÊÔHYDUˆGÅá¥j¦MI0yâC~¥‰¤úômÉ4Ñ¬>­uÁì+Éş•å›Ùƒ$¨¦MRUZìVB¸5qÙäæO>P2ÿ­fR{“ˆ¿ìøÃ…§·VoŞ²-ßË‹Èº_æwla­ü`ÇafÇµŸ>ùÄW—é8vRàgşÁa&!ÜèNHL0È‚¤¸òcB"%öWl/FW«äx‘V»«Ôš^	Š11V‚äX_x¦Mòõğô²Ûš‚mWTk(8ik­­öÍkİ.£ëÑ­ÎAƒ AQ‘@"’€’@´¨nO'®¢İ™Hô€êê‘œ’@BZft’İ¯g–7Û:<'°·ø™Åå·‚‹Î.Yuª¨fÿš§—şávqZ#Û}jPnÙ#ó‹\Ñ™¼Úú§´´ÆØR²âQ§#£±öİÿH t7k	âüáb(˜ä`ä0ƒå¬ØŒîÀäR“2è*ÖÌSYëşÛ­,U‹*Û;/ÓÁ¬â¡·?ÊŒV D®®±Í	æ5SH OB7ö½íÚZ{"Ô,Õ¥ë4`ÉÖNE)œhš¦“íÍ&³sİ´é%™MïùFåí_¼hÿğ‘9Â`|6h*ÎwÊÍäxh)Ş}öÖĞA99ƒ†œèÚç×1i‚KşLd²"SEFÅ¨D0Ñ-$æ¦Ì`7
-&07˜ò& E8d4˜ŒŠlm°%Èx?ó‚¹İ1/”Ÿ»s·Å ‡>I‹„-¶DËÚ‚ÎIÄDš¨d`MU†âP:P™%ÌbÆ(c²Ğİ´ëeH•İÆdS¶ƒÙ4‡2äÈıŒıMSa*™%ÌÀét›-Î–&¦Ë3Œù¦‡E¦uø(]'?jtåC¾šK´?t‰ëD`ÿ™ßl~ïMÖzgö~Jo§âÚ †oàñ´…‚ùUh „Œ÷»ª2{R6m¹“Á‹'MÒ¼º¬ó2uÑ-Â2E‚§)Ú,A}´TaM*w¾_Ñ³ÑZF¢©#\M#œT´éci×€ïõ†‚nÓ•ö †{Ë5Õ§ú¬>Õêóøã=‰§'ÉÓ£jI­P«ÔwGÖFÕF×:jcÂó» ¯"{€êÊÖÁİ¯ÿ ’­»ƒ”=„dy5Ìƒù«Ç—>û29|xĞ+¥¿yÿÎß¿!OnŸstöÂ#3ÊONv
-Y¬X°âÌë½'t<±·ğGoí>r,şÉuıû5¤¤Lìİ®iúVçe:C´âÀã‰şëª0Ëöscìs°ZGG›D1fT¼¥½ÍëÕı MÜªÏç!ı’»¥%šXVUáÉ)v—š…U›Ë|ê©'Ë6w\îûÜÂ÷şzµ¹°&½¡AÈøğÜùÖ³Ÿ›<ƒŸä_ó/ù‰éS*µm4Ç;/S7-døcLåaG-Pî8Y–
-¹kb"¬&GÅXÚ›¼w“o¿f¹qÍã'.½ìIòFFu‡ÍÔ=îùÉ<ÈÏ7¡?Ø9qìöü{ıÈ‚g‡ùRSÉ@b#62°Oß·†åüé§/¢Ù¥¤ó2µŠ6°„ìÂÀSn«0Ô„7’ç0Š‚(ŒV­Æ1š]´ÿ¾]´ZZ_¹P6‹$º Ùº¹pVCCzMaóÕ/Ş[°“›7—••——•mÆaø·m•S¦“AÄNT2`:7~xîÓ³­çÏİ•g-;ÄÁH2D"QÊåJ1²ˆaä-GEDcXM<
-q9R„±qVK—lMZ™êŠEKû5«Oõi˜ï²ı®å²¼V)2:#xùÍ—g-^t|6¿ÃÏçõ¿i Oo.;`æÌ_{w ïµÔTâ#ÄDüü'v¿T·K[? š"Ú úùc˜…˜õ"©€çÂÅcŠ!ÌÄ0³Ñf9›ÛÌmòênrÅl³\óZ5ËÙ]=ÄxÒe³“²ûõÏ¢)-ó Oğ¼•¤¾ôŠh«ùÁÃóÁl	LlxY·C­]ş:ÆŸâ0%Ä¦Èh-ˆ”+"+ÌXÑ³1Á|¼×±>)M£E«5iLK{S×ÚY®\i
-9ª¥õšf¯ûÑa¾Ë>ƒ…{–6*;gmzbÓÖÀæ›®}>aï”yµÃŸÙÜ÷Ùâ¦/¾hZZ•Ñ øNôÑéÓŸœã‚<[ŸŞwwaıœ‡H‘ˆäL›õ4tÙ.V·]_´ÚÎn…ÚhzN!‚ãÂdÑ8Ê¦ù¡î†¹mzÑĞæRC¢ê$N4öğâG(ohÈÜ·ê7/	õã„úê­¯ı¦c“hëØS0ÿ’fµƒ t„hÂ İï0Ôƒ©Iy‰B=Å	F"²	0^‘Â-gs¯´suß÷^	êe[wyN²ì.ä#R\FŠù%’ØĞ@‚ æ	Ã¯jzÕPEL„0HöGÈ€J½éÖ3)ˆÆ	r¸–`ß‘½\õ[ä 	ÉÙ„³g~tõ×¯òOÈERõãŸì:{¿İŠèrZ=àWş”h«Y¦ÄÇŠ’İTáÄÆØc‹ªÙğ€8Q}À<1.ú˜‘.Kûø:ÓÔñuêÔÙ3CLçÑ3ƒ¹z™lÕS\î•öÜ6¯®µ:Ìãí¡æ=’Çà‘=ŠÇ84rhÔĞè¡¡1Cc‡ÆšPŠ¥´”•Š¥R©¡T.UJÈ@T :àÄbqø@‚‹äë2ÒAîY¬ïVÍ®ßöôX4nÓò}Ù£&Úç7Ö÷â‹Ió‡NX€×ÆŒlá;Ö
-O|µªä³Â×WhGZP;tT7vhÉÂÎ±+ÿ;öÿ;´`Ÿ¶t^¦ctÓ«|±Â
-&-ÊVó´Ú‡Dë¡ç»*ÿ®e÷KNéÊšÿEÛ¶UTnÛVyõ››_\½y/û°õüùÖÏíâğ?óKüI#Zı—®!¶‘O£Si‰•³üqİQ¹1¼†ÇcñªÕ8ZÍ÷ä+Ë•+İÙİ­eW¦ú^[{ø°˜?ÿë{kÈõM¡ìµ©²ã¤¨¦Lçoó/ø×üätr£+imá“i"]«çÏ,\wşl4×Äw‹×³çh°Z‡|—)î•èŞÌ@¾VT™°©¬lË–²²MBLZÍ‚“Wÿú^aMúáÃBª&AëùsOM™I•D’œéSßŞBĞ´TxĞ!JF«Ãåc’"Š`°ZÎ6éLûJ{ÛÙ÷5 {ünXˆEu‚“8UxH–Å£úÁO†[üê$˜D&Y&©Ö|Jªß!%ŠnôøØõ‡§¿¹qÄ£ıq]zŸßï8CÎ¯İĞ£§†ËÖÎËT¤%kü~SDuQŠ¨„Ä„¼ø„hUØ¡œ¥¶rûÑè
-•V¸Õš^ñ!Zñ`¬>Vm=Fö
-ìïÑ
-¿¡ek”^\İC-î¥ûH„x/‰È4Ñ_ã§¬²¾ä¡×Æm©lû`Jıâ‡ß˜úø“7#ñósïÍÚK}‡ÒÓ0eü8WxÌ®õ{¸\ÙÙóg–f
-á‰Û7üòß“€ÀF j`/@dú£Ã™ÁŒõ ’c†zÅ`”
-¢Åşı¼×ÖÛ¤ÅÍµŒ÷½¨§
-Én>gÎšÓ—Nï×{tÔşxŞö½ÍBA€éª–béœû¼¾F!ÇLšÇDĞ½>´·ÒÅ:îÒÍİ…Jòñ†%+~úÔáÃ™/=r`Ù§¹½æôÂº;»÷Í-¼¤­e! -¦ ÂoŒÒö£ˆÀ´
-"ˆ$
-@Ì1‘i;'t,Œ”,í¡¿+Ş{hìwÔafƒ)‚¶[®‘?(e‚[´}‘,YÛÖ+|“Œ$£Şä+¿¢Á©xàNí]CÀDTÿH£€‚"+Ú.Q¡ŒÊŒQ1J#9Q!’"9Q÷œcÿŠä´ÿk’b7wÉN÷>O…Q¦ÆDH$ñBÆQ‹“c•c¢)’Io!™õ{K.C_“OèÏ|¢OÊ2äšFÆÊ£ŒãLÓ3äéÆ™¦…Â"\H±Åòã£Âãì1Ãå•Æ4³â4å`‰J¢’*¤²!Â–«ŒQf*‹…E¬H)6à:º>Î~¬lP¢óI7'"'ª?^ûüîãõüvİ+ëhAp­×Ñˆ[îÔ
-;vj«zÄvÑ=a¡?Ûa¶E·c±Ç™3	ÁX/C=y[~Ç^ñªÛ$+¬g¤â!ØÀé¬˜™û;P«:ÇñuUœÁPElÒ¨O÷MÓ0>˜ôKN%ÙZ5E4rªûô­Óx-&b»ÿÛ—–TR¹ø¥oı£*~8{ÙòY?¬hÜ¶ãÂ×Õ«+«®_Ø˜¾õÖó[±[wİ
-Lû&‹ıİ±‘&³!Öhw˜)s"8êc¡Şõvì;æzõUwœ#Æn&1v—•BL¢}°ŒT×Å«ñ\ë¿Ö&T †4òDu©0 të·‚ÑuJ%FTN›µ|Ùìi•#†|»oI¥ß_¹dß·CgTŞÚµ5Ö±õù[•3Û/\¯ZX]ıõíŸ*ÿ·ìÅ
-endstream
-
-endobj
-366 0 obj
-<</Type /FontDescriptor /FontName /DAAAAA+DejaVuSansMono /Flags 5 /Ascent 928.22266 /Descent -235.83984 /StemV 53.222656 /CapHeight 358.39844 /ItalicAngle 0 /FontBBox [-558.59375 -374.51172 717.77344 1028.32031 ] /FontFile2 365 0 R >> 
-endobj
-367 0 obj
-<</Type /Font /FontDescriptor 366 0 R /BaseFont /DAAAAA+DejaVuSansMono /Subtype /CIDFontType2 /CIDToGIDMap /Identity /CIDSystemInfo <</Registry (Adobe) /Ordering (Identity) /Supplement 0 >> /W [0 96 602.05078 ] /DW 0 >> 
-endobj
-368 0 obj
-<</Filter /FlateDecode /Length 329 >> stream
-xœ]’Ënƒ0E÷ş
-/“EdóJR	!¥¦H,úPi>€àZ*Æ2Î‚¿¯˜IR©ŒÎp¯çš±PuY[¸øğS×@à½±ÚÃ<]}üƒ±,Š¹6]¸®İØ:&T]6Ë`¬m?±<ç\|Â`æà¾9éé[&Ş½oìÀ7gÕl™h®ÎıÀ6pÉŠ‚kè™P¯­{kGàm»Zƒ&,»³jş_‹#G”¦›4Ì®íÀ·v –K)eÁóªªª‚Õÿ¾Éué»ïÖ£:)x.e,¤’è„%D±BJŸ’Rv@Jc¢
-){A:<#í%Q‰yn÷ØÉ"Ú).©gJ”QëˆŠ*©˜R±¢¬tœTQHò%¤ÌbÊšŞ%ëkO{¦dÏèT{uËJéÖß¸û1£îê=Ø€wç²NÄXx\7¹Õµ>¿‘V¨·
-endstream
-
-endobj
-370 0 obj
-<< /Type /Catalog /Pages 371 0 R>>
-endobj
-371 0 obj
-<< /Type /Pages /Kids [ 372 0 R 373 0 R 374 0 R 375 0 R 376 0 R 377 0 R 378 0 R 379 0 R 380 0 R 381 0 R 382 0 R 383 0 R ] /Count 12 >>
-endobj
-372 0 obj
-<< /Type /Page  /Parent 371 0 R /Contents 6 0 R  /Resources <</Font <</F1 3 0 R /F2 4 0 R /F3 5 0 R >> >>  /MediaBox [0 0 595 842 ]  /TrimBox [0 0 595 842 ]  /Rotate 0  >>
-endobj
-373 0 obj
-<< /Type /Page  /Parent 371 0 R /Contents 16 0 R  /Resources <</Font <</F1 11 0 R /F2 12 0 R /F3 13 0 R >> >>  /MediaBox [0 0 595 842 ]  /TrimBox [0 0 595 842 ]  /Rotate 0  >>
-endobj
-374 0 obj
-<< /Type /Page  /Parent 371 0 R /Contents 28 0 R  /Resources <</Font <</F1 21 0 R /F2 22 0 R /F3 23 0 R >> >>  /MediaBox [0 0 595 842 ]  /TrimBox [0 0 595 842 ]  /Rotate 0  >>
-endobj
-375 0 obj
-<< /Type /Page  /Parent 371 0 R /Contents 42 0 R  /Resources <</Font <</F1 33 0 R /F2 34 0 R /F3 35 0 R >> >>  /MediaBox [0 0 595 842 ]  /TrimBox [0 0 595 842 ]  /Rotate 0  >>
-endobj
-376 0 obj
-<< /Type /Page  /Parent 371 0 R /Contents 58 0 R  /Resources <</Font <</F1 47 0 R /F2 48 0 R /F3 49 0 R >> >>  /MediaBox [0 0 595 842 ]  /TrimBox [0 0 595 842 ]  /Rotate 0  >>
-endobj
-377 0 obj
-<< /Type /Page  /Parent 371 0 R /Contents 76 0 R  /Resources <</Font <</F1 63 0 R /F2 64 0 R /F3 65 0 R >> >>  /MediaBox [0 0 595 842 ]  /TrimBox [0 0 595 842 ]  /Rotate 0  >>
-endobj
-378 0 obj
-<< /Type /Page  /Parent 371 0 R /Contents 96 0 R  /Resources <</Font <</F1 81 0 R /F2 82 0 R /F3 83 0 R >> >>  /MediaBox [0 0 595 842 ]  /TrimBox [0 0 595 842 ]  /Rotate 0  >>
-endobj
-379 0 obj
-<< /Type /Page  /Parent 371 0 R /Contents 118 0 R  /Resources <</Font <</F1 101 0 R /F2 102 0 R /F3 103 0 R >> >>  /MediaBox [0 0 595 842 ]  /TrimBox [0 0 595 842 ]  /Rotate 0  >>
-endobj
-380 0 obj
-<< /Type /Page  /Parent 371 0 R /Contents 142 0 R  /Resources <</Font <</F1 123 0 R /F2 124 0 R /F3 125 0 R >> >>  /MediaBox [0 0 595 842 ]  /TrimBox [0 0 595 842 ]  /Rotate 0  >>
-endobj
-381 0 obj
-<< /Type /Page  /Parent 371 0 R /Contents 168 0 R  /Resources <</Font <</F1 147 0 R /F2 148 0 R /F3 149 0 R >> >>  /MediaBox [0 0 595 842 ]  /TrimBox [0 0 595 842 ]  /Rotate 0  >>
-endobj
-382 0 obj
-<< /Type /Page  /Resources <</ProcSet [/PDF /Text /ImageB /ImageC /ImageI ] /ExtGState <</G3 173 0 R /G8 178 0 R >> /Font <</F4 174 0 R /F5 175 0 R /F6 176 0 R /F7 177 0 R >> >>  /Parent 371 0 R /Contents 179 0 R  /StructParents 0  /Tabs /S  /MediaBox [0 0 594.95996 841.91998 ]  /TrimBox [0 0 594.95996 841.91998 ]  /Rotate 0  >>
-endobj
-383 0 obj
-<< /Type /Page  /Resources <</ProcSet [/PDF /Text /ImageB /ImageC /ImageI ] /ExtGState <</G3 173 0 R /G8 178 0 R >> /Font <</F4 174 0 R /F5 175 0 R /F6 176 0 R /F7 177 0 R >> >>  /Parent 371 0 R /Contents 181 0 R  /StructParents 1  /Tabs /S  /MediaBox [0 0 594.95996 841.91998 ]  /TrimBox [0 0 594.95996 841.91998 ]  /Rotate 0  >>
-endobj
-xref
-0 384
-0000000001 65535 f
-0000000002 00000 f
-0000000007 00000 f
-0000000015 00000 n
-0000000088 00000 n
-0000000166 00000 n
-0000000237 00000 n
-0000000008 00000 f
-0000000009 00000 f
-0000000010 00000 f
-0000000014 00000 f
-0000002309 00000 n
-0000002383 00000 n
-0000002462 00000 n
-0000000015 00000 f
-0000000017 00000 f
-0000002534 00000 n
-0000000018 00000 f
-0000000019 00000 f
-0000000020 00000 f
-0000000024 00000 f
-0000008324 00000 n
-0000008398 00000 n
-0000008477 00000 n
-0000000025 00000 f
-0000000026 00000 f
-0000000027 00000 f
-0000000029 00000 f
-0000008549 00000 n
-0000000030 00000 f
-0000000031 00000 f
-0000000032 00000 f
-0000000036 00000 f
-0000012803 00000 n
-0000012877 00000 n
-0000012956 00000 n
-0000000037 00000 f
-0000000038 00000 f
-0000000039 00000 f
-0000000040 00000 f
-0000000041 00000 f
-0000000043 00000 f
-0000013028 00000 n
-0000000044 00000 f
-0000000045 00000 f
-0000000046 00000 f
-0000000050 00000 f
-0000018196 00000 n
-0000018270 00000 n
-0000018349 00000 n
-0000000051 00000 f
-0000000052 00000 f
-0000000053 00000 f
-0000000054 00000 f
-0000000055 00000 f
-0000000056 00000 f
-0000000057 00000 f
-0000000059 00000 f
-0000018421 00000 n
-0000000060 00000 f
-0000000061 00000 f
-0000000062 00000 f
-0000000066 00000 f
-0000021955 00000 n
-0000022029 00000 n
-0000022108 00000 n
-0000000067 00000 f
-0000000068 00000 f
-0000000069 00000 f
-0000000070 00000 f
-0000000071 00000 f
-0000000072 00000 f
-0000000073 00000 f
-0000000074 00000 f
-0000000075 00000 f
-0000000077 00000 f
-0000022180 00000 n
-0000000078 00000 f
-0000000079 00000 f
-0000000080 00000 f
-0000000084 00000 f
-0000026078 00000 n
-0000026152 00000 n
-0000026231 00000 n
-0000000085 00000 f
-0000000086 00000 f
-0000000087 00000 f
-0000000088 00000 f
-0000000089 00000 f
-0000000090 00000 f
-0000000091 00000 f
-0000000092 00000 f
-0000000093 00000 f
-0000000094 00000 f
-0000000095 00000 f
-0000000097 00000 f
-0000026303 00000 n
-0000000098 00000 f
-0000000099 00000 f
-0000000100 00000 f
-0000000104 00000 f
-0000030645 00000 n
-0000030720 00000 n
-0000030800 00000 n
-0000000105 00000 f
-0000000106 00000 f
-0000000107 00000 f
-0000000108 00000 f
-0000000109 00000 f
-0000000110 00000 f
-0000000111 00000 f
-0000000112 00000 f
-0000000113 00000 f
-0000000114 00000 f
-0000000115 00000 f
-0000000116 00000 f
-0000000117 00000 f
-0000000119 00000 f
-0000030873 00000 n
-0000000120 00000 f
-0000000121 00000 f
-0000000122 00000 f
-0000000126 00000 f
-0000035106 00000 n
-0000035181 00000 n
-0000035261 00000 n
-0000000127 00000 f
-0000000128 00000 f
-0000000129 00000 f
-0000000130 00000 f
-0000000131 00000 f
-0000000132 00000 f
-0000000133 00000 f
-0000000134 00000 f
-0000000135 00000 f
-0000000136 00000 f
-0000000137 00000 f
-0000000138 00000 f
-0000000139 00000 f
-0000000140 00000 f
-0000000141 00000 f
-0000000143 00000 f
-0000035334 00000 n
-0000000144 00000 f
-0000000145 00000 f
-0000000146 00000 f
-0000000150 00000 f
-0000039811 00000 n
-0000039886 00000 n
-0000039966 00000 n
-0000000151 00000 f
-0000000152 00000 f
-0000000153 00000 f
-0000000154 00000 f
-0000000155 00000 f
-0000000156 00000 f
-0000000157 00000 f
-0000000158 00000 f
-0000000159 00000 f
-0000000160 00000 f
-0000000161 00000 f
-0000000162 00000 f
-0000000163 00000 f
-0000000164 00000 f
-0000000165 00000 f
-0000000166 00000 f
-0000000167 00000 f
-0000000169 00000 f
-0000040039 00000 n
-0000000170 00000 f
-0000000171 00000 f
-0000000172 00000 f
-0000000180 00000 f
-0000046584 00000 n
-0000046628 00000 n
-0000046784 00000 n
-0000046945 00000 n
-0000047107 00000 n
-0000047263 00000 n
-0000047346 00000 n
-0000000182 00000 f
-0000051868 00000 n
-0000000183 00000 f
-0000000184 00000 f
-0000000185 00000 f
-0000000186 00000 f
-0000000187 00000 f
-0000000188 00000 f
-0000000189 00000 f
-0000000190 00000 f
-0000000191 00000 f
-0000000192 00000 f
-0000000193 00000 f
-0000000194 00000 f
-0000000195 00000 f
-0000000196 00000 f
-0000000197 00000 f
-0000000198 00000 f
-0000000199 00000 f
-0000000200 00000 f
-0000000201 00000 f
-0000000202 00000 f
-0000000203 00000 f
-0000000204 00000 f
-0000000205 00000 f
-0000000206 00000 f
-0000000207 00000 f
-0000000208 00000 f
-0000000209 00000 f
-0000000210 00000 f
-0000000211 00000 f
-0000000212 00000 f
-0000000213 00000 f
-0000000214 00000 f
-0000000215 00000 f
-0000000216 00000 f
-0000000217 00000 f
-0000000218 00000 f
-0000000219 00000 f
-0000000220 00000 f
-0000000221 00000 f
-0000000222 00000 f
-0000000223 00000 f
-0000000224 00000 f
-0000000225 00000 f
-0000000226 00000 f
-0000000227 00000 f
-0000000228 00000 f
-0000000229 00000 f
-0000000230 00000 f
-0000000231 00000 f
-0000000232 00000 f
-0000000233 00000 f
-0000000234 00000 f
-0000000235 00000 f
-0000000236 00000 f
-0000000237 00000 f
-0000000238 00000 f
-0000000239 00000 f
-0000000240 00000 f
-0000000241 00000 f
-0000000242 00000 f
-0000000243 00000 f
-0000000244 00000 f
-0000000245 00000 f
-0000000246 00000 f
-0000000247 00000 f
-0000000248 00000 f
-0000000249 00000 f
-0000000250 00000 f
-0000000251 00000 f
-0000000252 00000 f
-0000000253 00000 f
-0000000254 00000 f
-0000000255 00000 f
-0000000256 00000 f
-0000000257 00000 f
-0000000258 00000 f
-0000000259 00000 f
-0000000260 00000 f
-0000000261 00000 f
-0000000262 00000 f
-0000000263 00000 f
-0000000264 00000 f
-0000000265 00000 f
-0000000266 00000 f
-0000000267 00000 f
-0000000268 00000 f
-0000000269 00000 f
-0000000270 00000 f
-0000000271 00000 f
-0000000272 00000 f
-0000000273 00000 f
-0000000274 00000 f
-0000000275 00000 f
-0000000276 00000 f
-0000000277 00000 f
-0000000278 00000 f
-0000000279 00000 f
-0000000280 00000 f
-0000000281 00000 f
-0000000282 00000 f
-0000000283 00000 f
-0000000284 00000 f
-0000000285 00000 f
-0000000286 00000 f
-0000000287 00000 f
-0000000288 00000 f
-0000000289 00000 f
-0000000290 00000 f
-0000000291 00000 f
-0000000292 00000 f
-0000000293 00000 f
-0000000294 00000 f
-0000000295 00000 f
-0000000296 00000 f
-0000000297 00000 f
-0000000298 00000 f
-0000000299 00000 f
-0000000300 00000 f
-0000000301 00000 f
-0000000302 00000 f
-0000000303 00000 f
-0000000304 00000 f
-0000000305 00000 f
-0000000306 00000 f
-0000000307 00000 f
-0000000308 00000 f
-0000000309 00000 f
-0000000310 00000 f
-0000000311 00000 f
-0000000312 00000 f
-0000000313 00000 f
-0000000314 00000 f
-0000000315 00000 f
-0000000316 00000 f
-0000000317 00000 f
-0000000318 00000 f
-0000000319 00000 f
-0000000320 00000 f
-0000000321 00000 f
-0000000322 00000 f
-0000000323 00000 f
-0000000324 00000 f
-0000000325 00000 f
-0000000326 00000 f
-0000000327 00000 f
-0000000328 00000 f
-0000000329 00000 f
-0000000330 00000 f
-0000000331 00000 f
-0000000332 00000 f
-0000000333 00000 f
-0000000334 00000 f
-0000000335 00000 f
-0000000336 00000 f
-0000000337 00000 f
-0000000338 00000 f
-0000000339 00000 f
-0000000340 00000 f
-0000000341 00000 f
-0000000342 00000 f
-0000000343 00000 f
-0000000344 00000 f
-0000000345 00000 f
-0000000346 00000 f
-0000000347 00000 f
-0000000348 00000 f
-0000000349 00000 f
-0000000350 00000 f
-0000000351 00000 f
-0000000352 00000 f
-0000000369 00000 f
-0000059155 00000 n
-0000070139 00000 n
-0000070396 00000 n
-0000071156 00000 n
-0000071565 00000 n
-0000079900 00000 n
-0000080163 00000 n
-0000080788 00000 n
-0000081212 00000 n
-0000089384 00000 n
-0000089647 00000 n
-0000090151 00000 n
-0000090563 00000 n
-0000098139 00000 n
-0000098395 00000 n
-0000098636 00000 n
-0000000000 00000 f
-0000099045 00000 n
-0000099097 00000 n
-0000099249 00000 n
-0000099438 00000 n
-0000099631 00000 n
-0000099824 00000 n
-0000100017 00000 n
-0000100210 00000 n
-0000100403 00000 n
-0000100596 00000 n
-0000100793 00000 n
-0000100990 00000 n
-0000101187 00000 n
-0000101535 00000 n
-trailer
-<</Size 78 /ID [(¢WÄ”·ÅæLİÊÉ¾¶J) (¢WÄ”·ÅæLİÊÉ¾¶J) ] /Root 370 0 R >> 
-startxref
-101883
-%%EOF
