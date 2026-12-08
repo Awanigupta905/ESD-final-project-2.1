@@ -10,7 +10,7 @@ Spring Boot REST API and React/Vite interface for managing course specialisation
 
 ## Local setup
 
-Requirements: Java 25+, Maven 3.8+, Node.js 20+, and MySQL 8.
+Requirements: Java 17+, Maven 3.8+, Node.js 20+, and MySQL 8.
 
 1. Run `database/create_database.sql`. It creates a fresh schema and upgrades the earlier one-specialisation-per-course schema by copying existing course links into the join table.
 2. Run `database/demo_data.sql` to load the sample specialisations, courses, and course links. It is safe to rerun.
